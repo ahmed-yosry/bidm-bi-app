@@ -1,0 +1,2185 @@
+Date,Branch,Category,Channel,Revenue_EGP,Profit_EGP,Marketing_Spend_EGP,Rating
+2025-01-01,Mansoura,Fashion,Online,26928.34,4329.7,3327.79,4.0
+2025-01-01,Cairo,Home Appliances,Store,10172.47,3558.69,1929.66,4.4
+2025-01-01,Alexandria,Fashion,Store,21932.26,6993.02,2022.32,4.0
+2025-01-01,New Capital,Beauty,Store,20164.06,5265.22,2225.58,3.8
+2025-01-02,Mansoura,Home Appliances,Store,6577.18,1285.6,724.75,4.8
+2025-01-02,New Capital,Beauty,App,18158.14,2728.08,3552.68,4.2
+2025-01-02,Giza,Home Appliances,Store,8418.71,1795.63,1211.38,3.6
+2025-01-02,Cairo,Beauty,App,22649.17,4464.23,2944.79,3.9
+2025-01-03,New Capital,Electronics,App,25599.07,3914.28,2274.74,4.9
+2025-01-03,Giza,Home Appliances,Online,8059.58,2741.91,800.39,4.0
+2025-01-03,Mansoura,Home Appliances,Store,15757.83,4489.06,2446.56,4.5
+2025-01-03,Alexandria,Fashion,Online,13443.86,2304.52,2123.39,4.5
+2025-01-04,New Capital,Beauty,Store,17798.27,4059.64,1817.79,4.7
+2025-01-04,Cairo,Electronics,Online,23795.81,8047.75,1831.66,5.0
+2025-01-04,New Capital,Fashion,Online,19709.88,6297.8,3330.95,4.0
+2025-01-04,New Capital,Fashion,App,19191.15,4096.46,2436.38,4.0
+2025-01-05,Cairo,Electronics,Online,24246.95,8116.31,1970.65,3.9
+2025-01-05,Mansoura,Beauty,App,24265.37,4403.0,3961.01,4.0
+2025-01-05,Cairo,Home Appliances,Online,34936.04,8923.41,3503.14,3.8
+2025-01-05,New Capital,Electronics,Store,25870.34,8352.89,2221.21,3.8
+2025-01-06,Giza,Groceries,App,3513.56,767.13,700.41,4.9
+2025-01-06,Alexandria,Electronics,Online,39885.4,11303.47,3614.05,4.8
+2025-01-06,Alexandria,Home Appliances,App,24235.73,7209.97,3277.79,4.2
+2025-01-06,Giza,Groceries,Store,26795.95,4228.75,2917.72,3.6
+2025-01-07,Alexandria,Home Appliances,App,6412.11,1732.49,1211.25,4.8
+2025-01-07,New Capital,Home Appliances,Online,12404.79,3548.62,1723.26,4.7
+2025-01-07,Mansoura,Groceries,Store,16771.31,5279.61,1814.95,3.8
+2025-01-07,Alexandria,Home Appliances,App,28497.08,7323.71,3548.55,3.9
+2025-01-08,Giza,Groceries,App,3557.41,873.11,676.58,4.7
+2025-01-08,Alexandria,Groceries,Online,4758.12,1282.79,570.43,4.6
+2025-01-08,Giza,Fashion,Online,19643.28,3921.3,2470.63,4.3
+2025-01-08,Cairo,Fashion,App,17538.64,5249.17,2853.35,4.9
+2025-01-09,Alexandria,Electronics,Store,18872.43,2893.81,2052.23,3.8
+2025-01-09,Alexandria,Electronics,App,29433.37,5883.03,3514.42,3.5
+2025-01-09,Cairo,Groceries,Store,23010.48,5537.08,2872.74,3.8
+2025-01-09,Giza,Groceries,Store,23273.39,6901.65,2209.22,3.8
+2025-01-10,Cairo,Groceries,Online,9076.6,2024.33,1633.46,3.7
+2025-01-10,Cairo,Beauty,Store,2681.31,626.17,500.0,4.4
+2025-01-10,Mansoura,Electronics,Store,32676.38,10923.99,3616.67,3.6
+2025-01-10,Cairo,Fashion,App,25737.35,5521.16,3489.14,4.4
+2025-01-11,Giza,Home Appliances,Online,8272.91,2040.07,865.47,4.0
+2025-01-11,Cairo,Beauty,App,27651.79,6462.63,3816.22,4.0
+2025-01-11,Alexandria,Groceries,App,4731.32,768.69,709.99,4.3
+2025-01-11,Mansoura,Home Appliances,Store,10547.01,3519.97,2047.7,3.6
+2025-01-12,Alexandria,Fashion,App,21741.96,6744.85,3827.72,3.4
+2025-01-12,Mansoura,Groceries,App,7801.21,1577.46,737.38,4.2
+2025-01-12,Alexandria,Electronics,Store,54274.71,13830.11,3623.54,3.7
+2025-01-12,New Capital,Electronics,App,25332.32,4761.54,1915.34,3.9
+2025-01-13,Giza,Electronics,App,23575.92,5118.0,1852.0,4.1
+2025-01-13,Alexandria,Fashion,App,5296.68,1326.48,735.56,4.3
+2025-01-13,New Capital,Beauty,App,24420.7,5209.33,2485.13,4.8
+2025-01-13,Alexandria,Home Appliances,Store,24205.21,7422.09,2249.76,4.2
+2025-01-14,Giza,Home Appliances,App,20728.03,4143.85,3583.76,3.9
+2025-01-14,Alexandria,Groceries,App,24831.58,3791.73,3360.63,5.0
+2025-01-14,Mansoura,Groceries,Online,17768.53,3341.28,2874.75,4.0
+2025-01-14,New Capital,Fashion,Store,3374.39,628.89,622.42,4.7
+2025-01-15,Alexandria,Beauty,Online,17070.85,2768.52,3388.99,4.9
+2025-01-15,Giza,Electronics,App,23962.83,4680.16,3360.44,3.8
+2025-01-15,Giza,Groceries,Store,13199.85,3487.56,1216.62,4.3
+2025-01-15,Mansoura,Home Appliances,App,13977.74,3761.88,1485.8,3.5
+2025-01-16,Mansoura,Fashion,Store,22497.04,4550.49,2833.77,3.9
+2025-01-16,Alexandria,Fashion,Online,12463.73,2324.21,2303.62,3.8
+2025-01-16,Mansoura,Beauty,Store,16530.68,5774.56,2557.62,4.8
+2025-01-16,New Capital,Fashion,Online,23055.75,6155.83,3295.86,3.5
+2025-01-17,New Capital,Groceries,Online,18897.1,3127.13,2323.89,3.7
+2025-01-17,New Capital,Fashion,Store,26903.13,4421.89,3957.22,3.9
+2025-01-17,Giza,Groceries,Online,4288.92,775.43,636.89,4.7
+2025-01-17,Giza,Home Appliances,Online,40586.64,6626.45,3867.89,4.0
+2025-01-18,Giza,Fashion,App,17186.34,5660.03,1830.88,4.2
+2025-01-18,Giza,Fashion,App,13968.74,2449.54,1334.56,3.7
+2025-01-18,New Capital,Home Appliances,Store,36294.23,6817.4,3372.73,4.1
+2025-01-18,New Capital,Electronics,Online,32871.93,8340.49,2427.98,3.8
+2025-01-19,New Capital,Electronics,App,37930.93,6636.12,2538.28,4.0
+2025-01-19,Alexandria,Electronics,Store,17717.54,5162.26,1639.67,4.7
+2025-01-19,Cairo,Groceries,Store,20432.68,5052.4,3685.93,4.1
+2025-01-19,Giza,Home Appliances,App,11754.8,2298.16,1253.7,3.7
+2025-01-20,Giza,Home Appliances,Store,10851.11,3439.42,1020.07,4.1
+2025-01-20,Mansoura,Beauty,Online,23917.48,4095.45,3253.89,3.5
+2025-01-20,New Capital,Fashion,App,12632.65,3351.37,1176.38,4.8
+2025-01-20,Alexandria,Groceries,Store,7806.55,1885.78,1541.37,3.6
+2025-01-21,Alexandria,Groceries,App,22378.75,4402.28,3081.8,4.3
+2025-01-21,Alexandria,Home Appliances,App,23961.12,7307.46,3983.93,4.4
+2025-01-21,Giza,Groceries,App,13031.32,4532.38,2320.06,4.6
+2025-01-21,Giza,Groceries,App,16332.17,2470.31,2133.01,3.7
+2025-01-22,Mansoura,Groceries,Online,27779.57,4395.89,2787.4,4.3
+2025-01-22,Mansoura,Groceries,Online,14956.67,5063.45,2704.36,3.5
+2025-01-22,Cairo,Groceries,Online,7827.18,1418.67,860.85,4.8
+2025-01-22,New Capital,Beauty,App,10509.44,1823.75,1277.04,4.2
+2025-01-23,Mansoura,Groceries,Store,17048.28,5773.5,1742.38,4.0
+2025-01-23,New Capital,Groceries,Online,18431.02,3301.59,3379.43,4.0
+2025-01-23,Giza,Fashion,App,10083.25,2677.22,1341.86,3.8
+2025-01-23,Cairo,Fashion,Online,27663.71,6691.41,2989.71,3.7
+2025-01-24,Mansoura,Groceries,App,11814.58,2493.91,1748.27,3.7
+2025-01-24,New Capital,Beauty,Online,14880.78,3417.9,1838.48,4.5
+2025-01-24,Cairo,Home Appliances,Online,29073.58,6958.53,3743.01,3.8
+2025-01-24,Mansoura,Groceries,Store,25868.55,5691.84,3352.07,4.2
+2025-01-25,Alexandria,Groceries,Online,8874.02,2625.0,858.8,4.1
+2025-01-25,Mansoura,Electronics,Store,28346.1,7027.59,2234.07,4.1
+2025-01-25,Giza,Groceries,App,2554.71,616.04,504.12,3.9
+2025-01-25,Mansoura,Groceries,App,6517.13,2045.85,907.24,4.6
+2025-01-26,Cairo,Fashion,Online,13372.57,3515.95,1685.22,4.7
+2025-01-26,Mansoura,Beauty,App,15826.93,4138.85,2912.24,4.4
+2025-01-26,Alexandria,Fashion,App,40230.48,9969.84,3660.67,3.5
+2025-01-26,New Capital,Home Appliances,Store,28100.67,8878.84,3171.55,4.3
+2025-01-27,Mansoura,Groceries,Store,18887.59,6038.02,3370.79,3.5
+2025-01-27,Alexandria,Home Appliances,App,10058.62,2021.82,956.44,3.9
+2025-01-27,Cairo,Fashion,App,4782.43,1301.36,943.79,3.6
+2025-01-27,Giza,Groceries,Online,27077.61,7649.15,3416.79,3.7
+2025-01-28,Mansoura,Electronics,Store,21673.07,4355.84,1937.95,4.1
+2025-01-28,Cairo,Electronics,Online,32911.24,9919.13,3035.08,4.0
+2025-01-28,Cairo,Home Appliances,App,26290.88,6377.11,2465.28,4.4
+2025-01-28,Alexandria,Electronics,Online,17403.93,2888.35,2211.63,3.5
+2025-01-29,Alexandria,Home Appliances,Online,8994.62,1736.03,1120.66,5.0
+2025-01-29,Alexandria,Beauty,Online,17250.34,5280.62,1722.67,4.8
+2025-01-29,Mansoura,Electronics,Online,14728.07,4372.44,1016.69,3.5
+2025-01-29,Mansoura,Electronics,Online,12573.2,2677.84,1550.73,4.3
+2025-01-30,Alexandria,Home Appliances,Store,19747.36,4884.4,1897.22,4.6
+2025-01-30,Giza,Groceries,Store,27830.42,5515.42,3973.76,3.7
+2025-01-30,Giza,Home Appliances,App,29729.59,5423.18,3097.55,4.0
+2025-01-30,Giza,Electronics,Online,38229.27,7960.28,3455.21,4.3
+2025-01-31,New Capital,Fashion,App,14437.16,3187.79,1676.98,4.1
+2025-01-31,Giza,Fashion,Store,6268.43,1010.88,956.08,3.5
+2025-01-31,Mansoura,Electronics,Online,36505.89,6760.65,3063.15,4.0
+2025-01-31,New Capital,Fashion,Online,25697.23,4499.98,2536.59,3.5
+2025-02-01,Cairo,Fashion,App,32617.82,10176.39,3146.56,3.5
+2025-02-01,Mansoura,Electronics,Online,44151.74,10836.67,3422.88,3.8
+2025-02-01,Mansoura,Beauty,Online,9569.24,2539.48,1452.5,4.2
+2025-02-01,Giza,Fashion,Store,14147.33,4891.79,2498.22,4.5
+2025-02-02,New Capital,Home Appliances,Store,15780.98,4210.84,2462.47,3.4
+2025-02-02,Cairo,Electronics,Online,5899.32,1981.8,596.91,4.1
+2025-02-02,Alexandria,Fashion,App,26060.73,6397.9,3841.34,3.5
+2025-02-02,Giza,Groceries,App,4395.57,993.13,870.53,4.5
+2025-02-03,Giza,Beauty,App,22751.02,3875.46,2234.04,4.5
+2025-02-03,New Capital,Home Appliances,Online,4882.72,1148.97,603.32,4.6
+2025-02-03,Mansoura,Beauty,Store,37445.03,12632.39,3868.84,4.0
+2025-02-03,New Capital,Beauty,Online,8789.44,1417.78,1701.27,3.7
+2025-02-04,Giza,Home Appliances,Online,18610.9,5421.63,1940.76,3.4
+2025-02-04,Mansoura,Groceries,Store,28936.75,6371.55,3023.97,4.4
+2025-02-04,Cairo,Electronics,Store,50380.28,13800.32,3321.07,4.7
+2025-02-04,New Capital,Fashion,Store,40617.51,11351.01,3784.52,3.6
+2025-02-05,Mansoura,Beauty,App,4726.89,920.03,702.98,4.1
+2025-02-05,Cairo,Groceries,Online,15546.92,4912.06,1727.58,4.4
+2025-02-05,New Capital,Home Appliances,Store,5041.63,893.29,556.82,4.7
+2025-02-05,Cairo,Beauty,Online,17857.4,3790.63,3246.51,4.0
+2025-02-06,Mansoura,Groceries,Online,19629.23,4479.45,2496.87,3.6
+2025-02-06,Mansoura,Fashion,App,23463.78,8103.26,3931.39,4.1
+2025-02-06,Cairo,Fashion,Store,17439.75,6100.97,2111.51,3.8
+2025-02-06,New Capital,Fashion,Store,6749.57,2311.93,619.79,4.8
+2025-02-07,Mansoura,Electronics,Store,16574.02,3919.78,1908.64,4.5
+2025-02-07,Giza,Groceries,App,9166.62,2454.99,1171.9,4.9
+2025-02-07,New Capital,Fashion,Online,8609.88,1414.53,970.46,4.4
+2025-02-07,Cairo,Electronics,Online,3949.94,735.4,530.78,4.5
+2025-02-08,Alexandria,Beauty,App,11187.14,3570.37,1346.39,4.7
+2025-02-08,Alexandria,Groceries,Store,21356.07,6413.34,3768.49,4.0
+2025-02-08,Cairo,Beauty,Store,16307.75,4614.43,2355.6,4.6
+2025-02-08,Mansoura,Home Appliances,Store,12691.51,4151.49,1410.9,4.0
+2025-02-09,Giza,Electronics,App,11857.45,3637.44,1087.7,3.6
+2025-02-09,Alexandria,Home Appliances,App,17587.32,4940.8,2368.43,4.3
+2025-02-09,Cairo,Groceries,Store,7457.14,1240.49,863.98,4.1
+2025-02-09,New Capital,Beauty,Online,9213.87,2235.6,1794.81,4.2
+2025-02-10,Mansoura,Electronics,Online,24166.1,8092.13,2680.24,4.5
+2025-02-10,Cairo,Beauty,Store,8170.17,1693.37,928.6,4.1
+2025-02-10,Giza,Home Appliances,Store,27226.58,6533.26,3259.71,4.6
+2025-02-10,Alexandria,Fashion,App,11999.38,3989.99,1155.17,4.9
+2025-02-11,New Capital,Beauty,Store,15904.66,3888.29,1516.59,3.6
+2025-02-11,Cairo,Beauty,Store,24566.52,6408.03,3910.94,4.8
+2025-02-11,Alexandria,Fashion,App,11949.76,3149.36,1230.96,4.4
+2025-02-11,Mansoura,Groceries,Store,32252.49,7178.01,3331.11,5.0
+2025-02-12,Mansoura,Beauty,Online,16552.66,3419.34,2391.69,4.1
+2025-02-12,Giza,Beauty,App,24751.05,7112.2,2577.18,3.7
+2025-02-12,Alexandria,Beauty,App,26449.59,4340.0,3124.63,5.0
+2025-02-12,Giza,Beauty,Store,15090.93,2470.45,2227.44,5.0
+2025-02-13,New Capital,Fashion,App,39587.42,7461.75,3925.82,4.3
+2025-02-13,Giza,Groceries,Online,7968.7,2104.57,1337.8,5.0
+2025-02-13,Mansoura,Beauty,App,3403.96,992.22,564.51,5.0
+2025-02-13,New Capital,Groceries,Store,18944.2,4490.29,2424.08,4.8
+2025-02-14,Cairo,Home Appliances,Store,25024.63,3836.54,2337.82,3.9
+2025-02-14,Alexandria,Beauty,App,12864.98,2620.21,1181.34,4.0
+2025-02-14,New Capital,Electronics,Store,4936.11,1042.1,587.56,3.8
+2025-02-14,Giza,Fashion,App,34369.54,10536.64,3686.39,4.2
+2025-02-15,Cairo,Beauty,Store,24307.17,6925.59,2933.02,4.7
+2025-02-15,Cairo,Fashion,App,4155.3,1192.67,693.87,4.8
+2025-02-15,Cairo,Beauty,App,11798.86,1881.24,2325.19,3.7
+2025-02-15,Cairo,Electronics,Online,10646.79,2842.72,1399.4,4.5
+2025-02-16,Mansoura,Beauty,Store,9603.39,3004.33,1486.42,4.4
+2025-02-16,Giza,Home Appliances,Store,20054.86,4904.01,3126.12,4.8
+2025-02-16,Alexandria,Groceries,Online,29197.96,8466.45,3168.79,4.9
+2025-02-16,Cairo,Home Appliances,Online,8132.98,1541.57,1239.12,4.0
+2025-02-17,New Capital,Electronics,Online,43996.82,14703.3,3497.03,3.7
+2025-02-17,Cairo,Groceries,App,21389.46,4042.28,2938.88,3.8
+2025-02-17,Cairo,Fashion,Store,19098.87,6291.06,2091.75,4.7
+2025-02-17,Alexandria,Home Appliances,Online,12485.4,2213.93,1448.18,4.4
+2025-02-18,New Capital,Electronics,Online,33706.75,8722.03,3548.65,4.8
+2025-02-18,Mansoura,Electronics,Store,8047.77,2796.26,920.89,4.6
+2025-02-18,Cairo,Groceries,Online,26428.4,4287.96,3467.98,3.8
+2025-02-18,Mansoura,Electronics,Store,5346.29,952.84,635.26,3.6
+2025-02-19,Giza,Beauty,App,32900.51,5343.96,3391.22,4.9
+2025-02-19,Cairo,Groceries,App,3711.18,1021.16,731.21,4.6
+2025-02-19,Alexandria,Beauty,Store,37087.75,12659.15,3625.22,4.6
+2025-02-19,Mansoura,Electronics,App,38446.46,12774.99,3487.53,4.8
+2025-02-20,Alexandria,Groceries,App,9765.02,3142.47,1098.41,4.1
+2025-02-20,Giza,Groceries,App,7656.4,2217.73,1056.03,3.7
+2025-02-20,Cairo,Electronics,Online,27610.67,5631.65,1853.03,3.7
+2025-02-20,Alexandria,Groceries,Store,11226.58,1921.89,1366.53,4.7
+2025-02-21,New Capital,Groceries,Store,16878.71,5500.15,2583.9,3.8
+2025-02-21,Mansoura,Groceries,Online,11250.12,1878.17,2013.45,4.6
+2025-02-21,Mansoura,Groceries,Store,5471.19,952.97,763.9,4.7
+2025-02-21,New Capital,Beauty,App,6886.45,2119.83,886.4,4.7
+2025-02-22,Alexandria,Beauty,Store,13790.23,4091.79,2388.33,4.0
+2025-02-22,Alexandria,Beauty,Online,18945.88,4094.4,2229.03,4.9
+2025-02-22,Cairo,Electronics,App,44427.15,10844.21,3826.31,3.4
+2025-02-22,Giza,Groceries,Store,12723.07,1939.41,1638.77,3.4
+2025-02-23,New Capital,Fashion,Online,5628.84,1653.11,525.21,3.5
+2025-02-23,Mansoura,Fashion,App,14220.81,3144.13,2278.55,3.7
+2025-02-23,Giza,Beauty,Online,9560.39,1849.59,1630.1,4.9
+2025-02-23,Giza,Fashion,App,31303.23,10236.21,3077.91,4.9
+2025-02-24,Cairo,Fashion,App,14651.28,4897.88,1404.46,4.1
+2025-02-24,Cairo,Groceries,Store,16950.57,3923.36,1695.71,4.7
+2025-02-24,Alexandria,Groceries,App,16515.39,5715.1,2794.53,3.7
+2025-02-24,Cairo,Home Appliances,Store,5485.59,1261.1,1076.25,4.4
+2025-02-25,Mansoura,Groceries,Store,28215.63,6503.51,3956.98,4.1
+2025-02-25,Cairo,Groceries,App,26123.66,8393.01,3491.93,4.1
+2025-02-25,Alexandria,Home Appliances,App,7396.19,2047.27,818.03,3.8
+2025-02-25,Giza,Fashion,App,18784.26,6355.64,2961.84,3.9
+2025-02-26,New Capital,Fashion,Online,14630.89,3118.1,2091.48,4.7
+2025-02-26,Mansoura,Beauty,App,17780.61,4001.61,3136.03,4.0
+2025-02-26,Giza,Electronics,Store,20021.69,4248.61,1899.7,3.7
+2025-02-26,Cairo,Fashion,Online,23836.83,4399.22,3146.48,4.5
+2025-02-27,New Capital,Beauty,App,28858.99,7328.63,2725.89,3.5
+2025-02-27,Cairo,Electronics,App,22145.03,4548.77,1785.46,4.8
+2025-02-27,Mansoura,Beauty,Online,28392.84,6962.11,3723.05,3.5
+2025-02-27,Alexandria,Fashion,Store,14622.54,3494.5,1458.58,4.5
+2025-02-28,Giza,Fashion,Store,21333.14,3366.92,2542.33,4.2
+2025-02-28,Alexandria,Electronics,App,31763.98,5734.56,2719.43,3.5
+2025-02-28,Mansoura,Fashion,Online,39167.76,8989.23,3621.45,4.3
+2025-02-28,Cairo,Beauty,Online,23004.52,7255.84,2730.74,4.6
+2025-03-01,Cairo,Groceries,App,27864.5,9585.76,3702.08,4.4
+2025-03-01,Giza,Fashion,Online,12302.77,2293.63,1424.08,3.6
+2025-03-01,New Capital,Home Appliances,Online,15307.88,4164.56,2005.02,4.4
+2025-03-01,Giza,Home Appliances,Online,22354.92,5623.86,3277.76,3.6
+2025-03-02,Mansoura,Groceries,App,20807.33,5300.4,2633.57,4.1
+2025-03-02,Mansoura,Groceries,Online,22841.61,6892.37,2295.67,3.4
+2025-03-02,Alexandria,Beauty,Store,27708.6,6140.75,3103.61,4.1
+2025-03-02,Mansoura,Electronics,Store,26533.96,5582.72,3350.99,4.0
+2025-03-03,New Capital,Electronics,App,24498.3,5448.69,1879.23,4.6
+2025-03-03,Cairo,Home Appliances,Online,16255.58,2744.6,2018.53,4.2
+2025-03-03,Cairo,Beauty,App,9910.22,3409.46,1053.56,4.6
+2025-03-03,Mansoura,Fashion,Store,11803.71,2371.31,1893.93,4.9
+2025-03-04,Giza,Groceries,App,18969.84,5140.97,2342.19,3.4
+2025-03-04,Cairo,Electronics,App,24414.18,6739.09,2730.42,4.2
+2025-03-04,Cairo,Beauty,Online,9742.48,2467.15,1459.15,4.2
+2025-03-04,Alexandria,Beauty,App,15351.55,3736.97,2155.36,4.3
+2025-03-05,New Capital,Beauty,App,16721.98,3079.5,2759.01,4.3
+2025-03-05,Mansoura,Beauty,Online,40458.64,10555.85,3711.12,4.4
+2025-03-05,Alexandria,Beauty,Store,16812.28,5066.39,1950.37,5.0
+2025-03-05,Alexandria,Home Appliances,Online,5652.25,1742.94,514.78,4.2
+2025-03-06,Giza,Groceries,App,5141.4,1327.57,776.31,4.5
+2025-03-06,Giza,Electronics,App,27764.92,5517.11,1908.76,3.9
+2025-03-06,Cairo,Groceries,App,11406.45,3922.25,1257.24,4.2
+2025-03-06,Alexandria,Fashion,Store,20495.4,5222.32,1918.23,3.9
+2025-03-07,New Capital,Fashion,Store,9487.37,3245.43,1642.7,4.9
+2025-03-07,Mansoura,Beauty,Online,7389.31,1709.0,1066.14,4.2
+2025-03-07,Mansoura,Home Appliances,Online,38051.77,9282.47,3992.14,3.9
+2025-03-07,Giza,Fashion,App,28740.76,8590.56,3902.26,3.9
+2025-03-08,Alexandria,Groceries,Online,27186.39,7023.07,3017.19,3.8
+2025-03-08,Mansoura,Groceries,App,29807.51,9271.16,3700.21,4.6
+2025-03-08,Cairo,Fashion,App,7149.78,1258.73,992.69,3.5
+2025-03-08,New Capital,Beauty,Online,7818.46,1364.72,1199.29,4.6
+2025-03-09,Giza,Fashion,App,25836.85,8772.89,2597.01,4.1
+2025-03-09,Cairo,Home Appliances,Online,27268.51,8578.23,2802.14,3.5
+2025-03-09,Giza,Groceries,Online,12915.22,4473.25,2334.03,4.5
+2025-03-09,Giza,Groceries,App,13983.75,4202.32,1620.22,4.6
+2025-03-10,Mansoura,Fashion,App,18150.72,3996.47,1913.31,4.1
+2025-03-10,Alexandria,Groceries,Online,36680.91,12726.1,3909.81,4.4
+2025-03-10,Giza,Fashion,App,21075.85,4989.12,2779.82,3.8
+2025-03-10,Alexandria,Electronics,Store,49776.14,9258.76,3796.72,3.5
+2025-03-11,New Capital,Fashion,App,21599.85,4367.17,3090.48,4.3
+2025-03-11,Mansoura,Electronics,Store,7072.92,2474.65,969.79,3.6
+2025-03-11,New Capital,Beauty,Store,38926.19,9475.69,3770.46,4.6
+2025-03-11,Mansoura,Fashion,Online,25985.9,6671.96,3558.94,3.4
+2025-03-12,Mansoura,Beauty,Store,35406.53,6988.46,3455.76,4.2
+2025-03-12,Mansoura,Electronics,Store,12886.95,2375.36,1546.46,3.7
+2025-03-12,Giza,Home Appliances,App,19352.04,6674.09,3626.81,3.4
+2025-03-12,Mansoura,Electronics,Online,15735.43,3671.03,1185.99,4.9
+2025-03-13,Cairo,Fashion,Online,25560.59,4322.65,2544.99,4.3
+2025-03-13,Alexandria,Beauty,Store,9608.79,1610.22,1342.31,5.0
+2025-03-13,Alexandria,Beauty,Store,19494.54,6174.69,2142.11,4.4
+2025-03-13,New Capital,Beauty,App,25285.78,4211.35,3829.8,4.6
+2025-03-14,New Capital,Electronics,Online,37022.89,6950.39,2962.82,4.2
+2025-03-14,Alexandria,Beauty,App,12257.23,3795.12,1565.31,4.1
+2025-03-14,Cairo,Electronics,Store,14256.28,4391.96,1157.89,4.0
+2025-03-14,Mansoura,Fashion,App,17446.73,3043.0,2587.45,4.1
+2025-03-15,Mansoura,Electronics,Online,32617.63,5633.23,2885.24,3.5
+2025-03-15,Cairo,Groceries,Online,22733.0,4389.04,3586.86,4.9
+2025-03-15,Giza,Beauty,App,12780.75,2431.73,1460.27,3.6
+2025-03-15,Mansoura,Home Appliances,Online,17554.0,4092.43,1613.86,4.1
+2025-03-16,Cairo,Home Appliances,Online,31514.19,7321.96,3565.56,4.8
+2025-03-16,Giza,Home Appliances,Store,18137.14,6289.63,2603.15,4.3
+2025-03-16,New Capital,Groceries,Store,14000.74,3497.21,1945.27,4.7
+2025-03-16,Giza,Home Appliances,Online,5338.98,972.07,643.0,3.5
+2025-03-17,Giza,Electronics,Store,26625.26,6044.77,2006.14,4.4
+2025-03-17,Mansoura,Groceries,Store,18081.54,5896.18,2679.62,4.3
+2025-03-17,Alexandria,Electronics,Store,36398.85,7026.89,3585.73,3.9
+2025-03-17,New Capital,Electronics,App,28666.21,4999.69,3082.86,4.1
+2025-03-18,New Capital,Fashion,Store,38997.78,8336.85,3916.53,3.4
+2025-03-18,Cairo,Home Appliances,Online,6335.3,1016.3,1117.31,3.5
+2025-03-18,New Capital,Groceries,App,5676.85,1347.61,665.47,5.0
+2025-03-18,New Capital,Electronics,Online,23845.7,7315.8,1560.73,3.8
+2025-03-19,Giza,Home Appliances,Store,10357.95,3613.63,1738.96,4.0
+2025-03-19,Mansoura,Beauty,Store,13732.14,2449.25,1486.65,3.5
+2025-03-19,New Capital,Beauty,Store,31126.83,7950.08,3779.04,4.7
+2025-03-19,New Capital,Electronics,Online,10466.01,2373.65,1038.02,5.0
+2025-03-20,New Capital,Fashion,Online,14438.87,3254.88,2606.77,4.2
+2025-03-20,Cairo,Home Appliances,App,17865.4,4310.58,2293.28,4.1
+2025-03-20,Cairo,Electronics,App,44531.23,9062.97,3718.48,4.4
+2025-03-20,Mansoura,Electronics,App,18737.13,3925.04,2628.43,4.8
+2025-03-21,Mansoura,Electronics,App,31828.94,6127.67,3728.82,4.5
+2025-03-21,Cairo,Fashion,Store,25402.48,3882.33,3369.05,4.9
+2025-03-21,Cairo,Beauty,Store,28783.39,5370.61,2845.22,4.0
+2025-03-21,Cairo,Home Appliances,Store,30014.91,7331.23,2878.65,4.2
+2025-03-22,Cairo,Groceries,Store,7604.11,1212.72,826.15,4.0
+2025-03-22,Mansoura,Home Appliances,Store,7333.01,2030.19,1128.05,3.9
+2025-03-22,Alexandria,Electronics,App,32318.28,9747.02,3042.03,3.5
+2025-03-22,Mansoura,Fashion,App,30867.75,7703.87,3284.52,4.4
+2025-03-23,Alexandria,Electronics,Online,11590.13,2251.39,1519.24,3.8
+2025-03-23,New Capital,Electronics,Store,9490.87,3273.91,1343.41,4.6
+2025-03-23,Alexandria,Groceries,Store,7051.56,1069.86,1100.24,4.4
+2025-03-23,Giza,Home Appliances,App,9664.69,2996.69,1674.25,4.3
+2025-03-24,New Capital,Electronics,Online,20531.06,5308.94,2348.33,3.5
+2025-03-24,Alexandria,Beauty,App,6922.65,2241.48,955.95,5.0
+2025-03-24,New Capital,Home Appliances,Online,32049.06,11057.38,3579.11,4.2
+2025-03-24,Mansoura,Beauty,Online,11570.61,2246.74,1484.11,4.8
+2025-03-25,Mansoura,Beauty,App,8376.07,1368.76,1157.83,3.4
+2025-03-25,Alexandria,Groceries,App,17124.97,5070.58,2548.03,3.9
+2025-03-25,Giza,Beauty,App,20231.89,6388.38,2109.04,4.5
+2025-03-25,Mansoura,Home Appliances,Online,14915.01,4795.16,2155.46,3.6
+2025-03-26,Mansoura,Beauty,Online,20164.78,5194.72,3167.67,3.5
+2025-03-26,Alexandria,Electronics,Online,40899.06,6206.46,3784.79,4.2
+2025-03-26,New Capital,Home Appliances,Online,26560.57,7668.55,2477.21,4.1
+2025-03-26,Alexandria,Fashion,App,18544.99,5953.42,2223.06,3.6
+2025-03-27,Cairo,Beauty,Online,20802.48,3840.34,3073.15,3.5
+2025-03-27,Alexandria,Home Appliances,Online,11624.9,2807.76,1224.42,4.6
+2025-03-27,New Capital,Home Appliances,App,6335.73,983.53,1204.62,4.3
+2025-03-27,Giza,Electronics,Store,14407.69,3941.52,1132.76,4.0
+2025-03-28,Alexandria,Groceries,Online,33002.1,11443.4,3446.95,4.7
+2025-03-28,Cairo,Groceries,Online,4047.09,1027.05,500.57,4.7
+2025-03-28,Alexandria,Electronics,Store,42755.45,12520.3,2814.82,4.5
+2025-03-28,Alexandria,Electronics,Store,28658.29,5939.37,1949.32,4.7
+2025-03-29,Mansoura,Home Appliances,App,23385.86,4702.65,3341.93,4.7
+2025-03-29,Giza,Groceries,Store,33108.56,9131.43,3724.36,4.8
+2025-03-29,Mansoura,Home Appliances,App,20430.19,4329.57,2208.17,4.5
+2025-03-29,New Capital,Fashion,Online,19645.96,4656.85,2422.1,4.0
+2025-03-30,New Capital,Home Appliances,Online,20015.97,5784.67,2378.26,4.1
+2025-03-30,Giza,Home Appliances,Store,6059.81,1772.81,829.81,3.6
+2025-03-30,Cairo,Fashion,App,9578.72,1514.86,1727.21,3.5
+2025-03-30,Giza,Fashion,Store,11288.4,3349.36,1622.61,4.7
+2025-03-31,Giza,Fashion,Online,16173.4,2618.96,2614.97,3.8
+2025-03-31,New Capital,Beauty,Online,14024.8,3886.34,2557.11,4.0
+2025-03-31,Mansoura,Home Appliances,App,13048.57,4082.81,1793.3,4.9
+2025-03-31,Mansoura,Beauty,Store,6446.99,1534.65,766.29,4.5
+2025-04-01,New Capital,Fashion,Store,9529.83,2468.85,1211.17,4.2
+2025-04-01,Mansoura,Electronics,App,48671.08,8090.71,3985.68,4.3
+2025-04-01,Alexandria,Fashion,Online,16859.5,4752.54,2513.79,4.1
+2025-04-01,Cairo,Home Appliances,Store,24165.92,4431.39,2508.68,3.9
+2025-04-02,Cairo,Groceries,App,9130.45,2276.37,912.76,4.1
+2025-04-02,Alexandria,Electronics,Store,19027.28,5549.84,2340.73,3.7
+2025-04-02,Giza,Electronics,App,27643.99,4202.85,3011.46,5.0
+2025-04-02,Mansoura,Electronics,App,5111.35,896.84,581.03,3.5
+2025-04-03,New Capital,Fashion,App,42136.47,10999.2,3860.27,4.4
+2025-04-03,Giza,Fashion,App,21011.83,5826.34,3131.93,3.5
+2025-04-03,Mansoura,Home Appliances,Online,16473.28,3356.95,2543.99,4.1
+2025-04-03,Alexandria,Fashion,Online,21852.01,7173.5,2940.29,4.6
+2025-04-04,Giza,Fashion,Store,22670.68,3624.84,2734.76,4.3
+2025-04-04,Giza,Beauty,Store,38250.29,5795.73,3483.19,4.8
+2025-04-04,Alexandria,Beauty,App,11771.68,3566.22,1429.35,4.0
+2025-04-04,Alexandria,Fashion,Online,18345.26,2973.01,1740.76,4.3
+2025-04-05,Giza,Groceries,App,4253.28,1324.02,620.95,4.5
+2025-04-05,Cairo,Home Appliances,App,38778.0,10727.95,3772.68,3.7
+2025-04-05,Giza,Electronics,Store,34106.63,9892.26,2276.32,4.7
+2025-04-05,Alexandria,Beauty,Online,5931.85,1496.59,793.02,3.6
+2025-04-06,Alexandria,Fashion,Store,30463.49,7264.04,3249.94,3.8
+2025-04-06,Cairo,Fashion,Store,22551.46,4679.48,2109.65,4.6
+2025-04-06,Giza,Home Appliances,App,9087.25,2716.81,1166.51,4.1
+2025-04-06,Mansoura,Beauty,Online,7816.59,1534.92,796.72,3.4
+2025-04-07,Cairo,Home Appliances,App,6456.48,1977.31,814.63,4.3
+2025-04-07,New Capital,Home Appliances,Online,23710.37,7445.53,3039.46,4.9
+2025-04-07,Cairo,Beauty,App,18531.13,4938.76,3107.69,3.7
+2025-04-07,Giza,Fashion,App,19380.71,6293.06,2843.71,4.1
+2025-04-08,Cairo,Home Appliances,App,31041.5,9310.81,3050.91,4.5
+2025-04-08,New Capital,Home Appliances,Online,11027.28,2268.92,1803.58,4.5
+2025-04-08,Giza,Groceries,App,33129.32,9990.2,3101.66,4.2
+2025-04-08,Cairo,Beauty,Online,20316.83,3579.42,2860.34,3.8
+2025-04-09,Giza,Groceries,App,12049.58,3297.98,1149.61,4.0
+2025-04-09,Giza,Groceries,Online,29399.0,6258.19,2727.3,5.0
+2025-04-09,Mansoura,Groceries,Store,14863.73,2798.13,2548.53,4.4
+2025-04-09,Giza,Electronics,Online,26351.38,7189.78,2137.42,4.1
+2025-04-10,Cairo,Home Appliances,Store,21547.3,4271.41,2104.6,3.9
+2025-04-10,New Capital,Fashion,Store,11841.94,3947.4,1817.84,4.7
+2025-04-10,Alexandria,Electronics,App,23312.38,5828.79,2929.58,4.6
+2025-04-10,Cairo,Electronics,Store,9094.19,1727.06,622.88,4.8
+2025-04-11,Alexandria,Electronics,Store,21155.16,4093.54,1401.37,3.9
+2025-04-11,Alexandria,Electronics,Store,22561.83,5637.71,2098.98,3.8
+2025-04-11,Giza,Home Appliances,Store,26711.37,5712.24,2640.5,4.3
+2025-04-11,Cairo,Electronics,Online,28196.98,6807.16,3684.7,4.2
+2025-04-12,Cairo,Beauty,Store,12462.69,2561.25,1856.22,4.8
+2025-04-12,New Capital,Groceries,Store,33686.35,8827.45,3221.61,4.4
+2025-04-12,Cairo,Home Appliances,Online,7843.25,1332.07,1030.66,4.1
+2025-04-12,New Capital,Groceries,App,3726.4,1059.83,644.32,4.8
+2025-04-13,New Capital,Fashion,Online,25984.05,7597.47,3047.47,3.6
+2025-04-13,Giza,Electronics,App,44552.23,14815.76,2936.85,3.9
+2025-04-13,Giza,Home Appliances,App,20055.43,3363.81,2290.44,4.0
+2025-04-13,Giza,Beauty,Store,18909.28,4746.9,2236.83,4.9
+2025-04-14,Alexandria,Beauty,Online,6231.09,2113.83,773.36,4.7
+2025-04-14,Giza,Fashion,Store,21360.94,7153.24,2267.88,5.0
+2025-04-14,Alexandria,Groceries,Online,20906.63,5887.86,3368.68,5.0
+2025-04-14,New Capital,Electronics,Store,32779.44,11081.27,2510.44,3.6
+2025-04-15,Alexandria,Groceries,Store,34471.81,10262.45,3253.59,3.7
+2025-04-15,Cairo,Beauty,Online,14455.85,3716.86,1714.56,4.6
+2025-04-15,Alexandria,Fashion,App,8210.42,2414.04,1599.92,4.2
+2025-04-15,Alexandria,Electronics,Online,8854.43,3072.3,1156.22,4.8
+2025-04-16,New Capital,Fashion,Store,23211.64,5422.33,3343.61,5.0
+2025-04-16,Cairo,Electronics,Online,25747.85,7953.14,1744.72,3.8
+2025-04-16,Alexandria,Fashion,App,8893.66,2926.07,1118.78,3.8
+2025-04-16,New Capital,Electronics,App,10381.94,2013.77,1402.11,3.8
+2025-04-17,New Capital,Groceries,App,14898.23,2298.48,2231.86,4.7
+2025-04-17,Giza,Beauty,Store,28046.92,7020.23,2986.53,4.4
+2025-04-17,Cairo,Home Appliances,App,32517.15,8141.06,3788.32,4.9
+2025-04-17,Alexandria,Electronics,Store,44821.47,12423.27,3733.76,4.0
+2025-04-18,Giza,Home Appliances,Store,31150.44,10564.69,3318.8,4.6
+2025-04-18,Alexandria,Groceries,Store,15222.46,2500.89,1462.87,4.6
+2025-04-18,Giza,Groceries,App,15712.89,3917.6,3001.32,3.8
+2025-04-18,New Capital,Electronics,Online,27057.06,9110.01,2443.34,3.6
+2025-04-19,New Capital,Beauty,App,23838.79,7425.1,2714.53,4.9
+2025-04-19,Giza,Home Appliances,App,29876.75,9599.84,3480.93,4.2
+2025-04-19,New Capital,Groceries,App,20862.89,4594.72,3990.22,4.6
+2025-04-19,Giza,Beauty,Store,13428.25,4184.5,2289.82,5.0
+2025-04-20,Mansoura,Fashion,Store,19440.3,6798.43,2908.26,4.7
+2025-04-20,Mansoura,Fashion,App,20344.51,6314.85,3371.79,4.8
+2025-04-20,Mansoura,Fashion,App,13211.8,4585.3,2311.32,4.0
+2025-04-20,Giza,Electronics,App,11766.98,1881.69,978.0,3.4
+2025-04-21,Cairo,Groceries,Online,18001.24,4350.1,2445.37,4.6
+2025-04-21,New Capital,Electronics,Store,12108.45,3941.81,1108.6,4.2
+2025-04-21,Giza,Electronics,Store,36288.29,10843.55,2759.14,4.3
+2025-04-21,Mansoura,Electronics,Online,19773.99,4073.18,1603.33,4.3
+2025-04-22,Alexandria,Home Appliances,Store,33095.61,7302.17,3957.33,3.5
+2025-04-22,Cairo,Groceries,Store,16791.97,3993.32,1713.49,4.4
+2025-04-22,Giza,Fashion,Store,16432.29,4476.18,2204.76,4.2
+2025-04-22,New Capital,Fashion,App,25206.42,5470.11,3497.56,3.6
+2025-04-23,Giza,Beauty,Store,10304.37,1817.2,971.35,4.7
+2025-04-23,Mansoura,Beauty,Store,5798.91,968.06,789.78,3.6
+2025-04-23,Mansoura,Beauty,Online,8969.13,2457.33,833.22,3.5
+2025-04-23,Mansoura,Home Appliances,App,16495.46,2817.13,3201.68,4.4
+2025-04-24,Giza,Groceries,Online,23040.53,7064.66,3946.08,4.8
+2025-04-24,Giza,Electronics,Store,5825.66,1326.57,569.96,3.6
+2025-04-24,Mansoura,Beauty,Online,33196.02,5645.51,3161.02,3.5
+2025-04-24,New Capital,Fashion,Store,9519.04,2540.82,1885.2,4.5
+2025-04-25,Giza,Beauty,Online,18167.65,4976.27,2543.08,4.3
+2025-04-25,Cairo,Home Appliances,Store,14812.12,4506.74,1612.4,3.7
+2025-04-25,Mansoura,Electronics,Store,21866.72,7394.99,2171.83,5.0
+2025-04-25,Alexandria,Groceries,App,7074.75,1969.64,716.44,3.6
+2025-04-26,Alexandria,Fashion,Online,10162.67,1998.16,1165.19,4.9
+2025-04-26,Alexandria,Electronics,App,11291.5,2962.18,1562.84,3.6
+2025-04-26,New Capital,Fashion,Online,17695.08,3574.03,3463.63,3.7
+2025-04-26,Alexandria,Fashion,Store,7111.92,1781.86,737.4,3.6
+2025-04-27,New Capital,Fashion,Online,32643.36,10031.18,3734.84,4.4
+2025-04-27,Mansoura,Home Appliances,Online,15693.96,2715.13,2487.29,4.6
+2025-04-27,Giza,Beauty,Store,28581.8,5235.06,3287.73,3.8
+2025-04-27,New Capital,Electronics,Store,30742.92,7186.39,3844.33,4.3
+2025-04-28,Cairo,Fashion,Store,13677.02,2992.63,2191.75,3.7
+2025-04-28,New Capital,Beauty,App,14257.45,3972.18,2083.09,4.3
+2025-04-28,New Capital,Groceries,Online,24082.49,3834.92,2865.73,4.9
+2025-04-28,Cairo,Electronics,Online,20842.64,3453.89,1383.87,4.3
+2025-04-29,Alexandria,Electronics,App,21408.09,3626.48,1662.27,5.0
+2025-04-29,Alexandria,Fashion,Online,21882.72,5820.65,3849.03,3.8
+2025-04-29,Mansoura,Beauty,App,12796.76,2754.31,1788.99,3.8
+2025-04-29,Cairo,Home Appliances,Store,13260.53,2610.23,1207.47,4.0
+2025-04-30,Giza,Home Appliances,Online,15574.5,4169.69,2757.08,4.5
+2025-04-30,New Capital,Fashion,App,6801.13,1514.72,1122.98,4.5
+2025-04-30,Mansoura,Groceries,App,16983.28,2814.17,2584.07,3.9
+2025-04-30,Giza,Beauty,Store,36656.2,6246.56,3503.62,3.5
+2025-05-01,New Capital,Home Appliances,Store,9762.0,3182.64,1243.31,4.3
+2025-05-01,Giza,Fashion,App,10784.34,2352.14,1008.67,3.7
+2025-05-01,Giza,Home Appliances,Online,14856.37,3877.08,2141.18,4.9
+2025-05-01,Giza,Home Appliances,App,22428.7,7399.4,2668.32,4.2
+2025-05-02,Mansoura,Fashion,Store,14740.32,3825.48,1494.06,4.3
+2025-05-02,New Capital,Beauty,App,28028.54,5789.33,2564.11,4.6
+2025-05-02,Mansoura,Home Appliances,Store,20227.6,5130.1,1870.52,4.4
+2025-05-02,New Capital,Groceries,Online,7549.13,2593.08,931.61,4.1
+2025-05-03,Giza,Electronics,Online,16289.18,5520.14,2282.6,3.6
+2025-05-03,Giza,Home Appliances,Store,16389.38,5658.7,1986.07,4.5
+2025-05-03,Mansoura,Home Appliances,Store,24195.26,5372.24,2227.31,3.8
+2025-05-03,Cairo,Home Appliances,App,25948.46,5209.16,2759.66,4.9
+2025-05-04,Giza,Electronics,Online,11791.94,3008.04,1063.92,3.4
+2025-05-04,Giza,Electronics,Store,47350.45,14680.75,3319.95,4.7
+2025-05-04,Mansoura,Fashion,App,23008.19,7997.07,2308.72,3.8
+2025-05-04,New Capital,Beauty,Store,8198.13,2211.64,833.23,4.1
+2025-05-05,Giza,Beauty,Online,20153.71,6440.47,3549.75,4.2
+2025-05-05,New Capital,Fashion,Store,27175.04,4372.08,3469.2,3.5
+2025-05-05,Cairo,Home Appliances,App,16033.95,2898.67,3024.74,4.3
+2025-05-05,Alexandria,Beauty,Store,14957.09,3783.04,1927.45,4.6
+2025-05-06,Giza,Home Appliances,Online,15103.1,2534.14,1905.78,4.7
+2025-05-06,Giza,Electronics,App,28452.45,5610.79,1920.55,3.6
+2025-05-06,New Capital,Fashion,App,11092.9,2095.07,2113.31,4.4
+2025-05-06,Giza,Fashion,App,36013.8,5478.52,3678.67,4.6
+2025-05-07,Giza,Electronics,Store,36461.73,5584.13,3020.9,4.5
+2025-05-07,Alexandria,Beauty,App,27972.73,9777.73,3570.62,5.0
+2025-05-07,Mansoura,Beauty,Store,24004.47,6603.22,3914.04,4.0
+2025-05-07,Alexandria,Groceries,Store,14690.34,5018.68,2399.64,3.5
+2025-05-08,New Capital,Home Appliances,App,28609.36,5931.76,3109.42,5.0
+2025-05-08,Mansoura,Beauty,App,30018.52,9516.87,2868.26,4.0
+2025-05-08,Giza,Beauty,Online,17847.52,3264.98,2119.72,3.9
+2025-05-08,Mansoura,Groceries,Store,10453.99,1980.61,986.96,4.5
+2025-05-09,Mansoura,Beauty,Online,5233.23,1123.17,614.75,4.1
+2025-05-09,Giza,Fashion,Online,11363.5,3684.62,1054.25,4.0
+2025-05-09,Alexandria,Beauty,App,21582.99,4816.89,2513.89,3.6
+2025-05-09,New Capital,Home Appliances,Store,37545.69,11796.74,3978.93,4.6
+2025-05-10,Alexandria,Home Appliances,Online,25909.49,8056.99,2875.0,4.7
+2025-05-10,Cairo,Fashion,Online,12388.44,2719.37,2067.78,3.5
+2025-05-10,Cairo,Fashion,Store,10773.06,3087.71,1220.28,4.7
+2025-05-10,Alexandria,Beauty,Store,8060.06,1626.22,804.88,4.3
+2025-05-11,Alexandria,Electronics,Store,18430.64,3234.67,1333.09,3.5
+2025-05-11,Cairo,Electronics,App,6729.46,1981.35,801.46,4.5
+2025-05-11,Giza,Groceries,Online,6158.78,2123.69,1119.93,4.9
+2025-05-11,Mansoura,Fashion,Online,22339.17,3552.4,2305.09,3.5
+2025-05-12,Cairo,Groceries,Store,37896.2,10333.42,3578.18,4.3
+2025-05-12,Alexandria,Beauty,App,22507.24,3591.4,3182.53,5.0
+2025-05-12,New Capital,Home Appliances,Online,27252.69,6345.7,3073.09,3.9
+2025-05-12,Mansoura,Fashion,App,16677.07,3403.0,2037.14,3.9
+2025-05-13,Alexandria,Home Appliances,App,38835.92,13144.71,3985.91,4.2
+2025-05-13,Alexandria,Fashion,Online,16729.36,3254.7,2257.32,3.6
+2025-05-13,Giza,Home Appliances,Store,25147.03,7524.15,3859.95,3.6
+2025-05-13,Mansoura,Fashion,App,5663.7,1232.31,656.35,3.7
+2025-05-14,New Capital,Beauty,Online,6758.41,1106.79,953.69,4.4
+2025-05-14,New Capital,Electronics,Store,7940.06,1919.77,750.79,4.1
+2025-05-14,Mansoura,Fashion,App,20598.86,6187.78,2309.73,4.3
+2025-05-14,Cairo,Beauty,App,14655.76,3761.87,1521.8,4.7
+2025-05-15,Cairo,Home Appliances,Store,23743.82,6097.53,2401.69,3.6
+2025-05-15,Mansoura,Electronics,Store,31666.65,6107.75,2803.91,4.4
+2025-05-15,Giza,Fashion,Store,13139.52,2412.35,1677.67,4.5
+2025-05-15,Cairo,Home Appliances,App,28312.96,9416.15,2912.68,4.3
+2025-05-16,Mansoura,Groceries,Online,17847.1,4956.82,1633.51,3.8
+2025-05-16,Giza,Fashion,Online,21560.31,4721.64,3907.47,3.9
+2025-05-16,Cairo,Electronics,App,38131.54,9459.09,3785.61,4.2
+2025-05-16,New Capital,Electronics,Store,21573.98,4339.14,1610.44,3.9
+2025-05-17,Mansoura,Groceries,App,17597.87,3540.11,2177.14,4.1
+2025-05-17,Alexandria,Beauty,Online,14583.41,5051.36,1559.39,4.3
+2025-05-17,Mansoura,Beauty,Online,7524.72,2394.53,737.97,3.4
+2025-05-17,Alexandria,Beauty,Store,5617.26,1119.46,1068.24,4.7
+2025-05-18,Alexandria,Electronics,App,12374.57,4200.98,1283.16,4.5
+2025-05-18,New Capital,Home Appliances,Store,6293.97,1549.4,774.75,4.3
+2025-05-18,Cairo,Fashion,App,18923.4,5434.15,2963.89,4.7
+2025-05-18,Mansoura,Groceries,Store,12351.94,2208.47,1533.85,3.9
+2025-05-19,Alexandria,Home Appliances,Online,7989.58,2081.75,1554.67,3.9
+2025-05-19,Mansoura,Groceries,App,33259.38,9381.11,3264.24,4.1
+2025-05-19,Cairo,Fashion,Store,21304.2,7340.05,2742.66,3.8
+2025-05-19,Cairo,Electronics,Online,37553.92,10874.21,2786.67,5.0
+2025-05-20,New Capital,Beauty,Online,2875.56,549.75,529.19,3.7
+2025-05-20,New Capital,Beauty,Online,16629.06,3477.21,1715.83,3.8
+2025-05-20,Alexandria,Beauty,Online,15281.55,2950.31,2367.67,4.9
+2025-05-20,Cairo,Groceries,Online,11620.04,2240.82,1347.38,4.3
+2025-05-21,Alexandria,Beauty,Online,40988.1,12073.49,3865.95,4.9
+2025-05-21,Giza,Beauty,Store,15650.56,3000.83,2564.73,3.5
+2025-05-21,Alexandria,Beauty,Online,17960.87,5645.1,2359.29,5.0
+2025-05-21,Cairo,Electronics,Online,21321.69,5916.05,2967.98,3.6
+2025-05-22,New Capital,Beauty,Online,14549.96,3536.96,1846.65,3.7
+2025-05-22,Alexandria,Electronics,App,31514.97,5653.62,2932.66,4.5
+2025-05-22,Cairo,Groceries,Store,7507.63,2204.78,1285.83,3.6
+2025-05-22,Alexandria,Electronics,Store,8191.42,1367.32,668.36,4.4
+2025-05-23,New Capital,Home Appliances,Store,11137.59,1753.18,2017.35,4.1
+2025-05-23,Cairo,Groceries,Online,7622.01,1817.22,1460.12,3.6
+2025-05-23,Cairo,Home Appliances,Store,25219.2,6472.53,3706.34,4.5
+2025-05-23,Alexandria,Electronics,Online,21830.9,3913.15,1889.21,4.7
+2025-05-24,Mansoura,Fashion,App,19203.69,4931.11,1748.01,4.3
+2025-05-24,Cairo,Groceries,App,4164.61,1278.43,776.5,3.6
+2025-05-24,New Capital,Groceries,App,8027.46,1751.86,1416.87,3.6
+2025-05-24,Alexandria,Beauty,Store,17577.23,4267.9,3507.08,4.2
+2025-05-25,Giza,Beauty,App,14102.72,2460.72,1900.28,4.7
+2025-05-25,Giza,Fashion,Store,3185.33,862.68,604.88,4.3
+2025-05-25,New Capital,Groceries,Store,11554.12,2908.79,1767.1,3.8
+2025-05-25,Cairo,Electronics,Store,25887.52,7564.18,1842.57,3.5
+2025-05-26,Alexandria,Fashion,Store,33243.66,9798.15,3439.63,3.4
+2025-05-26,New Capital,Electronics,Online,19732.81,3504.89,2269.58,3.7
+2025-05-26,New Capital,Groceries,Store,13541.62,3479.54,2449.7,4.5
+2025-05-26,Mansoura,Home Appliances,Store,20322.32,3461.32,3638.86,3.9
+2025-05-27,New Capital,Fashion,App,23246.91,5682.02,2547.5,3.7
+2025-05-27,New Capital,Fashion,App,8829.92,2785.67,1077.26,4.6
+2025-05-27,Alexandria,Electronics,Store,36075.57,5791.23,2462.79,4.9
+2025-05-27,Alexandria,Groceries,Store,19356.6,4810.3,2081.71,4.8
+2025-05-28,Alexandria,Electronics,Online,30849.52,10469.36,3927.59,4.3
+2025-05-28,Giza,Home Appliances,App,12276.25,3132.79,1277.04,4.3
+2025-05-28,Giza,Beauty,App,11660.92,2208.05,1696.56,3.5
+2025-05-28,New Capital,Groceries,App,16796.71,4410.86,3020.49,4.7
+2025-05-29,Cairo,Fashion,Store,16195.98,4254.08,1765.0,4.8
+2025-05-29,Cairo,Home Appliances,Online,27247.11,5471.66,3263.2,4.8
+2025-05-29,Alexandria,Electronics,App,45432.67,10464.95,3186.3,4.7
+2025-05-29,New Capital,Home Appliances,App,12620.07,2097.26,1331.8,4.3
+2025-05-30,Cairo,Home Appliances,App,19421.84,4229.31,3068.92,3.5
+2025-05-30,Cairo,Beauty,Online,7791.3,2302.49,1000.8,4.8
+2025-05-30,Alexandria,Beauty,App,32797.48,5643.17,3534.48,4.2
+2025-05-30,Alexandria,Fashion,App,29084.3,7630.81,3586.16,4.5
+2025-05-31,Alexandria,Fashion,Online,16921.96,5714.5,1682.15,3.7
+2025-05-31,Giza,Beauty,Online,13971.85,3120.86,2508.55,4.6
+2025-05-31,Alexandria,Beauty,App,9011.18,1890.0,1602.31,3.5
+2025-05-31,New Capital,Electronics,App,34160.99,6021.04,2449.89,3.6
+2025-06-01,Alexandria,Fashion,Online,6794.55,1510.04,675.42,4.0
+2025-06-01,New Capital,Electronics,Store,7412.38,2346.69,958.11,4.6
+2025-06-01,Alexandria,Home Appliances,App,10973.02,2576.94,1131.32,4.9
+2025-06-01,New Capital,Home Appliances,Store,20985.73,3495.5,3544.2,4.2
+2025-06-02,New Capital,Home Appliances,Store,26483.1,7915.14,3371.52,3.4
+2025-06-02,New Capital,Beauty,App,15273.7,3719.24,2372.88,3.8
+2025-06-02,Giza,Groceries,Online,10104.91,1530.21,2014.99,4.2
+2025-06-02,Giza,Fashion,Store,14172.3,4118.42,1865.13,4.5
+2025-06-03,Cairo,Groceries,App,14073.58,4157.33,1369.69,4.5
+2025-06-03,Alexandria,Home Appliances,App,34081.45,5184.75,3779.24,4.0
+2025-06-03,Cairo,Fashion,App,8061.36,2667.29,843.03,4.4
+2025-06-03,New Capital,Home Appliances,Store,11485.7,3835.74,1985.08,4.3
+2025-06-04,Alexandria,Groceries,Store,28963.05,4491.72,2811.59,3.5
+2025-06-04,Cairo,Groceries,Online,5857.53,1762.12,961.36,4.7
+2025-06-04,New Capital,Beauty,Online,7005.92,2271.16,805.53,5.0
+2025-06-04,Mansoura,Home Appliances,Store,26521.22,8579.05,2820.16,5.0
+2025-06-05,Giza,Home Appliances,Online,32469.94,8249.64,3963.61,3.9
+2025-06-05,Cairo,Home Appliances,Store,20613.25,4469.91,3708.52,4.8
+2025-06-05,Cairo,Electronics,App,30718.19,9874.2,3710.24,4.0
+2025-06-05,Mansoura,Groceries,Online,26075.11,5653.77,2879.47,4.0
+2025-06-06,New Capital,Groceries,Store,30154.5,7954.99,2977.29,4.9
+2025-06-06,Giza,Beauty,Online,24606.82,5696.61,2317.3,3.6
+2025-06-06,Mansoura,Home Appliances,App,9275.75,1792.34,1161.08,4.9
+2025-06-06,Mansoura,Beauty,App,21511.93,5844.5,3341.35,4.6
+2025-06-07,Cairo,Home Appliances,App,9283.09,2570.71,1180.69,3.8
+2025-06-07,Giza,Home Appliances,Store,17248.14,3232.51,3217.16,4.7
+2025-06-07,Cairo,Electronics,Store,40860.84,10664.88,3781.78,3.5
+2025-06-07,Giza,Beauty,App,38433.04,9384.12,3734.49,4.5
+2025-06-08,Cairo,Beauty,App,21568.7,5995.98,2447.52,4.5
+2025-06-08,Mansoura,Groceries,App,6311.64,1892.8,653.44,4.0
+2025-06-08,Alexandria,Electronics,App,13989.53,4430.18,1468.84,4.6
+2025-06-08,Alexandria,Fashion,App,6280.81,1549.6,906.32,4.2
+2025-06-09,Giza,Fashion,Online,7534.68,1554.78,727.66,4.3
+2025-06-09,Alexandria,Electronics,Store,19245.93,6593.94,1553.28,4.5
+2025-06-09,Giza,Electronics,Store,8097.26,1408.87,799.68,5.0
+2025-06-09,New Capital,Home Appliances,App,17778.52,5795.81,3165.57,4.8
+2025-06-10,Giza,Beauty,App,16731.01,2530.84,3266.8,4.3
+2025-06-10,New Capital,Electronics,Online,16532.17,5032.07,1358.76,4.4
+2025-06-10,Giza,Groceries,App,10753.41,3562.69,1237.67,4.1
+2025-06-10,Cairo,Electronics,App,8197.35,1263.72,721.47,4.8
+2025-06-11,Cairo,Electronics,Store,12176.89,2023.67,878.41,3.9
+2025-06-11,New Capital,Groceries,App,18175.72,3776.81,3000.18,4.5
+2025-06-11,Alexandria,Home Appliances,App,23192.55,4768.04,3794.56,4.2
+2025-06-11,Alexandria,Electronics,Online,12914.56,2228.93,930.23,4.0
+2025-06-12,Cairo,Electronics,App,29627.83,4455.98,2528.06,3.6
+2025-06-12,New Capital,Fashion,Store,11694.95,2459.68,2129.81,4.6
+2025-06-12,Giza,Groceries,Store,16696.46,4006.21,2106.63,5.0
+2025-06-12,Mansoura,Groceries,Store,20593.83,4267.69,2240.68,4.0
+2025-06-13,Alexandria,Electronics,App,18299.41,5966.97,2160.82,3.7
+2025-06-13,Cairo,Fashion,Online,34502.89,5651.04,3362.55,4.1
+2025-06-13,Cairo,Electronics,Store,29718.05,5341.14,2533.85,4.4
+2025-06-13,Giza,Home Appliances,Online,6622.86,1264.51,1037.68,3.9
+2025-06-14,Cairo,Fashion,Store,34426.91,8369.89,3518.44,3.7
+2025-06-14,Mansoura,Electronics,App,34169.59,7556.99,2300.59,4.1
+2025-06-14,Alexandria,Electronics,App,31357.21,7217.08,3877.04,4.8
+2025-06-14,Mansoura,Home Appliances,Online,23618.91,6165.97,2839.8,3.5
+2025-06-15,Alexandria,Fashion,Store,15138.79,5108.19,1800.29,5.0
+2025-06-15,Giza,Fashion,Store,12619.9,2214.05,1284.23,4.7
+2025-06-15,Giza,Beauty,App,4310.31,1248.6,545.57,4.8
+2025-06-15,Giza,Beauty,Store,14301.78,4185.35,2263.43,4.0
+2025-06-16,New Capital,Electronics,Store,57405.6,14614.08,3840.28,4.6
+2025-06-16,Alexandria,Beauty,App,34453.76,8690.71,3825.67,4.1
+2025-06-16,Mansoura,Groceries,App,3224.06,848.04,521.45,3.6
+2025-06-16,Mansoura,Electronics,App,18759.21,5191.53,1698.81,3.6
+2025-06-17,Mansoura,Fashion,App,33216.96,8600.21,3464.56,3.9
+2025-06-17,New Capital,Fashion,Store,23933.02,7898.28,3702.32,4.4
+2025-06-17,Cairo,Groceries,App,25427.79,7884.13,2415.05,4.4
+2025-06-17,Cairo,Groceries,App,13978.28,2634.25,2585.68,4.8
+2025-06-18,New Capital,Fashion,Online,12349.05,2809.9,1992.47,4.3
+2025-06-18,New Capital,Fashion,Online,36548.81,7408.44,3424.08,4.8
+2025-06-18,New Capital,Home Appliances,Online,12541.26,2388.71,1654.64,3.8
+2025-06-18,Mansoura,Home Appliances,Store,12804.71,2467.62,2197.57,4.2
+2025-06-19,Giza,Electronics,App,30667.16,6784.53,2774.06,4.9
+2025-06-19,Cairo,Fashion,Store,28371.32,5326.66,2820.15,3.6
+2025-06-19,Alexandria,Home Appliances,Store,5698.33,1641.44,749.39,3.6
+2025-06-19,Mansoura,Beauty,Online,4469.84,1054.51,841.73,4.1
+2025-06-20,Mansoura,Home Appliances,Online,28961.45,9027.91,2729.1,3.5
+2025-06-20,New Capital,Beauty,App,30152.63,6221.48,3767.03,4.2
+2025-06-20,New Capital,Groceries,App,11236.41,3573.42,1400.93,3.8
+2025-06-20,Giza,Home Appliances,Store,21511.74,6411.54,2901.23,4.3
+2025-06-21,Cairo,Electronics,App,36892.12,5586.58,2869.96,4.5
+2025-06-21,Alexandria,Electronics,Store,39337.87,9700.01,3072.47,4.6
+2025-06-21,Alexandria,Groceries,App,6952.13,1404.54,1152.97,4.3
+2025-06-21,Giza,Electronics,Store,43096.12,10278.71,3743.56,3.5
+2025-06-22,Giza,Beauty,Store,8287.84,2793.28,808.15,3.8
+2025-06-22,Cairo,Home Appliances,Online,20683.11,5020.08,2418.75,3.9
+2025-06-22,New Capital,Beauty,Store,6766.41,1394.92,1078.81,3.8
+2025-06-22,New Capital,Groceries,Online,6478.06,1866.98,1253.31,4.3
+2025-06-23,New Capital,Electronics,Online,41998.47,10571.26,2891.67,3.6
+2025-06-23,Cairo,Electronics,Store,35485.06,11475.3,3126.32,5.0
+2025-06-23,Cairo,Beauty,App,6230.09,1425.71,599.52,3.9
+2025-06-23,Mansoura,Beauty,App,35087.98,6297.07,3783.37,4.0
+2025-06-24,New Capital,Home Appliances,Store,37177.91,12989.18,3907.0,4.9
+2025-06-24,New Capital,Home Appliances,Online,14585.0,4783.14,2193.11,4.3
+2025-06-24,Cairo,Home Appliances,Store,17085.95,2907.47,2793.83,4.3
+2025-06-24,Mansoura,Fashion,Online,25111.24,7695.96,3415.78,4.5
+2025-06-25,Mansoura,Electronics,App,28287.02,9148.16,3646.26,4.8
+2025-06-25,Mansoura,Fashion,App,7425.08,1832.68,883.38,4.8
+2025-06-25,Mansoura,Groceries,Store,25492.24,8771.33,3199.3,5.0
+2025-06-25,Mansoura,Electronics,App,23890.27,5369.91,1591.55,4.7
+2025-06-26,Alexandria,Electronics,App,16003.96,5146.37,1414.2,4.3
+2025-06-26,Mansoura,Home Appliances,Store,22115.16,6894.22,2469.82,4.1
+2025-06-26,Alexandria,Fashion,Store,19673.97,3295.01,3417.61,4.1
+2025-06-26,New Capital,Fashion,Store,26801.2,5246.08,3145.2,5.0
+2025-06-27,Alexandria,Beauty,Store,7545.41,1663.06,1287.11,4.1
+2025-06-27,Mansoura,Home Appliances,App,39278.03,7967.67,3685.33,4.8
+2025-06-27,Alexandria,Home Appliances,Online,29929.98,9583.27,2725.25,4.3
+2025-06-27,Cairo,Beauty,Online,8628.42,1568.95,831.5,4.8
+2025-06-28,Cairo,Home Appliances,App,11353.75,3650.72,2226.92,4.7
+2025-06-28,Alexandria,Home Appliances,Store,25910.51,8289.52,2998.05,3.7
+2025-06-28,Cairo,Groceries,Store,6480.26,1112.56,743.31,4.4
+2025-06-28,Cairo,Home Appliances,Store,7633.37,1312.07,1330.48,4.5
+2025-06-29,New Capital,Beauty,Store,29693.61,7382.9,3390.4,3.7
+2025-06-29,Cairo,Groceries,Store,3524.39,1035.61,644.72,4.2
+2025-06-29,Mansoura,Electronics,App,30423.53,4956.38,3972.64,4.0
+2025-06-29,Giza,Beauty,App,14107.48,3008.45,2273.3,3.4
+2025-06-30,Mansoura,Beauty,Online,15524.87,4895.08,2168.33,3.5
+2025-06-30,Mansoura,Home Appliances,Store,4032.07,1148.66,747.07,3.4
+2025-06-30,Giza,Electronics,App,7777.1,2124.2,638.6,3.9
+2025-06-30,Mansoura,Groceries,App,19899.95,6804.56,2246.85,4.4
+2025-07-01,Cairo,Fashion,Store,17281.93,3093.9,2010.33,4.6
+2025-07-01,New Capital,Groceries,App,12301.43,3685.18,1404.07,4.2
+2025-07-01,Mansoura,Electronics,Store,28689.98,9446.46,3574.04,4.8
+2025-07-01,Mansoura,Groceries,Online,26740.45,7857.3,3477.3,4.9
+2025-07-02,Alexandria,Fashion,Online,16337.21,4657.24,2834.32,3.9
+2025-07-02,Mansoura,Beauty,Store,6923.51,1309.25,1043.52,4.3
+2025-07-02,New Capital,Fashion,App,11084.53,2480.64,1789.94,4.2
+2025-07-02,Alexandria,Home Appliances,Online,39800.97,11416.84,3906.78,3.9
+2025-07-03,Alexandria,Groceries,App,22639.49,4626.37,3202.17,3.9
+2025-07-03,Cairo,Home Appliances,Online,30284.64,5928.32,2880.31,4.8
+2025-07-03,Mansoura,Home Appliances,App,5755.51,1727.42,1081.83,4.4
+2025-07-03,Alexandria,Electronics,Store,17725.56,3401.4,1245.61,4.7
+2025-07-04,Alexandria,Groceries,Online,33639.73,10328.82,3570.73,4.1
+2025-07-04,Mansoura,Groceries,App,19421.31,3272.85,2354.1,3.9
+2025-07-04,Cairo,Fashion,App,35255.01,5962.63,3499.54,4.2
+2025-07-04,Giza,Electronics,Store,39305.81,11197.41,2639.58,3.9
+2025-07-05,Mansoura,Fashion,App,20675.42,3727.9,2145.12,4.5
+2025-07-05,Alexandria,Groceries,Online,15794.56,2830.31,2223.27,4.4
+2025-07-05,Alexandria,Home Appliances,App,12408.71,3500.38,1849.03,3.8
+2025-07-05,Alexandria,Groceries,Online,8006.0,2150.44,1519.45,4.6
+2025-07-06,New Capital,Beauty,Store,28250.71,7550.68,3745.03,3.9
+2025-07-06,Mansoura,Home Appliances,App,34666.86,6832.91,3712.8,3.7
+2025-07-06,New Capital,Beauty,Online,13412.06,2839.81,2066.74,4.0
+2025-07-06,Mansoura,Home Appliances,App,20205.38,5065.57,2364.08,3.8
+2025-07-07,Cairo,Electronics,Online,27924.69,4666.0,2088.56,4.4
+2025-07-07,Cairo,Fashion,App,15537.77,4665.29,1470.86,4.5
+2025-07-07,Cairo,Fashion,Store,18735.42,2915.19,3338.17,3.8
+2025-07-07,Cairo,Electronics,Online,39838.11,8558.34,3848.53,3.5
+2025-07-08,Giza,Groceries,App,38495.37,6694.31,3943.2,3.9
+2025-07-08,Giza,Beauty,Store,11998.12,2872.71,2351.63,4.0
+2025-07-08,Cairo,Fashion,App,25724.94,7891.93,2647.82,4.9
+2025-07-08,Mansoura,Home Appliances,Store,19005.29,5777.18,3369.0,4.6
+2025-07-09,Cairo,Fashion,Store,10338.17,3512.1,1513.43,3.8
+2025-07-09,Giza,Beauty,Store,9799.28,3353.57,1695.9,4.4
+2025-07-09,Cairo,Home Appliances,Online,16668.14,4796.2,2368.1,4.2
+2025-07-09,New Capital,Beauty,Store,11834.18,2662.86,2251.39,3.6
+2025-07-10,New Capital,Beauty,Store,17329.92,5232.37,2837.98,3.4
+2025-07-10,Giza,Groceries,Online,5744.17,1873.52,1097.83,3.8
+2025-07-10,New Capital,Electronics,Store,25429.07,7945.48,2207.36,3.8
+2025-07-10,Cairo,Beauty,Store,21980.1,5247.57,2467.98,3.4
+2025-07-11,Giza,Beauty,Online,19442.77,3417.07,3287.22,4.1
+2025-07-11,Giza,Fashion,Online,22247.53,5748.51,3117.76,4.7
+2025-07-11,Giza,Fashion,Online,6943.42,2171.88,1101.77,4.5
+2025-07-11,Mansoura,Home Appliances,Online,32783.86,8164.47,3591.32,4.9
+2025-07-12,Giza,Fashion,Online,23339.01,4893.02,2396.81,4.7
+2025-07-12,Alexandria,Electronics,Store,9667.61,3267.87,1123.66,5.0
+2025-07-12,Cairo,Electronics,Store,18109.9,3700.62,1861.64,4.4
+2025-07-12,Mansoura,Home Appliances,Store,16980.69,3142.8,2986.61,4.3
+2025-07-13,New Capital,Fashion,Store,27913.66,7291.37,3550.31,4.8
+2025-07-13,Mansoura,Electronics,App,32950.97,6627.56,2147.31,4.8
+2025-07-13,Cairo,Groceries,App,18884.76,3637.18,3070.23,4.4
+2025-07-13,Alexandria,Electronics,App,34233.06,7724.26,3858.01,3.6
+2025-07-14,Mansoura,Groceries,App,9042.11,2481.8,1668.43,4.6
+2025-07-14,Alexandria,Groceries,App,24429.79,7349.41,3375.1,3.9
+2025-07-14,Cairo,Electronics,Store,24940.41,7708.73,2768.41,3.7
+2025-07-14,Giza,Groceries,Online,14439.83,3373.34,2002.24,3.9
+2025-07-15,New Capital,Home Appliances,App,21460.4,7326.9,2199.24,3.6
+2025-07-15,New Capital,Electronics,App,14831.58,4740.21,1077.19,4.5
+2025-07-15,Alexandria,Beauty,App,17483.6,4922.32,2620.22,4.1
+2025-07-15,Giza,Fashion,App,18350.73,4956.79,2352.66,4.0
+2025-07-16,Alexandria,Home Appliances,Store,17485.01,3577.04,3425.05,4.0
+2025-07-16,Alexandria,Home Appliances,App,27049.72,4772.86,2779.09,3.7
+2025-07-16,Alexandria,Electronics,Online,48475.48,15121.3,3170.92,4.6
+2025-07-16,Alexandria,Electronics,Online,39227.4,11204.52,2580.79,4.3
+2025-07-17,Cairo,Fashion,Store,14275.48,2813.5,2149.21,3.4
+2025-07-17,Mansoura,Electronics,App,32644.57,7230.63,2325.05,4.2
+2025-07-17,Mansoura,Groceries,Store,18365.86,3121.54,1825.37,4.3
+2025-07-17,Cairo,Home Appliances,Online,10515.12,3298.59,1648.18,4.5
+2025-07-18,Mansoura,Fashion,Store,4985.97,1382.86,908.69,4.1
+2025-07-18,New Capital,Beauty,Online,26858.28,6573.15,3096.35,3.5
+2025-07-18,Alexandria,Groceries,Online,22914.52,6356.91,2157.59,3.4
+2025-07-18,Giza,Groceries,App,4455.8,1038.25,773.88,4.7
+2025-07-19,Mansoura,Fashion,Online,42415.89,7541.45,3861.7,4.1
+2025-07-19,Mansoura,Beauty,Store,19539.2,4049.13,2829.18,3.5
+2025-07-19,Cairo,Groceries,Store,10961.05,3708.71,2144.78,4.3
+2025-07-19,Giza,Home Appliances,Store,24232.64,5577.47,2385.52,5.0
+2025-07-20,Cairo,Home Appliances,Online,19758.32,5620.96,2248.97,3.5
+2025-07-20,Giza,Home Appliances,Online,24599.69,5170.86,3361.6,4.1
+2025-07-20,Cairo,Groceries,Online,5691.36,1960.42,765.19,3.4
+2025-07-20,Mansoura,Beauty,Online,19594.1,3859.62,2236.34,4.7
+2025-07-21,Giza,Home Appliances,App,16207.92,2917.35,2455.81,3.6
+2025-07-21,Alexandria,Beauty,Online,19819.69,3325.4,1804.35,3.8
+2025-07-21,Mansoura,Home Appliances,Online,5893.59,1520.01,888.71,3.9
+2025-07-21,Cairo,Home Appliances,Store,15954.23,2500.23,2131.47,3.7
+2025-07-22,Alexandria,Beauty,Online,27689.82,4314.02,2647.7,4.6
+2025-07-22,Cairo,Home Appliances,Online,6446.67,1190.78,895.47,3.9
+2025-07-22,Alexandria,Groceries,App,13212.47,3525.48,2025.65,4.6
+2025-07-22,Alexandria,Fashion,Store,21349.72,4260.14,3964.57,3.9
+2025-07-23,Cairo,Beauty,Online,13988.99,2792.31,2229.38,4.0
+2025-07-23,Cairo,Fashion,Store,7556.11,2414.27,1273.13,4.6
+2025-07-23,Mansoura,Beauty,Online,15983.25,2554.58,2641.02,4.6
+2025-07-23,Mansoura,Home Appliances,Online,4214.92,1232.49,632.48,4.0
+2025-07-24,Alexandria,Beauty,Store,27106.63,4866.88,3614.67,3.8
+2025-07-24,Cairo,Beauty,Store,13195.64,3543.66,1774.96,4.3
+2025-07-24,Giza,Home Appliances,App,12313.99,2067.16,2065.58,4.3
+2025-07-24,Mansoura,Electronics,App,11856.49,3830.49,1454.87,4.9
+2025-07-25,Mansoura,Home Appliances,Online,34059.97,8481.91,3275.57,4.2
+2025-07-25,New Capital,Beauty,Online,8780.1,1430.75,1084.87,4.6
+2025-07-25,Cairo,Fashion,App,20265.91,3334.87,2181.74,4.7
+2025-07-25,Mansoura,Electronics,App,30936.08,7176.62,2034.06,4.3
+2025-07-26,Cairo,Beauty,Online,25510.22,5156.17,2337.01,3.5
+2025-07-26,Mansoura,Electronics,Online,8612.83,1756.86,634.8,4.8
+2025-07-26,Alexandria,Electronics,Store,23364.46,5333.12,3187.27,4.5
+2025-07-26,New Capital,Beauty,App,8104.73,1441.2,1069.35,4.9
+2025-07-27,Mansoura,Electronics,App,32543.59,9751.58,2394.51,4.5
+2025-07-27,Mansoura,Beauty,Online,15552.87,4656.28,1473.15,3.5
+2025-07-27,Giza,Electronics,App,11480.04,2384.54,1272.26,4.9
+2025-07-27,Alexandria,Electronics,Online,39007.99,8485.51,3272.99,4.2
+2025-07-28,Alexandria,Fashion,App,16589.58,5804.3,2068.36,3.7
+2025-07-28,Mansoura,Electronics,Online,14751.49,4608.24,1624.51,4.7
+2025-07-28,Cairo,Beauty,Store,23425.57,4429.34,3412.26,4.1
+2025-07-28,Cairo,Fashion,Online,7551.49,2251.85,1106.5,4.3
+2025-07-29,Giza,Home Appliances,App,20244.37,5625.08,3009.26,4.2
+2025-07-29,Mansoura,Beauty,Store,15596.85,4928.56,1527.86,4.2
+2025-07-29,New Capital,Fashion,App,24930.16,4261.74,3691.46,4.3
+2025-07-29,Alexandria,Groceries,App,17955.9,3826.9,3113.29,3.8
+2025-07-30,New Capital,Electronics,App,23517.66,4333.78,3003.88,4.9
+2025-07-30,Cairo,Fashion,Store,9158.52,2374.36,970.47,4.3
+2025-07-30,Giza,Groceries,Online,22669.59,6296.31,2186.82,3.8
+2025-07-30,Cairo,Groceries,Store,12666.09,3696.81,1169.43,3.8
+2025-07-31,New Capital,Electronics,Online,33131.85,11207.46,3786.44,4.3
+2025-07-31,New Capital,Electronics,App,34661.21,9707.92,2588.37,3.9
+2025-07-31,Mansoura,Electronics,App,26089.09,7180.96,2798.74,4.3
+2025-07-31,Alexandria,Electronics,App,18393.67,6351.89,1978.79,3.9
+2025-08-01,Giza,Fashion,Online,31588.76,6479.12,3882.0,4.0
+2025-08-01,New Capital,Beauty,Store,13359.57,4409.05,2098.33,3.7
+2025-08-01,Alexandria,Beauty,Online,11526.76,2599.6,1101.85,3.7
+2025-08-01,Alexandria,Beauty,Store,7127.96,2007.83,1328.87,3.9
+2025-08-02,Giza,Groceries,App,29406.59,5476.92,3541.72,3.8
+2025-08-02,Alexandria,Groceries,Online,11184.21,2347.45,1680.79,4.1
+2025-08-02,Giza,Home Appliances,Store,5029.32,1209.67,600.06,4.0
+2025-08-02,Cairo,Beauty,Store,21413.56,5947.57,3410.3,4.1
+2025-08-03,Alexandria,Fashion,App,12079.54,3075.91,1719.84,4.4
+2025-08-03,Giza,Groceries,App,21313.84,6972.21,2192.72,4.1
+2025-08-03,Mansoura,Electronics,Online,37193.43,11670.53,3645.58,4.4
+2025-08-03,Mansoura,Home Appliances,Store,11921.17,2517.88,1135.23,4.8
+2025-08-04,Giza,Fashion,Store,20177.86,4918.3,2792.51,4.9
+2025-08-04,Cairo,Home Appliances,Store,12821.61,3327.07,1881.61,4.1
+2025-08-04,Mansoura,Home Appliances,Store,41192.36,12491.07,3911.34,4.6
+2025-08-04,Cairo,Beauty,Online,5858.21,1881.71,845.96,4.9
+2025-08-05,Mansoura,Home Appliances,Online,11424.21,2481.16,1357.89,4.0
+2025-08-05,Giza,Beauty,Online,28539.01,5251.43,3506.8,4.3
+2025-08-05,Cairo,Fashion,App,10747.11,2746.95,1352.25,3.5
+2025-08-05,Giza,Home Appliances,Store,36245.35,12037.14,3910.54,3.6
+2025-08-06,Giza,Home Appliances,Online,9033.96,2323.78,1777.22,4.4
+2025-08-06,New Capital,Fashion,Store,20107.77,6136.9,3568.38,3.5
+2025-08-06,Giza,Fashion,Online,3116.89,1088.65,597.52,4.8
+2025-08-06,Cairo,Electronics,App,34799.39,5343.04,3314.37,4.8
+2025-08-07,Mansoura,Home Appliances,Online,29712.75,9364.02,3445.05,4.9
+2025-08-07,New Capital,Groceries,Online,12695.89,4164.59,1873.48,3.5
+2025-08-07,Alexandria,Home Appliances,Online,27519.39,8647.41,2615.16,4.2
+2025-08-07,Mansoura,Fashion,Online,36130.46,5946.58,3804.37,3.9
+2025-08-08,Giza,Fashion,App,10366.99,3382.3,1756.0,4.1
+2025-08-08,Cairo,Electronics,Store,12226.9,2889.32,1198.04,4.4
+2025-08-08,New Capital,Electronics,App,31666.73,10711.35,2907.01,4.4
+2025-08-08,Cairo,Groceries,Online,5676.39,1896.38,765.71,4.0
+2025-08-09,Cairo,Fashion,Online,31337.71,9686.59,2938.22,3.8
+2025-08-09,Alexandria,Beauty,Online,31301.68,9418.19,3651.88,3.9
+2025-08-09,Alexandria,Beauty,App,23241.95,4504.31,3335.31,4.9
+2025-08-09,Giza,Home Appliances,App,34161.21,6208.98,3421.52,4.1
+2025-08-10,Cairo,Home Appliances,App,23963.4,5543.46,3965.12,3.8
+2025-08-10,New Capital,Home Appliances,Store,32448.63,11208.07,3705.77,5.0
+2025-08-10,Giza,Beauty,App,25052.3,5785.38,2971.1,3.4
+2025-08-10,Mansoura,Electronics,Online,15669.6,4096.82,1774.74,4.3
+2025-08-11,Cairo,Groceries,Online,33707.47,9259.15,3699.61,3.8
+2025-08-11,Giza,Fashion,Online,24028.84,7276.31,2805.34,3.9
+2025-08-11,Giza,Groceries,App,26812.92,4838.21,2841.2,4.5
+2025-08-11,Mansoura,Beauty,Store,26673.83,7627.59,2550.86,4.2
+2025-08-12,New Capital,Fashion,Online,14332.42,3015.37,1612.07,4.1
+2025-08-12,Cairo,Home Appliances,Store,20775.13,5091.93,3399.77,4.5
+2025-08-12,Alexandria,Groceries,App,25997.99,4796.59,3952.64,3.9
+2025-08-12,New Capital,Groceries,Store,17214.47,4252.12,2410.8,4.9
+2025-08-13,Mansoura,Groceries,Online,5596.1,905.25,833.14,4.0
+2025-08-13,Alexandria,Beauty,Online,20502.53,4223.45,3197.23,4.7
+2025-08-13,Giza,Home Appliances,Store,6751.49,1160.18,759.28,4.6
+2025-08-13,Cairo,Home Appliances,Store,30666.34,8227.27,3002.59,4.2
+2025-08-14,Mansoura,Home Appliances,Online,25786.54,8277.67,3166.65,4.0
+2025-08-14,Giza,Groceries,App,11108.81,2684.73,1957.78,4.8
+2025-08-14,Alexandria,Fashion,Online,10793.86,3311.09,1088.6,3.4
+2025-08-14,Giza,Groceries,Online,12308.35,2821.51,1450.46,3.6
+2025-08-15,New Capital,Fashion,Store,16619.71,5676.86,1871.15,4.0
+2025-08-15,Giza,Home Appliances,App,40563.99,7365.95,3843.88,4.4
+2025-08-15,Giza,Fashion,Online,15304.6,3966.83,2217.95,3.5
+2025-08-15,Mansoura,Electronics,Store,27654.68,8452.83,2223.36,4.2
+2025-08-16,Mansoura,Home Appliances,Store,26089.21,5422.71,2576.05,3.8
+2025-08-16,Cairo,Fashion,Online,17284.76,3048.83,1964.96,3.5
+2025-08-16,Cairo,Fashion,Store,34949.85,11803.8,3429.72,4.7
+2025-08-16,New Capital,Electronics,Online,11275.37,2149.11,865.18,3.8
+2025-08-17,New Capital,Beauty,Online,4086.03,1392.06,798.39,3.5
+2025-08-17,New Capital,Fashion,App,23072.47,6659.36,2327.23,5.0
+2025-08-17,New Capital,Groceries,Store,18467.0,5368.04,1938.47,3.4
+2025-08-17,New Capital,Home Appliances,Store,20647.1,4441.95,3609.58,4.1
+2025-08-18,Giza,Home Appliances,App,23805.53,6146.7,3021.35,3.8
+2025-08-18,Alexandria,Beauty,Online,21407.71,7311.06,3638.83,4.6
+2025-08-18,Cairo,Home Appliances,Online,27790.8,4567.2,2585.42,4.9
+2025-08-18,Cairo,Beauty,App,11195.93,1868.17,1479.21,4.5
+2025-08-19,New Capital,Fashion,Online,10717.23,3103.11,1853.64,4.4
+2025-08-19,Mansoura,Beauty,App,4483.98,1566.22,695.93,3.6
+2025-08-19,Cairo,Beauty,Store,31663.3,7756.43,3601.63,4.0
+2025-08-19,New Capital,Electronics,Store,15195.56,5143.15,1075.98,4.1
+2025-08-20,New Capital,Electronics,Store,4613.58,917.29,631.51,4.4
+2025-08-20,Mansoura,Home Appliances,Store,13402.37,2818.18,2084.81,4.3
+2025-08-20,New Capital,Home Appliances,App,35639.13,8295.88,3893.83,3.9
+2025-08-20,Giza,Groceries,App,33838.9,11827.98,3076.74,3.9
+2025-08-21,New Capital,Electronics,Online,11594.48,1764.57,1471.6,4.4
+2025-08-21,Alexandria,Beauty,Online,32277.13,8126.94,3056.6,4.1
+2025-08-21,Cairo,Beauty,Online,18495.25,5560.37,2745.51,3.8
+2025-08-21,New Capital,Home Appliances,App,17703.97,3430.72,3014.68,4.5
+2025-08-22,Mansoura,Groceries,Online,25594.86,4715.01,3254.99,4.3
+2025-08-22,New Capital,Electronics,Store,16009.05,3249.09,1087.47,4.2
+2025-08-22,Mansoura,Groceries,App,14037.7,3557.07,2539.14,4.6
+2025-08-22,Cairo,Home Appliances,App,9509.91,3014.3,1380.12,4.5
+2025-08-23,New Capital,Beauty,Online,19597.61,6245.33,2761.83,4.6
+2025-08-23,New Capital,Electronics,Store,14908.81,2626.09,1105.16,4.8
+2025-08-23,Cairo,Fashion,Store,9440.29,1841.57,929.65,4.8
+2025-08-23,Cairo,Fashion,App,12924.53,2085.96,1320.57,4.4
+2025-08-24,Mansoura,Home Appliances,App,15429.68,5253.94,1941.49,4.0
+2025-08-24,Cairo,Beauty,Store,18467.66,5130.81,3382.13,3.6
+2025-08-24,Alexandria,Electronics,App,21441.46,6576.88,2118.79,3.8
+2025-08-24,New Capital,Fashion,Store,14861.3,2694.68,2566.26,4.0
+2025-08-25,New Capital,Home Appliances,Online,14214.71,4049.84,1669.44,4.8
+2025-08-25,Mansoura,Electronics,Store,9602.14,1569.17,1293.41,4.4
+2025-08-25,Giza,Home Appliances,App,12315.75,2961.48,1527.28,4.2
+2025-08-25,Cairo,Home Appliances,Store,16803.23,4172.47,2529.47,3.6
+2025-08-26,Giza,Electronics,Online,13258.63,3302.98,1013.68,4.9
+2025-08-26,Cairo,Groceries,App,22459.76,6033.81,2650.15,4.6
+2025-08-26,New Capital,Beauty,Store,15440.73,4271.27,2806.63,4.0
+2025-08-26,New Capital,Fashion,Store,14889.56,2320.95,1485.69,4.1
+2025-08-27,Alexandria,Electronics,Store,6854.52,1870.17,513.39,5.0
+2025-08-27,Mansoura,Electronics,Store,16306.11,5199.44,1224.55,4.5
+2025-08-27,Cairo,Electronics,Online,24056.57,8002.26,3245.28,4.3
+2025-08-27,Giza,Groceries,App,28543.26,6465.13,3270.45,4.0
+2025-08-28,Cairo,Beauty,App,18370.0,6279.49,3516.47,3.7
+2025-08-28,Mansoura,Home Appliances,Store,22992.47,3605.38,3343.78,3.4
+2025-08-28,Alexandria,Fashion,Store,10877.01,3202.62,1084.66,3.4
+2025-08-28,New Capital,Fashion,Store,4509.11,1000.04,618.19,4.5
+2025-08-29,Mansoura,Home Appliances,Store,12115.13,4200.19,2277.31,3.5
+2025-08-29,Alexandria,Beauty,App,16464.52,3315.03,1957.91,4.5
+2025-08-29,New Capital,Beauty,App,10644.89,2850.12,1149.49,4.5
+2025-08-29,Giza,Groceries,App,24818.28,5162.11,3765.37,3.9
+2025-08-30,Giza,Electronics,Online,17413.04,2788.17,1416.46,3.6
+2025-08-30,Alexandria,Beauty,Online,9751.75,2693.2,901.56,4.6
+2025-08-30,Giza,Groceries,Store,14921.35,2578.61,2187.84,4.2
+2025-08-30,Giza,Groceries,App,26934.41,7289.71,2744.57,4.2
+2025-08-31,Giza,Home Appliances,Online,21948.73,6455.11,3054.5,4.2
+2025-08-31,Cairo,Groceries,Store,8875.19,1869.02,1022.94,3.8
+2025-08-31,Alexandria,Fashion,Store,21646.18,4311.35,3353.95,4.2
+2025-08-31,Giza,Home Appliances,App,8641.09,2236.64,1050.27,3.6
+2025-09-01,Giza,Beauty,App,17020.71,2565.46,2755.06,4.8
+2025-09-01,Cairo,Groceries,Store,16707.6,4337.97,1865.9,3.9
+2025-09-01,New Capital,Groceries,App,10699.96,3436.95,1156.23,4.9
+2025-09-01,Mansoura,Home Appliances,Online,11194.57,2907.96,1621.42,4.5
+2025-09-02,New Capital,Home Appliances,Online,5476.86,1034.74,686.04,3.5
+2025-09-02,Alexandria,Home Appliances,Online,19919.99,5953.34,2584.26,4.3
+2025-09-02,Cairo,Fashion,Store,32333.1,9854.69,3681.18,4.4
+2025-09-02,Mansoura,Beauty,App,4444.25,1433.22,626.45,4.6
+2025-09-03,Cairo,Groceries,Store,14308.76,3959.14,1878.36,4.4
+2025-09-03,Mansoura,Home Appliances,Store,11922.79,3864.23,2030.74,4.0
+2025-09-03,Cairo,Groceries,Online,15711.67,4109.78,2596.3,3.6
+2025-09-03,Mansoura,Groceries,Online,25221.81,5740.41,2384.96,4.3
+2025-09-04,Alexandria,Fashion,Online,15723.55,2811.82,2445.74,3.4
+2025-09-04,Alexandria,Groceries,Online,9232.85,3046.54,947.28,4.2
+2025-09-04,Giza,Fashion,Online,17682.39,4651.08,1618.41,4.3
+2025-09-04,Alexandria,Beauty,Store,33520.41,8370.43,3194.49,4.9
+2025-09-05,Mansoura,Beauty,App,18424.8,5015.56,1707.87,3.7
+2025-09-05,New Capital,Electronics,Store,9565.11,2557.13,745.37,4.3
+2025-09-05,Mansoura,Beauty,Store,27168.55,8523.0,2601.89,3.7
+2025-09-05,Cairo,Groceries,Online,6430.24,1974.1,738.12,4.7
+2025-09-06,Giza,Beauty,App,20114.26,6277.59,3383.91,4.4
+2025-09-06,Giza,Home Appliances,Online,8198.22,2174.52,1019.14,4.0
+2025-09-06,Mansoura,Electronics,Online,26209.37,6617.24,3702.96,4.7
+2025-09-06,Cairo,Electronics,Online,13677.62,3903.56,1202.07,3.4
+2025-09-07,Mansoura,Fashion,Online,13049.98,2426.7,1596.83,4.8
+2025-09-07,Cairo,Home Appliances,App,18728.03,4034.65,3489.67,3.9
+2025-09-07,Alexandria,Home Appliances,Store,15588.69,4681.05,1703.13,3.5
+2025-09-07,Giza,Fashion,Online,17321.12,5380.08,2852.14,3.7
+2025-09-08,New Capital,Home Appliances,Online,18451.23,3250.68,3609.78,3.9
+2025-09-08,Alexandria,Beauty,Store,9311.92,2237.29,1659.19,4.4
+2025-09-08,Mansoura,Fashion,Store,25165.41,8138.0,3315.2,4.0
+2025-09-08,New Capital,Fashion,App,7399.34,1590.21,1185.76,3.8
+2025-09-09,New Capital,Groceries,Store,12716.56,3898.02,2529.33,3.6
+2025-09-09,Mansoura,Fashion,Store,4363.54,1460.28,519.45,3.4
+2025-09-09,Alexandria,Home Appliances,App,5726.12,1803.66,767.53,3.8
+2025-09-09,Mansoura,Groceries,Online,23494.21,3591.72,3349.06,4.1
+2025-09-10,Cairo,Groceries,App,8843.0,1401.21,820.69,4.2
+2025-09-10,New Capital,Electronics,Online,15510.24,5032.97,1571.53,4.0
+2025-09-10,Giza,Groceries,App,12922.67,2255.06,2358.99,3.9
+2025-09-10,Mansoura,Groceries,App,23800.86,3686.13,2911.69,4.3
+2025-09-11,Alexandria,Home Appliances,App,25737.44,8446.07,2844.11,4.8
+2025-09-11,Giza,Electronics,Store,5153.45,1743.68,520.9,4.6
+2025-09-11,Alexandria,Home Appliances,Store,34617.66,5999.55,3324.76,3.9
+2025-09-11,Alexandria,Beauty,Online,25392.31,7205.29,3681.89,4.1
+2025-09-12,New Capital,Beauty,Store,10493.6,2062.72,1576.94,4.3
+2025-09-12,Mansoura,Home Appliances,Store,5900.13,1067.5,829.89,4.2
+2025-09-12,New Capital,Groceries,Store,29413.92,5253.19,3142.96,4.1
+2025-09-12,Cairo,Fashion,Store,38431.08,11627.93,3636.4,3.7
+2025-09-13,Cairo,Beauty,App,10295.07,3323.29,1016.83,3.6
+2025-09-13,New Capital,Groceries,App,26341.25,5284.5,3603.42,4.6
+2025-09-13,Cairo,Groceries,Store,32708.4,8544.87,3116.04,4.1
+2025-09-13,Giza,Beauty,App,22937.63,4394.74,2361.11,5.0
+2025-09-14,New Capital,Fashion,App,20273.45,6315.36,1868.02,4.6
+2025-09-14,Mansoura,Groceries,Store,9691.63,2637.29,1137.33,3.5
+2025-09-14,Cairo,Groceries,App,33182.81,9236.76,3870.18,4.0
+2025-09-14,Alexandria,Fashion,App,21701.93,3400.77,3004.24,4.0
+2025-09-15,Giza,Groceries,App,7699.7,2148.81,736.91,4.1
+2025-09-15,Giza,Beauty,Online,10185.13,1762.7,1314.66,4.4
+2025-09-15,New Capital,Home Appliances,App,5402.63,1763.36,501.29,3.4
+2025-09-15,New Capital,Beauty,App,32121.96,5469.11,2948.71,4.4
+2025-09-16,Giza,Home Appliances,Online,25924.8,7168.58,2974.5,4.7
+2025-09-16,Cairo,Electronics,Online,15892.16,5357.88,2042.03,3.7
+2025-09-16,Alexandria,Electronics,Online,6238.04,2078.15,776.68,4.9
+2025-09-16,Giza,Groceries,App,29227.55,4970.32,3368.85,4.1
+2025-09-17,New Capital,Electronics,Store,19188.21,6119.15,1964.71,4.7
+2025-09-17,Giza,Beauty,App,17815.25,4959.42,2420.47,4.4
+2025-09-17,Mansoura,Groceries,Online,3482.09,1195.3,536.46,4.5
+2025-09-17,Alexandria,Home Appliances,App,14032.74,4726.14,1757.6,3.7
+2025-09-18,Mansoura,Fashion,App,30173.23,6523.84,2971.28,4.4
+2025-09-18,New Capital,Groceries,Online,10431.27,2866.77,1075.74,3.5
+2025-09-18,Mansoura,Fashion,App,22731.38,7110.87,2908.1,4.1
+2025-09-18,Alexandria,Beauty,Store,11096.96,2365.75,1247.29,4.5
+2025-09-19,Cairo,Home Appliances,Store,17091.23,5258.2,1967.63,4.6
+2025-09-19,Mansoura,Beauty,Store,18406.02,3408.66,2104.51,4.2
+2025-09-19,Alexandria,Home Appliances,Online,26700.95,8881.23,2880.54,4.3
+2025-09-19,Mansoura,Fashion,App,3590.22,1051.4,573.41,4.6
+2025-09-20,Alexandria,Home Appliances,Store,21220.91,7269.74,2181.32,4.5
+2025-09-20,Giza,Beauty,App,10660.46,3060.81,1588.23,4.6
+2025-09-20,Cairo,Fashion,App,10856.67,3720.02,1306.82,4.9
+2025-09-20,Mansoura,Beauty,App,11171.67,3543.21,2121.48,5.0
+2025-09-21,Alexandria,Fashion,Online,23115.7,5080.49,3359.2,4.4
+2025-09-21,Giza,Home Appliances,Online,17708.91,2819.29,2348.42,4.3
+2025-09-21,Alexandria,Electronics,Store,36088.76,12040.91,3110.27,3.6
+2025-09-21,Cairo,Beauty,Store,35855.04,6325.72,3429.89,4.2
+2025-09-22,New Capital,Electronics,App,47045.7,16360.13,3547.92,3.9
+2025-09-22,Mansoura,Home Appliances,Online,9552.13,2444.73,1066.35,4.4
+2025-09-22,New Capital,Electronics,App,14668.53,4595.32,1309.55,3.9
+2025-09-22,New Capital,Beauty,App,15269.94,3609.93,1859.95,4.3
+2025-09-23,Cairo,Electronics,App,13699.73,3933.26,924.68,3.5
+2025-09-23,Cairo,Electronics,App,49337.62,10124.85,3923.86,4.6
+2025-09-23,Mansoura,Fashion,Store,20240.89,4546.1,2937.62,4.5
+2025-09-23,New Capital,Home Appliances,App,16819.45,4036.25,1811.68,4.1
+2025-09-24,Cairo,Beauty,Store,21172.66,4547.36,2631.11,3.8
+2025-09-24,Mansoura,Electronics,Store,16754.57,3032.64,1157.87,3.5
+2025-09-24,Cairo,Home Appliances,Store,4860.36,1238.41,839.72,4.9
+2025-09-24,New Capital,Beauty,App,6464.1,1476.49,947.5,4.3
+2025-09-25,Mansoura,Fashion,App,20755.91,3470.52,2416.54,3.5
+2025-09-25,Cairo,Groceries,Store,10091.57,1760.69,1009.12,4.7
+2025-09-25,Mansoura,Beauty,Online,6928.36,1996.05,687.02,3.5
+2025-09-25,Cairo,Fashion,Online,25601.37,5913.85,2339.73,4.6
+2025-09-26,New Capital,Fashion,App,26112.45,7536.05,2565.04,3.9
+2025-09-26,New Capital,Beauty,Online,9127.3,3169.07,1657.25,3.9
+2025-09-26,Mansoura,Beauty,App,39208.75,5944.67,3828.72,4.1
+2025-09-26,New Capital,Beauty,Online,31386.17,9683.58,3142.79,3.6
+2025-09-27,Giza,Home Appliances,App,13217.34,2760.76,1801.3,4.7
+2025-09-27,Giza,Groceries,App,13159.12,2878.76,1632.34,3.5
+2025-09-27,Alexandria,Electronics,App,10247.87,2533.23,1015.22,4.9
+2025-09-27,Mansoura,Groceries,Store,23592.56,4797.28,3684.71,3.5
+2025-09-28,Giza,Groceries,App,5161.62,1072.45,825.93,4.2
+2025-09-28,Giza,Electronics,Store,27084.11,7895.81,2508.39,4.7
+2025-09-28,Cairo,Electronics,Store,22804.69,6708.74,2463.91,4.3
+2025-09-28,Mansoura,Fashion,Store,3272.31,839.23,520.28,3.6
+2025-09-29,Cairo,Home Appliances,App,6300.52,1104.72,717.06,3.9
+2025-09-29,Mansoura,Electronics,Online,43728.31,14950.32,3518.01,4.7
+2025-09-29,Giza,Beauty,App,19322.02,4561.12,2955.55,4.4
+2025-09-29,Alexandria,Groceries,Online,35150.6,8172.6,3766.5,3.5
+2025-09-30,New Capital,Home Appliances,Online,12485.79,2749.81,1863.44,5.0
+2025-09-30,Giza,Fashion,Store,5469.92,855.13,510.57,4.1
+2025-09-30,Alexandria,Electronics,Store,27247.73,8975.49,1924.56,4.3
+2025-09-30,Alexandria,Home Appliances,Online,31298.51,9677.09,2890.56,4.7
+2025-10-01,New Capital,Groceries,Online,19439.05,4956.96,3118.27,4.1
+2025-10-01,New Capital,Home Appliances,Online,11666.89,3658.38,1451.49,4.3
+2025-10-01,Alexandria,Beauty,App,7077.57,2276.74,1078.68,4.2
+2025-10-01,Mansoura,Electronics,Online,45028.4,11221.11,3174.56,3.7
+2025-10-02,Mansoura,Electronics,Online,29878.93,6887.08,2947.16,5.0
+2025-10-02,Alexandria,Beauty,Online,4593.26,1305.39,774.06,5.0
+2025-10-02,Giza,Groceries,Online,21249.22,5007.85,2621.68,4.8
+2025-10-02,Mansoura,Beauty,Store,27847.33,5695.12,2826.29,4.3
+2025-10-03,Giza,Beauty,Store,16660.86,3003.16,2774.39,3.9
+2025-10-03,New Capital,Home Appliances,App,19259.61,4109.3,2184.89,3.6
+2025-10-03,Giza,Home Appliances,Store,6197.59,1264.79,883.74,4.8
+2025-10-03,Giza,Beauty,App,15741.09,2498.34,2159.25,4.1
+2025-10-04,Mansoura,Home Appliances,Store,29965.13,5452.93,3108.72,3.8
+2025-10-04,Cairo,Groceries,App,31850.88,8646.09,3676.1,3.6
+2025-10-04,Mansoura,Fashion,App,18614.18,4458.68,2915.88,3.7
+2025-10-04,New Capital,Fashion,Store,22240.6,3410.77,2456.75,4.2
+2025-10-05,Alexandria,Fashion,Online,21642.51,3318.71,3361.01,4.5
+2025-10-05,Alexandria,Home Appliances,Online,37109.0,6273.73,3538.95,4.5
+2025-10-05,Giza,Groceries,Store,9265.97,3106.81,1183.48,4.7
+2025-10-05,Cairo,Electronics,Store,28620.51,7450.52,3376.12,4.8
+2025-10-06,Alexandria,Groceries,App,25520.47,7099.01,2823.8,3.6
+2025-10-06,Cairo,Beauty,Online,35187.0,8915.35,3443.59,3.6
+2025-10-06,New Capital,Home Appliances,Store,13153.78,3187.94,2403.61,3.6
+2025-10-06,New Capital,Electronics,Store,48655.73,9863.75,3974.63,3.5
+2025-10-07,Mansoura,Fashion,Store,27322.41,5459.26,3023.4,3.6
+2025-10-07,Mansoura,Beauty,Store,16387.95,4711.07,1572.6,5.0
+2025-10-07,Cairo,Groceries,Store,4442.24,868.8,763.69,3.5
+2025-10-07,New Capital,Groceries,Store,23425.1,3864.55,2752.21,3.5
+2025-10-08,Alexandria,Beauty,Store,18887.12,4094.38,1775.26,4.1
+2025-10-08,Mansoura,Fashion,Online,13766.25,2221.64,2397.96,4.9
+2025-10-08,Cairo,Electronics,Store,18072.9,3616.61,2198.3,3.8
+2025-10-08,New Capital,Beauty,Online,15959.09,3751.68,1587.37,3.6
+2025-10-09,Alexandria,Fashion,App,25297.08,8291.25,3005.73,4.0
+2025-10-09,New Capital,Electronics,App,45636.34,11917.28,3292.2,4.9
+2025-10-09,New Capital,Groceries,Store,18868.37,6582.27,2050.86,3.6
+2025-10-09,Mansoura,Beauty,Online,5498.39,883.6,650.71,4.9
+2025-10-10,Giza,Home Appliances,Online,14874.88,5150.95,1914.71,4.7
+2025-10-10,Giza,Home Appliances,Store,13878.77,4005.11,2058.91,4.3
+2025-10-10,Alexandria,Electronics,Online,30251.78,9219.55,3520.35,4.2
+2025-10-10,Cairo,Fashion,Online,16257.96,4962.03,2709.27,4.9
+2025-10-11,Cairo,Home Appliances,Store,19710.21,3596.26,2643.08,4.4
+2025-10-11,New Capital,Fashion,App,16386.69,3371.8,2770.71,4.4
+2025-10-11,New Capital,Home Appliances,App,18061.5,6064.4,2763.96,4.8
+2025-10-11,Cairo,Groceries,Store,26979.38,5306.35,2988.76,4.6
+2025-10-12,Giza,Groceries,App,16853.74,5481.23,1631.62,3.5
+2025-10-12,Mansoura,Fashion,Online,6314.64,1891.49,1206.32,3.9
+2025-10-12,Alexandria,Home Appliances,App,25098.49,8735.07,2508.11,4.1
+2025-10-12,Giza,Beauty,Store,14347.04,4528.34,1753.87,4.0
+2025-10-13,Cairo,Beauty,Online,13372.28,3795.09,1461.78,3.7
+2025-10-13,Alexandria,Home Appliances,Store,11544.79,3579.93,2251.39,3.9
+2025-10-13,New Capital,Groceries,Store,9219.58,1394.34,1231.76,4.8
+2025-10-13,Mansoura,Beauty,Store,34181.32,10939.63,3272.58,3.7
+2025-10-14,Giza,Fashion,App,9989.46,3347.29,916.73,4.5
+2025-10-14,Giza,Home Appliances,App,16644.93,4651.57,2367.94,4.9
+2025-10-14,Mansoura,Beauty,App,28185.29,5294.88,2830.94,4.4
+2025-10-14,Giza,Fashion,Online,4208.82,1077.03,762.52,3.5
+2025-10-15,Cairo,Beauty,Store,11386.33,3479.91,1373.52,4.8
+2025-10-15,Cairo,Beauty,Store,11989.59,3838.73,1671.98,4.1
+2025-10-15,Mansoura,Beauty,Store,21963.7,4170.57,3828.63,4.7
+2025-10-15,New Capital,Groceries,App,26247.11,4776.54,2812.04,4.6
+2025-10-16,Giza,Electronics,Store,14866.09,3834.48,1361.46,3.8
+2025-10-16,Giza,Beauty,App,7856.92,1700.86,1015.47,4.8
+2025-10-16,Giza,Groceries,Online,27593.41,7936.78,2588.78,4.2
+2025-10-16,Mansoura,Fashion,Store,32404.83,9136.85,3153.77,3.6
+2025-10-17,Alexandria,Fashion,Online,11443.89,3555.82,1097.34,3.4
+2025-10-17,Alexandria,Electronics,Online,17796.28,5106.25,2325.75,3.8
+2025-10-17,Alexandria,Fashion,App,5124.19,1721.98,887.82,4.2
+2025-10-17,Mansoura,Fashion,App,20503.88,6304.37,3171.91,3.8
+2025-10-18,Mansoura,Home Appliances,Online,16921.32,3316.65,2526.26,4.5
+2025-10-18,Mansoura,Electronics,App,20316.49,6953.24,2499.41,4.9
+2025-10-18,Mansoura,Beauty,Store,27981.26,7459.1,3854.25,4.0
+2025-10-18,Cairo,Home Appliances,App,32034.78,4955.21,2988.31,4.1
+2025-10-19,Mansoura,Home Appliances,Store,4239.07,728.54,657.95,4.3
+2025-10-19,Cairo,Home Appliances,Online,37462.35,8440.14,3765.7,4.8
+2025-10-19,New Capital,Fashion,Store,9252.8,3229.74,1113.59,3.9
+2025-10-19,Cairo,Home Appliances,App,24046.32,7427.51,2315.87,3.9
+2025-10-20,New Capital,Electronics,App,22413.45,5031.39,2236.22,4.4
+2025-10-20,Mansoura,Fashion,Store,12882.13,2448.16,1857.35,4.7
+2025-10-20,Giza,Beauty,App,25099.3,6374.4,2678.35,4.7
+2025-10-20,Mansoura,Electronics,Online,14828.08,4791.54,1286.72,4.3
+2025-10-21,Cairo,Fashion,Online,10338.4,2441.12,2031.48,4.3
+2025-10-21,Giza,Beauty,Store,24836.02,8518.82,3611.14,5.0
+2025-10-21,New Capital,Groceries,App,14470.31,2499.93,2823.16,4.1
+2025-10-21,Cairo,Home Appliances,Online,11256.82,3835.73,1989.51,4.3
+2025-10-22,Cairo,Groceries,Online,22972.76,4988.13,2451.77,4.7
+2025-10-22,Alexandria,Fashion,App,26947.18,5805.41,3663.53,4.1
+2025-10-22,Mansoura,Home Appliances,Store,10278.48,3377.26,1907.35,4.8
+2025-10-22,Mansoura,Beauty,Store,17161.54,5191.75,1828.26,4.0
+2025-10-23,Cairo,Groceries,Online,17058.49,2774.42,2682.27,3.8
+2025-10-23,Giza,Fashion,App,13407.32,4470.21,2409.47,4.4
+2025-10-23,Mansoura,Beauty,Online,25632.05,6651.86,3084.67,4.6
+2025-10-23,Mansoura,Electronics,Store,15495.6,4421.22,2160.65,4.8
+2025-10-24,New Capital,Home Appliances,App,6802.22,2346.55,944.66,4.1
+2025-10-24,Alexandria,Electronics,App,25152.31,3870.05,1920.76,4.9
+2025-10-24,Giza,Beauty,App,10920.48,2237.89,1269.58,3.9
+2025-10-24,Mansoura,Home Appliances,App,28051.34,5173.36,2870.89,4.5
+2025-10-25,New Capital,Home Appliances,Online,27314.49,9455.35,2655.1,4.5
+2025-10-25,Mansoura,Electronics,App,35175.33,7519.26,3231.36,4.4
+2025-10-25,New Capital,Groceries,App,21344.13,6882.64,3732.84,3.4
+2025-10-25,New Capital,Fashion,App,37144.92,10518.69,3719.88,4.8
+2025-10-26,New Capital,Groceries,Online,11012.62,1841.59,1380.15,4.9
+2025-10-26,New Capital,Electronics,Online,31165.63,7982.11,2176.44,3.7
+2025-10-26,New Capital,Groceries,App,37451.62,12931.16,3956.28,4.3
+2025-10-26,Mansoura,Home Appliances,Store,8137.48,1936.34,1186.11,4.1
+2025-10-27,Alexandria,Electronics,Store,13773.6,2497.59,936.59,3.5
+2025-10-27,New Capital,Home Appliances,Store,28067.08,9659.72,3763.22,3.9
+2025-10-27,Alexandria,Fashion,Store,21971.12,6859.55,3744.91,5.0
+2025-10-27,Cairo,Fashion,Store,11004.12,3305.18,2159.28,4.3
+2025-10-28,Alexandria,Electronics,App,26312.09,5830.3,1934.71,3.9
+2025-10-28,Alexandria,Groceries,Online,30906.37,9683.77,3903.89,4.5
+2025-10-28,New Capital,Home Appliances,Store,21478.89,4806.13,2158.95,5.0
+2025-10-28,Cairo,Fashion,Store,6618.75,2301.45,1227.57,4.6
+2025-10-29,Alexandria,Groceries,Store,10306.85,3447.47,1420.09,4.8
+2025-10-29,Alexandria,Home Appliances,App,6432.2,1246.67,1016.18,4.8
+2025-10-29,New Capital,Groceries,App,8865.57,2855.3,987.43,4.4
+2025-10-29,Giza,Fashion,Store,25717.92,7055.34,3636.6,3.5
+2025-10-30,New Capital,Fashion,Store,31000.04,10386.97,3966.23,4.7
+2025-10-30,Alexandria,Beauty,Store,22937.37,7158.98,2679.07,4.4
+2025-10-30,New Capital,Home Appliances,App,23757.14,6777.84,3009.72,4.9
+2025-10-30,Giza,Electronics,Online,4867.87,793.61,503.0,4.4
+2025-10-31,Mansoura,Groceries,Online,6239.62,1706.29,861.09,4.4
+2025-10-31,Giza,Fashion,App,20731.73,4678.38,3344.94,4.7
+2025-10-31,Mansoura,Beauty,App,8451.02,2180.3,917.11,3.4
+2025-10-31,Alexandria,Home Appliances,App,22508.55,6217.73,3580.35,4.7
+2025-11-01,Giza,Groceries,App,5975.83,2045.4,873.85,5.0
+2025-11-01,Giza,Home Appliances,Online,23470.37,5035.07,2673.32,4.7
+2025-11-01,Giza,Electronics,App,53163.75,10280.48,3652.02,4.3
+2025-11-01,Cairo,Beauty,App,22786.08,5163.76,2752.38,4.5
+2025-11-02,Mansoura,Home Appliances,Online,31321.31,9493.89,3961.34,4.0
+2025-11-02,New Capital,Fashion,Store,5433.52,972.33,664.75,4.6
+2025-11-02,Cairo,Groceries,App,7863.43,2056.82,781.69,3.8
+2025-11-02,Mansoura,Groceries,App,16558.6,3697.76,3059.83,3.8
+2025-11-03,Mansoura,Electronics,App,16820.49,3613.1,1544.45,4.8
+2025-11-03,Alexandria,Electronics,Store,14000.07,4499.98,915.39,4.0
+2025-11-03,Mansoura,Fashion,Store,17665.28,4606.29,2722.81,3.6
+2025-11-03,Mansoura,Fashion,App,7743.28,2476.57,907.68,4.1
+2025-11-04,New Capital,Groceries,Store,4671.44,1424.77,801.5,4.1
+2025-11-04,Giza,Home Appliances,Store,4522.04,735.62,537.09,4.6
+2025-11-04,Cairo,Home Appliances,Online,14596.28,4744.06,1664.36,4.0
+2025-11-04,New Capital,Beauty,Online,19879.03,4957.35,2545.57,4.7
+2025-11-05,Giza,Beauty,App,24990.04,4519.68,3403.97,4.0
+2025-11-05,Mansoura,Electronics,Online,34257.72,11891.39,3654.02,4.0
+2025-11-05,Mansoura,Beauty,Online,15005.61,4885.65,1594.84,4.9
+2025-11-05,Giza,Fashion,App,15328.68,2343.97,2246.68,5.0
+2025-11-06,New Capital,Fashion,App,35575.14,6477.56,3600.54,3.4
+2025-11-06,Mansoura,Fashion,Store,20310.77,6259.2,3824.88,4.8
+2025-11-06,Cairo,Groceries,Store,17775.76,3769.77,2862.94,3.7
+2025-11-06,Cairo,Home Appliances,Store,23529.24,6487.18,3898.08,3.6
+2025-11-07,Mansoura,Fashion,App,23487.32,5893.81,2558.32,4.4
+2025-11-07,Giza,Electronics,Store,41525.87,9375.46,3045.09,3.5
+2025-11-07,New Capital,Home Appliances,Online,7740.77,2703.12,848.08,4.4
+2025-11-07,Mansoura,Electronics,App,19403.56,2991.86,2170.54,4.5
+2025-11-08,Mansoura,Fashion,Store,24781.42,8382.13,3488.31,5.0
+2025-11-08,Mansoura,Home Appliances,App,24360.8,6234.06,2754.12,3.5
+2025-11-08,Mansoura,Electronics,App,17465.58,6020.2,1425.25,4.0
+2025-11-08,Cairo,Groceries,Store,14955.0,4924.42,2612.13,4.6
+2025-11-09,Cairo,Electronics,Store,27515.3,8269.65,3927.76,4.7
+2025-11-09,New Capital,Electronics,Online,6351.56,2155.8,869.45,4.7
+2025-11-09,Giza,Groceries,Online,13590.45,2876.94,2419.16,5.0
+2025-11-09,Mansoura,Fashion,Online,17964.3,3882.85,3429.59,4.4
+2025-11-10,Cairo,Groceries,Store,27925.33,9482.01,3916.86,4.4
+2025-11-10,Cairo,Fashion,App,31016.19,8288.07,3203.18,4.8
+2025-11-10,Mansoura,Groceries,Store,14496.7,3096.61,2278.72,4.8
+2025-11-10,Giza,Beauty,Store,7760.51,2283.9,1347.68,4.2
+2025-11-11,Cairo,Home Appliances,Store,32739.36,9945.3,3295.46,4.0
+2025-11-11,Giza,Home Appliances,Online,14240.73,3286.58,1904.59,3.9
+2025-11-11,New Capital,Fashion,Online,21991.17,3525.41,3327.45,4.5
+2025-11-11,New Capital,Groceries,App,22207.71,7386.45,2033.69,4.8
+2025-11-12,Giza,Fashion,Online,26033.94,6239.62,2662.36,4.0
+2025-11-12,Cairo,Home Appliances,Store,8088.45,2056.02,895.55,4.2
+2025-11-12,Mansoura,Groceries,Online,31834.78,6205.15,3344.62,3.7
+2025-11-12,Cairo,Fashion,Store,5230.92,1286.66,747.43,4.1
+2025-11-13,Cairo,Fashion,App,17731.71,3349.3,2911.81,4.7
+2025-11-13,New Capital,Electronics,App,36588.68,12062.03,3354.39,3.7
+2025-11-13,New Capital,Electronics,Store,6907.12,2339.08,605.94,4.8
+2025-11-13,Mansoura,Fashion,App,6145.84,1486.45,719.71,4.3
+2025-11-14,Giza,Fashion,App,3085.98,938.63,607.19,4.2
+2025-11-14,Giza,Beauty,Online,21199.32,5205.61,3552.27,4.7
+2025-11-14,Giza,Fashion,Store,15711.95,4528.84,1916.36,3.5
+2025-11-14,Mansoura,Groceries,Online,33209.51,6277.52,3810.26,3.7
+2025-11-15,New Capital,Groceries,Store,10060.85,2982.64,1684.97,4.0
+2025-11-15,Alexandria,Electronics,Store,44224.93,7286.3,3703.87,4.2
+2025-11-15,Alexandria,Fashion,App,5386.35,1707.86,500.76,3.6
+2025-11-15,New Capital,Electronics,App,25511.4,6543.12,2965.77,3.6
+2025-11-16,Giza,Electronics,Store,35208.41,10048.88,2732.75,4.2
+2025-11-16,Giza,Beauty,Store,7762.18,1399.93,1139.83,3.6
+2025-11-16,New Capital,Home Appliances,Online,4476.64,1553.2,838.16,4.2
+2025-11-16,Alexandria,Electronics,App,8234.33,2269.19,1141.41,4.1
+2025-11-17,Cairo,Electronics,Store,12487.79,3396.84,811.27,3.5
+2025-11-17,Mansoura,Fashion,Store,18115.81,3247.09,2977.04,4.1
+2025-11-17,Giza,Groceries,Online,40741.3,10325.67,3766.24,4.3
+2025-11-17,New Capital,Fashion,App,23583.12,5204.09,3573.77,3.8
+2025-11-18,Giza,Groceries,Store,41675.79,11886.41,3866.15,4.7
+2025-11-18,New Capital,Home Appliances,Online,14910.29,2956.87,1922.95,4.0
+2025-11-18,Alexandria,Groceries,Store,14335.03,4296.02,1535.31,3.7
+2025-11-18,Giza,Groceries,App,7140.81,1252.82,1252.08,4.4
+2025-11-19,Cairo,Beauty,Online,18679.85,5860.42,2901.97,3.5
+2025-11-19,Giza,Groceries,Store,13624.89,3342.49,1872.18,4.9
+2025-11-19,Cairo,Beauty,App,24764.77,6994.91,3656.75,5.0
+2025-11-19,New Capital,Fashion,Online,16742.88,5478.78,2462.14,4.1
+2025-11-20,New Capital,Groceries,Store,21248.68,4810.24,3138.13,4.6
+2025-11-20,Giza,Home Appliances,Online,11813.76,2483.66,1163.58,3.8
+2025-11-20,New Capital,Home Appliances,Store,35065.49,6108.68,3804.49,4.5
+2025-11-20,Mansoura,Home Appliances,Store,24565.86,6179.69,2764.03,4.8
+2025-11-21,Giza,Beauty,App,21947.84,3706.96,3125.66,4.1
+2025-11-21,Giza,Groceries,App,37903.19,8173.46,3974.91,4.8
+2025-11-21,Cairo,Fashion,Online,20206.78,7042.04,3379.85,4.8
+2025-11-21,New Capital,Electronics,App,21195.19,5010.37,1709.61,4.2
+2025-11-22,Mansoura,Groceries,Store,20647.03,4218.58,2464.35,3.8
+2025-11-22,Cairo,Electronics,App,9131.31,1677.02,1018.98,4.8
+2025-11-22,Mansoura,Fashion,Online,14448.19,2980.73,1394.88,4.8
+2025-11-22,Cairo,Electronics,Online,33001.97,8647.58,2720.8,4.5
+2025-11-23,New Capital,Fashion,App,18513.19,5623.38,2610.46,4.3
+2025-11-23,Giza,Beauty,Online,9358.93,2870.84,974.12,3.5
+2025-11-23,New Capital,Groceries,Store,37549.33,10391.56,3669.07,4.8
+2025-11-23,New Capital,Home Appliances,Online,17069.64,3229.83,1810.69,4.6
+2025-11-24,Alexandria,Home Appliances,Store,19872.94,3932.03,2035.63,4.6
+2025-11-24,Alexandria,Home Appliances,Online,5082.4,1048.34,519.55,3.6
+2025-11-24,Mansoura,Groceries,App,27774.53,9382.2,2788.48,3.7
+2025-11-24,Mansoura,Beauty,App,7825.34,2264.17,882.9,3.9
+2025-11-25,Alexandria,Beauty,Store,36366.97,11314.05,3322.98,4.3
+2025-11-25,Mansoura,Home Appliances,Store,33942.04,10242.69,3125.7,4.5
+2025-11-25,Cairo,Electronics,Online,39786.28,10100.48,3533.46,4.1
+2025-11-25,Cairo,Beauty,Store,17513.4,4757.52,2161.51,4.0
+2025-11-26,New Capital,Groceries,Online,20978.74,4669.43,3384.52,5.0
+2025-11-26,Cairo,Home Appliances,Store,21702.3,5349.62,3159.26,4.5
+2025-11-26,Giza,Electronics,App,11897.53,3156.1,832.72,4.9
+2025-11-26,Cairo,Home Appliances,Store,19448.35,4698.24,3421.17,3.5
+2025-11-27,Alexandria,Electronics,Store,30882.8,7476.11,3957.32,3.5
+2025-11-27,Giza,Fashion,Online,11464.27,3489.78,1063.92,4.9
+2025-11-27,Giza,Fashion,App,9561.6,2917.92,1232.98,4.9
+2025-11-27,Mansoura,Fashion,App,13356.81,3027.49,1847.5,4.0
+2025-11-28,Cairo,Groceries,Online,24701.28,7649.0,2685.75,3.7
+2025-11-28,Alexandria,Groceries,Store,22303.47,7494.2,3284.42,3.7
+2025-11-28,Giza,Electronics,App,17195.06,4610.81,1126.14,4.6
+2025-11-28,Mansoura,Groceries,App,39988.83,8106.83,3712.62,3.7
+2025-11-29,New Capital,Beauty,App,18047.67,3369.11,2951.39,4.3
+2025-11-29,Giza,Groceries,App,13246.76,4209.6,2580.31,5.0
+2025-11-29,Cairo,Home Appliances,App,31878.83,10475.57,2960.42,4.2
+2025-11-29,Cairo,Groceries,App,12925.18,2732.19,1319.26,4.9
+2025-11-30,New Capital,Groceries,Store,20356.39,4004.8,3900.98,4.0
+2025-11-30,Cairo,Beauty,Online,15201.22,3347.95,1425.79,3.6
+2025-11-30,Alexandria,Groceries,Store,20688.61,5476.23,2960.84,4.4
+2025-11-30,Cairo,Groceries,App,10935.75,1726.29,1296.06,3.6
+2025-12-01,Alexandria,Electronics,Online,15114.85,2885.22,1266.76,4.6
+2025-12-01,Cairo,Fashion,Store,26180.2,4828.83,3803.42,3.7
+2025-12-01,New Capital,Groceries,Store,14349.17,3218.36,1576.25,4.9
+2025-12-01,Cairo,Fashion,Online,16920.0,4446.35,2912.1,4.9
+2025-12-02,Alexandria,Electronics,App,55227.11,18911.85,3973.66,3.8
+2025-12-02,Cairo,Home Appliances,App,14425.81,4587.39,1997.05,3.8
+2025-12-02,Alexandria,Fashion,Store,5431.5,1382.87,569.62,4.3
+2025-12-02,New Capital,Groceries,Online,22250.27,5334.16,2503.68,4.2
+2025-12-03,Alexandria,Groceries,Store,8570.65,1342.02,1387.65,4.4
+2025-12-03,Cairo,Home Appliances,Store,31987.36,9123.26,3363.84,4.8
+2025-12-03,Giza,Beauty,App,14367.82,3661.42,1786.31,3.9
+2025-12-03,Mansoura,Fashion,Store,16135.34,2895.61,2253.44,3.6
+2025-12-04,Alexandria,Home Appliances,App,18099.27,3315.79,2720.02,4.7
+2025-12-04,Cairo,Groceries,Online,23585.07,6911.75,2621.35,4.2
+2025-12-04,Giza,Electronics,Store,10785.41,2729.51,747.94,3.8
+2025-12-04,Cairo,Groceries,Online,11355.14,3602.07,1585.31,4.4
+2025-12-05,Alexandria,Fashion,Store,31247.61,10781.05,3388.12,4.6
+2025-12-05,Giza,Groceries,App,14593.67,4588.11,2440.7,4.3
+2025-12-05,Mansoura,Beauty,Online,19208.92,5560.98,3463.34,4.3
+2025-12-05,Alexandria,Groceries,App,15706.28,3564.58,2594.97,3.4
+2025-12-06,Cairo,Beauty,Store,15125.2,2961.38,2828.74,4.2
+2025-12-06,Giza,Home Appliances,Store,13714.68,4245.87,2542.61,3.9
+2025-12-06,Giza,Electronics,Store,30393.49,9969.01,2264.75,3.4
+2025-12-06,Cairo,Fashion,Store,12386.48,1973.55,1609.98,4.4
+2025-12-07,Mansoura,Fashion,Online,20048.1,5171.94,2419.59,3.8
+2025-12-07,Mansoura,Electronics,App,23741.33,5828.98,3298.9,4.7
+2025-12-07,Giza,Groceries,Store,25073.4,4169.97,3920.96,3.7
+2025-12-07,Alexandria,Fashion,Store,30615.66,5009.97,3400.14,4.6
+2025-12-08,Cairo,Fashion,App,19309.36,4734.15,2655.12,4.3
+2025-12-08,Mansoura,Fashion,App,6566.22,2272.64,952.28,4.3
+2025-12-08,Cairo,Electronics,App,7983.22,2304.64,1050.21,4.3
+2025-12-08,Mansoura,Fashion,Online,24851.34,7655.37,2806.92,4.2
+2025-12-09,Alexandria,Groceries,Online,37378.27,9693.53,3484.62,4.8
+2025-12-09,Mansoura,Electronics,Store,20327.9,7052.27,1578.89,4.3
+2025-12-09,Cairo,Groceries,Store,31549.74,6716.72,3254.82,3.8
+2025-12-09,Mansoura,Home Appliances,Store,11940.29,2345.58,2261.7,4.1
+2025-12-10,New Capital,Groceries,Store,9164.96,2025.44,1343.26,4.2
+2025-12-10,Cairo,Beauty,App,22125.18,6403.96,3123.73,4.3
+2025-12-10,Alexandria,Fashion,App,16848.54,4502.42,1871.91,3.8
+2025-12-10,Mansoura,Electronics,Store,14155.95,2717.03,1897.91,4.8
+2025-12-11,Giza,Beauty,Store,18237.37,2960.91,2084.22,3.7
+2025-12-11,Cairo,Groceries,Online,16382.69,2694.47,2102.79,4.4
+2025-12-11,Giza,Groceries,Store,19716.69,5416.65,2158.8,3.9
+2025-12-11,Alexandria,Beauty,Store,14457.09,4899.47,1431.39,3.5
+2025-12-12,Giza,Electronics,Store,13764.52,2957.83,1910.62,4.8
+2025-12-12,Alexandria,Beauty,Online,11618.09,2601.5,1636.28,4.7
+2025-12-12,New Capital,Home Appliances,Store,17502.51,3980.31,2082.77,3.6
+2025-12-12,Mansoura,Home Appliances,Online,14924.09,3735.06,2008.74,4.9
+2025-12-13,Cairo,Fashion,App,25105.83,7818.44,2931.66,4.4
+2025-12-13,Alexandria,Beauty,App,15030.8,5140.3,2356.6,4.2
+2025-12-13,Alexandria,Fashion,Store,42112.16,6482.87,3959.32,3.9
+2025-12-13,Mansoura,Groceries,Store,8221.94,1746.3,1291.3,4.2
+2025-12-14,Giza,Beauty,App,24643.84,7667.64,2909.62,3.9
+2025-12-14,Mansoura,Fashion,Store,8424.39,1657.07,978.48,3.8
+2025-12-14,Mansoura,Beauty,Store,14783.45,3399.2,1686.63,4.3
+2025-12-14,Giza,Home Appliances,Store,17882.53,3703.46,1786.79,4.7
+2025-12-15,Mansoura,Home Appliances,Online,28324.94,5205.02,2628.81,4.8
+2025-12-15,New Capital,Groceries,App,35542.89,9141.18,3960.99,3.6
+2025-12-15,Cairo,Home Appliances,Store,16501.55,4295.21,3149.64,4.9
+2025-12-15,Mansoura,Fashion,Online,19040.58,4000.52,3004.22,4.5
+2025-12-16,New Capital,Beauty,Store,4989.93,1605.24,879.24,4.3
+2025-12-16,Giza,Electronics,Online,25164.51,8301.94,3094.53,3.8
+2025-12-16,Giza,Beauty,Store,21928.71,4082.04,3008.75,4.3
+2025-12-16,New Capital,Home Appliances,Store,18493.31,5898.04,3082.62,4.6
+2025-12-17,Mansoura,Groceries,Store,16490.66,2691.18,2676.32,4.6
+2025-12-17,Alexandria,Beauty,Store,20281.7,6850.17,2162.72,3.7
+2025-12-17,Cairo,Groceries,App,10575.95,3110.14,1634.91,3.5
+2025-12-17,Mansoura,Groceries,Store,33140.02,9883.64,3227.0,4.4
+2025-12-18,Giza,Electronics,App,14032.22,2374.81,1144.8,3.8
+2025-12-18,Mansoura,Beauty,Store,13080.43,4106.3,2184.68,4.7
+2025-12-18,New Capital,Electronics,Store,20817.48,5009.5,1385.51,4.7
+2025-12-18,Cairo,Groceries,Store,4594.87,1129.17,612.59,4.9
+2025-12-19,Mansoura,Beauty,Store,18912.08,6092.8,1720.28,4.3
+2025-12-19,Alexandria,Groceries,Store,24701.97,7799.64,2804.64,4.3
+2025-12-19,Alexandria,Home Appliances,Online,18601.08,4911.61,3297.39,4.2
+2025-12-19,Giza,Groceries,Store,4876.49,1036.82,878.92,3.6
+2025-12-20,Alexandria,Home Appliances,Online,7919.86,2166.1,739.18,4.0
+2025-12-20,Mansoura,Beauty,Store,32303.94,8179.58,3957.67,4.8
+2025-12-20,New Capital,Electronics,Store,26104.59,3970.13,1878.77,3.4
+2025-12-20,Giza,Fashion,App,21742.46,5163.82,3620.92,3.9
+2025-12-21,Mansoura,Beauty,App,30543.54,8312.07,3338.35,4.9
+2025-12-21,Cairo,Fashion,App,11863.95,3520.82,1687.88,3.8
+2025-12-21,Mansoura,Groceries,Store,8483.63,2921.37,1195.23,4.3
+2025-12-21,Alexandria,Beauty,App,32214.45,7869.74,3736.42,3.5
+2025-12-22,Alexandria,Fashion,App,21857.35,6937.48,3349.87,3.4
+2025-12-22,Giza,Electronics,Online,20083.01,6876.67,1482.4,3.6
+2025-12-22,Giza,Electronics,Store,3757.77,877.61,502.07,3.7
+2025-12-22,Giza,Beauty,Store,6020.96,1312.99,554.24,3.5
+2025-12-23,New Capital,Electronics,Store,39210.91,13705.19,2700.78,4.5
+2025-12-23,Cairo,Beauty,Store,30149.42,7925.29,2947.64,4.9
+2025-12-23,Alexandria,Fashion,Store,26371.98,5694.9,3591.36,4.3
+2025-12-23,Mansoura,Home Appliances,Online,29394.41,9373.74,3698.28,3.9
+2025-12-24,New Capital,Groceries,Store,30355.41,5927.17,3592.97,4.0
+2025-12-24,Giza,Electronics,Online,10385.28,1859.94,794.55,3.7
+2025-12-24,Alexandria,Groceries,Online,33421.03,9207.73,3778.17,3.6
+2025-12-24,Mansoura,Groceries,Online,16409.49,5543.21,2190.88,3.8
+2025-12-25,Cairo,Fashion,Online,23493.5,7788.32,2735.44,3.8
+2025-12-25,Alexandria,Groceries,Store,10503.37,1597.99,1664.53,4.4
+2025-12-25,Cairo,Home Appliances,Online,28545.28,4728.41,3517.48,4.4
+2025-12-25,Giza,Beauty,Online,4264.11,1383.68,523.16,3.4
+2025-12-26,Mansoura,Home Appliances,Online,13191.04,3484.02,1650.19,4.1
+2025-12-26,New Capital,Fashion,App,19064.41,4153.19,2522.05,3.6
+2025-12-26,Giza,Home Appliances,Online,26443.3,4864.36,3246.35,3.9
+2025-12-26,Cairo,Beauty,Store,9465.42,1653.28,1291.22,3.7
+2025-12-27,Mansoura,Groceries,Online,13786.26,3807.48,2612.2,4.7
+2025-12-27,Giza,Electronics,Store,38957.86,12492.1,2711.61,4.8
+2025-12-27,Giza,Electronics,App,54828.17,18167.96,3658.78,3.7
+2025-12-27,New Capital,Groceries,Online,23079.02,4574.89,2591.73,4.1
+2025-12-28,Alexandria,Groceries,Store,34120.68,6245.32,3940.86,4.5
+2025-12-28,Mansoura,Electronics,Store,11775.03,3639.39,845.92,4.1
+2025-12-28,Alexandria,Beauty,Online,7662.47,1682.93,1111.1,5.0
+2025-12-28,Alexandria,Beauty,App,13449.7,4115.61,2667.94,4.8
+2025-12-29,Cairo,Electronics,App,19566.64,4713.68,1959.62,4.7
+2025-12-29,Mansoura,Home Appliances,App,27573.7,6189.65,3864.03,3.7
+2025-12-29,Giza,Home Appliances,App,17039.8,3119.07,2189.98,3.8
+2025-12-29,Mansoura,Beauty,App,19046.48,3381.33,2719.04,4.8
+2025-12-30,Cairo,Beauty,Store,23893.66,7184.88,2601.54,4.4
+2025-12-30,Cairo,Beauty,App,2893.12,710.75,549.99,4.1
+2025-12-30,New Capital,Groceries,App,22019.5,7638.82,3724.5,4.8
+2025-12-30,Giza,Groceries,App,15945.2,3416.36,1742.14,4.0
+2025-12-31,Mansoura,Beauty,Online,9925.36,3372.12,1058.82,4.3
+2025-12-31,Alexandria,Home Appliances,Store,19179.14,4215.35,3177.39,4.9
+2025-12-31,Cairo,Home Appliances,App,27615.26,4153.66,3624.52,4.0
+2025-12-31,Mansoura,Beauty,Online,12745.3,3005.82,2108.08,4.0
+2026-01-01,Alexandria,Fashion,Store,20795.7,5743.81,3219.66,3.7
+2026-01-01,Alexandria,Fashion,Store,9326.17,2237.05,1028.7,4.7
+2026-01-01,Giza,Home Appliances,Online,18945.45,3246.34,3152.48,3.6
+2026-01-01,Alexandria,Beauty,App,10279.95,3350.29,1085.09,4.2
+2026-01-02,Cairo,Beauty,App,23555.63,4281.95,3837.82,4.6
+2026-01-02,Mansoura,Groceries,Online,30956.31,4732.27,3739.3,4.4
+2026-01-02,Giza,Beauty,App,21905.31,6033.81,2002.21,4.1
+2026-01-02,Alexandria,Electronics,App,29398.51,6824.5,2942.45,4.1
+2026-01-03,Mansoura,Home Appliances,Online,19793.62,4433.9,2592.18,4.6
+2026-01-03,Alexandria,Fashion,Store,18414.27,3830.22,2268.89,3.6
+2026-01-03,Giza,Fashion,Store,17853.81,2697.49,1840.19,4.9
+2026-01-03,New Capital,Home Appliances,App,20563.34,4741.07,3194.23,3.5
+2026-01-04,Giza,Electronics,App,33316.32,10089.71,2652.57,4.0
+2026-01-04,Alexandria,Beauty,Online,20698.54,5900.98,2517.78,4.9
+2026-01-04,Mansoura,Groceries,Online,20919.6,5948.54,3318.19,4.4
+2026-01-04,Cairo,Electronics,Store,12232.94,2374.34,1178.82,4.7
+2026-01-05,Cairo,Fashion,Online,36538.01,7172.06,3864.28,4.7
+2026-01-05,Mansoura,Fashion,Store,13633.78,2207.35,1612.64,4.0
+2026-01-05,Giza,Groceries,Store,13043.93,3015.24,1261.32,4.5
+2026-01-05,Alexandria,Home Appliances,App,11436.91,3210.8,1419.35,3.9
+2026-01-06,Alexandria,Groceries,Online,2993.37,473.76,583.92,4.3
+2026-01-06,Cairo,Groceries,App,9121.44,2475.51,1756.62,3.7
+2026-01-06,New Capital,Home Appliances,App,10916.29,3456.26,1540.27,3.5
+2026-01-06,Giza,Fashion,Store,5614.45,1219.13,797.1,4.0
+2026-01-07,Alexandria,Beauty,App,14226.23,2396.15,2196.73,3.8
+2026-01-07,Cairo,Home Appliances,Online,14688.61,3307.62,2847.0,4.8
+2026-01-07,Alexandria,Beauty,Online,12554.8,4392.64,1431.04,4.4
+2026-01-07,New Capital,Electronics,App,16316.76,3183.27,1493.03,4.4
+2026-01-08,New Capital,Electronics,App,54147.93,9060.94,3827.34,4.8
+2026-01-08,Alexandria,Groceries,Online,23262.82,4732.3,2502.67,3.7
+2026-01-08,Giza,Home Appliances,Store,20642.02,3426.08,3376.98,5.0
+2026-01-08,Alexandria,Groceries,Online,10901.74,2881.82,1416.05,4.2
+2026-01-09,Alexandria,Home Appliances,App,4326.62,1151.97,789.23,4.4
+2026-01-09,Cairo,Groceries,Online,29783.7,9362.82,3482.7,4.1
+2026-01-09,New Capital,Beauty,App,40324.38,13827.57,3744.61,4.2
+2026-01-09,Cairo,Home Appliances,App,8798.71,1677.08,1067.84,4.8
+2026-01-10,Alexandria,Fashion,App,24116.78,4982.78,3659.87,4.3
+2026-01-10,New Capital,Fashion,Store,22692.27,3968.65,3664.97,4.5
+2026-01-10,Cairo,Home Appliances,Store,7209.71,2498.21,798.47,4.3
+2026-01-10,Cairo,Groceries,App,24990.8,8416.34,2936.57,4.4
+2026-01-11,Cairo,Home Appliances,Store,6843.56,2381.87,678.45,3.6
+2026-01-11,Alexandria,Electronics,Online,16428.8,5021.0,2341.71,3.4
+2026-01-11,Mansoura,Groceries,App,11822.73,3934.55,1613.6,4.3
+2026-01-11,Giza,Electronics,Store,52893.82,14356.56,3555.47,4.5
+2026-01-12,Giza,Home Appliances,Store,17408.77,4862.71,2895.24,4.0
+2026-01-12,Alexandria,Electronics,Online,20354.03,7086.62,2293.13,4.1
+2026-01-12,Cairo,Beauty,Online,28121.97,5075.33,3573.47,3.6
+2026-01-12,Giza,Fashion,Store,4440.72,1131.22,518.31,4.3
+2026-01-13,New Capital,Electronics,App,23662.92,7290.48,2543.1,3.7
+2026-01-13,New Capital,Fashion,App,5978.24,1068.74,894.03,4.7
+2026-01-13,Cairo,Home Appliances,App,22696.24,5579.91,3077.19,5.0
+2026-01-13,Mansoura,Groceries,Store,12897.69,3414.7,2425.7,4.3
+2026-01-14,Cairo,Beauty,Store,3918.55,1257.6,667.89,3.9
+2026-01-14,Giza,Groceries,Store,13699.0,3675.46,1935.37,4.6
+2026-01-14,Cairo,Home Appliances,Store,9477.48,1525.18,1778.77,4.1
+2026-01-14,Giza,Fashion,Online,28613.5,4440.15,3360.89,4.6
+2026-01-15,Mansoura,Fashion,Online,3099.89,754.87,607.28,4.7
+2026-01-15,Mansoura,Fashion,Online,20559.71,3772.35,2619.34,4.9
+2026-01-15,Mansoura,Home Appliances,Online,12810.07,2214.01,2219.71,4.7
+2026-01-15,New Capital,Electronics,App,29004.95,8109.58,3718.1,4.6
+2026-01-16,Alexandria,Beauty,Online,13631.08,3964.11,1919.7,3.8
+2026-01-16,Mansoura,Home Appliances,App,2804.05,742.5,528.75,4.2
+2026-01-16,Cairo,Electronics,App,16272.8,3141.19,1223.02,4.1
+2026-01-16,Mansoura,Beauty,Store,4623.26,1273.68,726.71,3.8
+2026-01-17,New Capital,Home Appliances,Online,17296.83,4663.77,3430.02,4.1
+2026-01-17,Cairo,Fashion,App,16946.41,3969.56,3038.21,3.7
+2026-01-17,Alexandria,Groceries,Store,10542.04,3444.32,2042.7,3.8
+2026-01-17,Cairo,Fashion,App,14702.71,5001.66,2873.36,4.2
+2026-01-18,Cairo,Groceries,App,19815.79,3969.23,3886.06,3.9
+2026-01-18,New Capital,Electronics,Store,55325.47,14935.53,3960.98,4.6
+2026-01-18,Giza,Groceries,App,16625.99,2731.35,3189.46,3.8
+2026-01-18,Alexandria,Fashion,App,11484.93,3375.93,1390.31,4.4
+2026-01-19,Mansoura,Fashion,Store,23023.57,4397.99,3552.76,4.4
+2026-01-19,Mansoura,Fashion,Store,13752.5,4545.52,1731.15,5.0
+2026-01-19,New Capital,Groceries,Store,29938.77,9349.15,2794.69,4.5
+2026-01-19,Giza,Electronics,Online,27103.89,4918.21,2513.18,4.0
+2026-01-20,Cairo,Fashion,App,10689.85,2147.76,1480.62,4.6
+2026-01-20,Giza,Fashion,App,21066.2,4852.37,2171.21,4.0
+2026-01-20,Cairo,Beauty,Store,17324.92,5039.73,2109.97,4.8
+2026-01-20,New Capital,Electronics,App,46886.3,8286.58,3061.61,4.8
+2026-01-21,Giza,Electronics,Store,18927.66,4856.42,1241.88,4.6
+2026-01-21,Cairo,Fashion,App,18489.38,5788.56,2002.59,5.0
+2026-01-21,New Capital,Fashion,Online,18478.57,2947.16,1922.15,4.2
+2026-01-21,Alexandria,Fashion,App,19743.69,4264.74,3573.94,4.2
+2026-01-22,Cairo,Home Appliances,Store,35777.86,11920.5,3427.27,4.8
+2026-01-22,Giza,Groceries,Online,8141.73,1695.76,846.87,4.2
+2026-01-22,Alexandria,Groceries,Store,3339.31,1097.25,626.11,3.5
+2026-01-22,New Capital,Beauty,App,27911.57,7050.43,3824.63,4.7
+2026-01-23,Giza,Beauty,Online,7960.12,2072.98,968.06,3.9
+2026-01-23,Mansoura,Home Appliances,Store,9993.83,1766.13,1170.36,4.0
+2026-01-23,Cairo,Home Appliances,Store,9637.93,1914.95,1582.02,3.7
+2026-01-23,New Capital,Home Appliances,App,21571.38,4097.46,2747.17,3.5
+2026-01-24,Giza,Fashion,Online,12873.84,2831.95,1530.79,4.9
+2026-01-24,Alexandria,Beauty,Store,22759.6,5310.39,2508.8,4.4
+2026-01-24,New Capital,Groceries,Online,28520.19,9128.25,3158.32,3.7
+2026-01-24,Alexandria,Electronics,Store,19152.33,5491.93,1621.53,4.3
+2026-01-25,Mansoura,Fashion,Store,30937.94,4981.48,2896.84,4.6
+2026-01-25,Cairo,Electronics,Online,39641.35,9207.08,2957.84,4.2
+2026-01-25,Cairo,Fashion,Store,9907.26,1546.18,1933.59,3.8
+2026-01-25,New Capital,Electronics,App,45454.24,15376.34,3197.67,4.0
+2026-01-26,Alexandria,Groceries,Store,17228.05,5888.71,2467.64,4.4
+2026-01-26,New Capital,Electronics,App,20864.58,3414.51,2432.23,3.4
+2026-01-26,Mansoura,Electronics,Online,9017.47,2436.11,928.99,3.5
+2026-01-26,Cairo,Electronics,App,30796.92,9178.17,3158.0,4.5
+2026-01-27,Mansoura,Groceries,App,16690.62,4969.81,2226.32,4.0
+2026-01-27,Cairo,Fashion,App,17513.08,5290.21,2616.94,4.4
+2026-01-27,New Capital,Beauty,Online,32028.33,8945.45,3303.64,4.0
+2026-01-27,Mansoura,Electronics,Online,24414.86,7250.44,3429.81,5.0
+2026-01-28,Alexandria,Home Appliances,Online,26313.66,4013.14,2488.02,4.7
+2026-01-28,Mansoura,Fashion,App,23471.23,6529.33,3355.26,4.4
+2026-01-28,Giza,Electronics,Online,26888.85,7405.64,1750.72,4.5
+2026-01-28,New Capital,Home Appliances,Online,20995.8,4753.13,2071.05,4.1
+2026-01-29,Alexandria,Groceries,Online,27973.54,8859.12,3068.3,3.7
+2026-01-29,Mansoura,Beauty,Online,15103.47,3095.8,2172.66,3.7
+2026-01-29,New Capital,Electronics,Store,19501.96,5920.79,1465.67,4.9
+2026-01-29,Alexandria,Fashion,App,17714.64,4342.52,2645.6,3.4
+2026-01-30,Alexandria,Electronics,Online,14080.42,2280.32,1531.46,4.6
+2026-01-30,Mansoura,Beauty,App,20079.79,4526.13,2128.58,4.2
+2026-01-30,New Capital,Groceries,App,13592.92,2902.93,2128.65,3.7
+2026-01-30,New Capital,Electronics,App,18348.92,4200.68,2242.63,4.0
+2026-01-31,Giza,Home Appliances,Store,21288.07,7316.66,3252.98,4.7
+2026-01-31,Mansoura,Home Appliances,Store,17136.55,2588.43,2958.16,3.8
+2026-01-31,New Capital,Home Appliances,Store,4798.02,721.27,771.31,4.7
+2026-01-31,Giza,Fashion,Store,29384.55,5890.22,3738.22,4.9
+2026-02-01,Giza,Electronics,Online,37624.29,8669.25,3678.77,4.9
+2026-02-01,Giza,Groceries,Store,23250.75,5747.34,2140.93,4.0
+2026-02-01,New Capital,Groceries,Store,16141.91,2912.0,1509.89,4.9
+2026-02-01,Giza,Electronics,Online,23580.94,5034.78,1874.3,4.5
+2026-02-02,Giza,Groceries,App,9381.01,3233.36,1016.08,4.1
+2026-02-02,Giza,Fashion,App,15646.29,2450.79,1694.57,3.7
+2026-02-02,Giza,Fashion,App,28825.38,7294.88,2672.14,4.2
+2026-02-02,Alexandria,Fashion,Store,27438.93,4917.1,3672.99,3.4
+2026-02-03,Mansoura,Beauty,Online,32136.53,9210.88,3734.56,4.1
+2026-02-03,Alexandria,Electronics,Store,31496.84,9428.67,2160.34,4.3
+2026-02-03,Cairo,Home Appliances,Store,21732.97,6179.94,3358.29,3.9
+2026-02-03,Mansoura,Groceries,App,8999.39,1367.17,844.51,4.9
+2026-02-04,Mansoura,Fashion,Store,16903.47,5689.56,1882.76,4.5
+2026-02-04,Mansoura,Home Appliances,Store,34870.31,6397.64,3209.94,3.4
+2026-02-04,New Capital,Home Appliances,App,7688.37,2068.67,1195.98,3.6
+2026-02-04,Alexandria,Electronics,Store,17463.65,3377.07,2416.2,4.4
+2026-02-05,Giza,Fashion,Store,5001.31,1583.82,660.95,4.1
+2026-02-05,Mansoura,Home Appliances,App,14868.69,4978.41,2319.13,4.0
+2026-02-05,New Capital,Groceries,App,26504.71,6900.91,3021.23,4.4
+2026-02-05,Cairo,Beauty,App,16803.81,4241.26,2803.88,4.7
+2026-02-06,Alexandria,Groceries,App,7641.29,1765.91,1179.25,4.9
+2026-02-06,Cairo,Beauty,Store,20471.74,5050.19,2199.31,3.9
+2026-02-06,Cairo,Groceries,App,10801.69,1775.83,1555.76,4.7
+2026-02-06,Alexandria,Groceries,App,15171.23,4624.65,1438.95,3.5
+2026-02-07,Cairo,Fashion,Store,13102.04,4374.73,1509.03,3.5
+2026-02-07,Cairo,Groceries,Store,21972.28,6476.77,3610.55,4.5
+2026-02-07,New Capital,Fashion,App,15767.32,3214.44,1750.39,3.9
+2026-02-07,Alexandria,Electronics,Store,44047.5,12534.12,3554.47,4.2
+2026-02-08,Mansoura,Beauty,Online,23729.7,4949.85,2915.99,3.5
+2026-02-08,Cairo,Beauty,Online,5056.12,1300.61,991.61,4.5
+2026-02-08,Giza,Beauty,Store,31498.03,9126.62,3082.06,3.6
+2026-02-08,New Capital,Home Appliances,Online,21454.82,4630.32,2210.88,4.7
+2026-02-09,Giza,Home Appliances,App,3816.49,1192.17,723.94,4.0
+2026-02-09,Cairo,Groceries,Store,7114.04,1625.85,834.21,4.9
+2026-02-09,Giza,Electronics,App,8290.25,1700.77,636.38,3.8
+2026-02-09,Mansoura,Fashion,Store,37841.85,12182.01,3567.65,4.3
+2026-02-10,Alexandria,Groceries,Store,11994.1,4015.0,1972.93,4.8
+2026-02-10,Mansoura,Electronics,Store,30010.86,8324.33,2574.47,4.0
+2026-02-10,New Capital,Groceries,App,20121.23,4943.69,2439.99,4.7
+2026-02-10,Mansoura,Fashion,Online,31944.28,4918.76,3032.57,4.7
+2026-02-11,New Capital,Fashion,App,21391.0,6532.84,3863.22,4.4
+2026-02-11,Alexandria,Home Appliances,Online,5536.32,1413.42,736.41,4.1
+2026-02-11,Cairo,Fashion,Store,27175.6,7716.55,2869.16,4.6
+2026-02-11,New Capital,Groceries,Online,4214.99,1122.46,523.83,3.9
+2026-02-12,Alexandria,Home Appliances,Store,16296.32,5336.19,1532.68,4.2
+2026-02-12,Cairo,Beauty,App,16399.34,4650.86,2349.17,4.5
+2026-02-12,Mansoura,Home Appliances,Online,8927.25,2773.68,1784.59,4.1
+2026-02-12,New Capital,Electronics,App,35234.09,6434.12,2715.62,4.1
+2026-02-13,Giza,Electronics,Online,36456.67,7832.77,3490.02,3.6
+2026-02-13,Cairo,Groceries,Online,27997.89,6417.08,3710.0,3.8
+2026-02-13,Cairo,Electronics,Store,7950.71,1435.41,518.37,3.8
+2026-02-13,Mansoura,Beauty,App,24304.03,6119.94,3089.81,4.0
+2026-02-14,Giza,Groceries,App,19452.85,5552.64,2926.08,5.0
+2026-02-14,Mansoura,Fashion,Online,16862.19,5678.61,2608.98,4.0
+2026-02-14,Cairo,Home Appliances,Store,17624.82,2896.71,3060.15,3.8
+2026-02-14,New Capital,Beauty,Online,15198.32,3091.61,2541.98,4.5
+2026-02-15,Alexandria,Electronics,Online,19278.36,3912.95,1566.89,4.6
+2026-02-15,Cairo,Beauty,Store,10517.33,2851.51,1266.45,3.7
+2026-02-15,Alexandria,Beauty,Online,4004.94,869.34,590.98,3.7
+2026-02-15,New Capital,Fashion,Online,14395.15,3720.77,2480.58,4.2
+2026-02-16,Cairo,Groceries,Online,32994.91,5053.42,3844.21,3.8
+2026-02-16,Alexandria,Fashion,Store,29041.36,9075.54,3098.43,4.7
+2026-02-16,Alexandria,Beauty,App,15058.59,3400.09,2250.07,3.5
+2026-02-16,Alexandria,Home Appliances,Store,7849.71,1492.38,1061.2,3.7
+2026-02-17,New Capital,Fashion,App,17764.83,3465.28,1686.11,4.9
+2026-02-17,New Capital,Fashion,Store,29005.43,6748.2,3442.65,3.9
+2026-02-17,Giza,Groceries,Store,16237.32,4818.95,1776.67,5.0
+2026-02-17,New Capital,Groceries,Store,8220.98,1714.35,1199.16,4.9
+2026-02-18,New Capital,Fashion,App,14852.09,4323.65,2763.65,4.2
+2026-02-18,Alexandria,Beauty,Online,21595.9,5952.29,3799.02,4.7
+2026-02-18,New Capital,Fashion,App,5812.23,1425.15,555.11,3.5
+2026-02-18,Mansoura,Fashion,App,14508.02,4288.86,1795.58,3.7
+2026-02-19,Mansoura,Home Appliances,App,15077.96,4328.1,1669.63,4.6
+2026-02-19,Giza,Beauty,Store,9852.98,1514.73,1215.12,3.6
+2026-02-19,Mansoura,Beauty,Online,16187.63,5576.68,2301.13,4.0
+2026-02-19,Alexandria,Fashion,App,7648.09,2261.73,1247.52,5.0
+2026-02-20,Giza,Home Appliances,App,32049.3,10746.97,3180.93,4.1
+2026-02-20,Giza,Fashion,Online,18566.72,3959.78,3522.3,4.6
+2026-02-20,Alexandria,Electronics,App,10457.19,2061.66,783.68,4.9
+2026-02-20,Mansoura,Fashion,App,6396.16,1615.57,628.65,4.8
+2026-02-21,Alexandria,Home Appliances,Store,33901.25,9295.3,3308.15,4.6
+2026-02-21,New Capital,Groceries,Store,12550.56,2952.38,1695.68,3.9
+2026-02-21,New Capital,Electronics,Store,34843.87,11644.05,2451.16,4.3
+2026-02-21,New Capital,Groceries,App,13010.85,2163.23,1305.27,4.1
+2026-02-22,New Capital,Groceries,Store,15759.55,4037.16,2018.38,4.8
+2026-02-22,Cairo,Groceries,App,9226.13,1452.13,1238.81,3.9
+2026-02-22,Cairo,Fashion,Store,32230.29,5014.24,3502.47,3.9
+2026-02-22,Mansoura,Fashion,Store,25470.64,7891.61,3549.55,4.0
+2026-02-23,Mansoura,Beauty,Store,9627.37,3258.28,1109.79,4.3
+2026-02-23,Alexandria,Beauty,Store,8548.29,1295.61,986.64,4.8
+2026-02-23,Mansoura,Beauty,Store,31505.4,10466.59,3787.5,4.1
+2026-02-23,New Capital,Electronics,App,46009.96,7948.21,3142.28,3.8
+2026-02-24,Giza,Beauty,App,21745.5,6682.2,2246.39,4.4
+2026-02-24,Giza,Groceries,App,15243.32,4640.72,2954.09,3.7
+2026-02-24,Mansoura,Home Appliances,Store,10216.19,3064.7,1180.13,3.8
+2026-02-24,Cairo,Fashion,Online,20830.0,3614.1,2844.2,3.6
+2026-02-25,New Capital,Beauty,Online,12729.15,4275.54,2424.9,3.6
+2026-02-25,Cairo,Electronics,Online,16636.47,4487.71,1234.98,4.1
+2026-02-25,Mansoura,Beauty,Store,10275.15,2053.93,1581.4,4.3
+2026-02-25,Giza,Groceries,Store,14970.5,4632.61,2178.26,3.6
+2026-02-26,New Capital,Electronics,App,6001.23,969.97,530.99,4.5
+2026-02-26,Cairo,Fashion,App,16319.49,3038.52,2026.7,4.9
+2026-02-26,Alexandria,Groceries,App,24993.09,5300.7,2360.84,4.2
+2026-02-26,Giza,Fashion,Store,8046.5,2358.86,1120.71,4.7
+2026-02-27,New Capital,Groceries,App,28737.41,8841.01,2707.39,4.1
+2026-02-27,Cairo,Fashion,App,36349.39,9603.97,3552.59,3.7
+2026-02-27,Giza,Fashion,App,5064.83,924.97,847.38,4.3
+2026-02-27,Cairo,Home Appliances,App,39538.81,7820.9,3887.52,4.0
+2026-02-28,Giza,Beauty,Online,27901.31,6155.76,3305.88,4.3
+2026-02-28,Alexandria,Fashion,Store,8007.63,2238.79,767.85,3.5
+2026-02-28,Cairo,Electronics,Online,45623.01,10281.81,3048.77,4.2
+2026-02-28,New Capital,Beauty,Online,9324.36,2509.63,1591.55,3.5
+2026-03-01,Giza,Groceries,App,36353.37,12485.41,3516.2,4.8
+2026-03-01,Mansoura,Home Appliances,Online,27477.45,5487.16,3360.55,5.0
+2026-03-01,Mansoura,Fashion,Store,13123.98,3048.35,2086.24,4.1
+2026-03-01,Alexandria,Groceries,App,16099.67,3742.69,3096.8,4.0
+2026-03-02,Cairo,Home Appliances,App,12503.16,2439.07,1880.39,3.7
+2026-03-02,Mansoura,Groceries,App,17887.25,3662.94,1974.49,4.8
+2026-03-02,Giza,Home Appliances,Online,8437.45,2560.75,1229.0,3.5
+2026-03-02,Alexandria,Electronics,Store,30015.71,5830.28,2727.19,4.9
+2026-03-03,Giza,Home Appliances,App,3864.57,1067.2,662.45,3.5
+2026-03-03,Cairo,Groceries,App,23486.23,5158.21,3521.15,4.9
+2026-03-03,New Capital,Groceries,Online,6302.75,1885.72,867.06,3.7
+2026-03-03,Mansoura,Home Appliances,Store,13030.84,1976.13,2566.75,4.0
+2026-03-04,Mansoura,Home Appliances,Store,11888.49,2479.2,1185.03,3.4
+2026-03-04,Mansoura,Beauty,App,14792.16,4156.98,1489.91,4.4
+2026-03-04,Mansoura,Home Appliances,App,10754.0,3467.72,1393.93,5.0
+2026-03-04,Cairo,Home Appliances,Online,11740.99,2826.59,1751.76,4.4
+2026-03-05,Mansoura,Beauty,App,29109.44,5491.25,3130.34,4.0
+2026-03-05,Alexandria,Home Appliances,App,34807.43,10383.61,3622.67,3.8
+2026-03-05,Cairo,Electronics,Online,46135.34,9870.22,3131.16,3.9
+2026-03-05,Alexandria,Home Appliances,App,32261.63,7878.94,3975.42,4.0
+2026-03-06,Cairo,Home Appliances,Store,21972.82,6771.82,3181.09,4.9
+2026-03-06,Cairo,Beauty,Online,17139.78,2770.32,2723.78,4.4
+2026-03-06,Mansoura,Beauty,App,18348.16,4618.34,1872.04,3.6
+2026-03-06,New Capital,Beauty,Online,10979.61,3370.53,1222.93,4.2
+2026-03-07,Mansoura,Groceries,App,11703.76,2976.2,1110.75,3.8
+2026-03-07,Cairo,Electronics,App,19171.34,4931.84,2682.74,4.2
+2026-03-07,Alexandria,Beauty,Online,10746.07,3057.61,2043.75,4.2
+2026-03-07,Alexandria,Electronics,App,42053.54,10492.7,3234.69,4.3
+2026-03-08,Giza,Fashion,App,7516.02,1400.08,1030.76,3.9
+2026-03-08,Cairo,Groceries,Online,9685.63,2063.89,1344.87,4.7
+2026-03-08,Mansoura,Groceries,Store,3559.65,695.07,545.71,3.4
+2026-03-08,Cairo,Electronics,Store,19876.07,4703.04,2205.77,4.4
+2026-03-09,Cairo,Groceries,Store,22004.37,7074.38,2883.05,4.3
+2026-03-09,Alexandria,Home Appliances,App,4855.66,1439.01,514.06,4.0
+2026-03-09,Alexandria,Electronics,Online,30902.32,5496.25,2119.6,3.8
+2026-03-09,Giza,Home Appliances,Store,28908.82,9370.66,3109.65,3.9
+2026-03-10,New Capital,Beauty,Store,17320.21,3199.82,3139.55,4.7
+2026-03-10,Mansoura,Fashion,Online,34990.69,8309.96,3515.95,3.7
+2026-03-10,Cairo,Electronics,Store,27984.66,9644.9,2546.21,5.0
+2026-03-10,Giza,Electronics,Online,56823.36,16721.46,3788.49,4.8
+2026-03-11,Mansoura,Beauty,App,10921.9,2213.19,1523.68,4.4
+2026-03-11,Alexandria,Electronics,App,19953.43,3140.62,1756.7,3.9
+2026-03-11,New Capital,Fashion,App,19092.24,3526.9,3649.05,3.5
+2026-03-11,Giza,Fashion,Store,12366.44,3025.95,1297.34,4.9
+2026-03-12,Cairo,Home Appliances,App,20467.03,3880.89,2452.86,4.7
+2026-03-12,Cairo,Electronics,Online,10690.85,2476.38,1148.99,3.7
+2026-03-12,Cairo,Home Appliances,Store,25210.71,6762.45,2437.12,3.5
+2026-03-12,New Capital,Electronics,Store,48664.51,8662.08,3200.82,4.0
+2026-03-13,Cairo,Groceries,Store,13696.93,4728.31,1562.42,3.8
+2026-03-13,New Capital,Fashion,Store,22370.69,6133.28,2066.45,4.9
+2026-03-13,New Capital,Beauty,Store,10995.2,3815.62,1068.39,5.0
+2026-03-13,Cairo,Groceries,Online,3380.24,832.46,520.47,4.8
+2026-03-14,Alexandria,Electronics,Store,11105.84,2983.48,1175.93,3.5
+2026-03-14,New Capital,Fashion,Online,13416.7,3915.16,1822.53,3.9
+2026-03-14,Cairo,Electronics,Online,7637.52,1508.66,641.39,3.9
+2026-03-14,Mansoura,Home Appliances,Online,17871.84,4535.17,2749.77,3.6
+2026-03-15,Alexandria,Beauty,Online,27555.04,6233.41,3871.39,4.3
+2026-03-15,Cairo,Home Appliances,App,28160.23,8783.51,3128.87,4.8
+2026-03-15,New Capital,Groceries,Online,4213.3,1418.58,540.46,3.5
+2026-03-15,Alexandria,Groceries,Online,15103.43,3691.4,2986.56,4.7
+2026-03-16,New Capital,Groceries,App,10365.46,2857.03,1304.62,4.5
+2026-03-16,Alexandria,Groceries,App,11871.45,3884.33,2145.3,4.3
+2026-03-16,Mansoura,Groceries,Online,22909.27,5691.1,2928.77,4.2
+2026-03-16,Cairo,Beauty,App,29354.73,9321.61,3027.56,3.5
+2026-03-17,Alexandria,Fashion,Online,14843.62,2676.19,2136.47,3.7
+2026-03-17,Cairo,Beauty,Online,4869.84,732.83,866.47,3.5
+2026-03-17,New Capital,Beauty,Store,8576.16,1981.4,979.33,4.0
+2026-03-17,Mansoura,Beauty,App,26775.44,6838.75,2746.38,3.8
+2026-03-18,Alexandria,Beauty,Store,13694.86,4680.39,1627.73,4.8
+2026-03-18,New Capital,Fashion,Online,17003.9,4968.5,1934.43,3.7
+2026-03-18,New Capital,Groceries,App,5300.76,1441.5,927.64,4.7
+2026-03-18,Cairo,Fashion,Store,24699.16,8048.6,3202.9,3.8
+2026-03-19,Giza,Electronics,Online,11660.84,3513.61,828.18,4.8
+2026-03-19,Giza,Home Appliances,Store,25558.63,4260.23,2664.68,3.7
+2026-03-19,Giza,Groceries,App,19430.11,6179.17,3355.95,3.9
+2026-03-19,Giza,Beauty,App,5105.8,1260.87,666.93,3.4
+2026-03-20,Cairo,Home Appliances,Store,9136.56,2539.72,831.23,5.0
+2026-03-20,Alexandria,Fashion,Store,15015.3,3705.17,1883.38,3.6
+2026-03-20,New Capital,Electronics,App,17319.64,4657.17,1590.27,3.9
+2026-03-20,New Capital,Groceries,Online,5605.51,1619.23,873.39,3.6
+2026-03-21,Cairo,Home Appliances,App,10672.82,3149.04,1643.53,4.6
+2026-03-21,New Capital,Beauty,Store,33904.44,8332.19,3209.13,3.6
+2026-03-21,Alexandria,Electronics,Store,33039.32,7007.54,3929.49,4.7
+2026-03-21,New Capital,Electronics,Store,7371.14,1807.61,668.78,4.1
+2026-03-22,Mansoura,Groceries,Online,25455.3,6337.8,3661.85,4.7
+2026-03-22,Cairo,Electronics,Online,18710.7,5919.9,2055.55,4.6
+2026-03-22,Giza,Groceries,App,19932.4,3985.61,3134.79,3.7
+2026-03-22,Cairo,Groceries,Online,23139.45,7826.82,3311.36,4.9
+2026-03-23,Cairo,Fashion,Store,23232.59,7367.58,3614.52,4.8
+2026-03-23,Alexandria,Electronics,Store,16210.32,2591.19,1554.77,4.8
+2026-03-23,Mansoura,Fashion,App,20895.14,7288.33,2017.12,4.0
+2026-03-23,Cairo,Fashion,Online,15734.48,3571.33,1728.76,4.6
+2026-03-24,Giza,Electronics,App,18224.56,3400.39,2229.68,4.5
+2026-03-24,Cairo,Beauty,Store,22106.48,6438.19,2399.8,3.8
+2026-03-24,Alexandria,Fashion,Store,17383.7,3890.51,2789.33,4.9
+2026-03-24,Mansoura,Electronics,App,12881.95,2738.59,1812.08,4.6
+2026-03-25,Alexandria,Home Appliances,Online,19948.06,3615.14,2381.5,4.1
+2026-03-25,Alexandria,Electronics,Store,46909.15,14707.63,3100.06,4.1
+2026-03-25,Alexandria,Beauty,Store,30133.82,9730.41,3066.07,4.7
+2026-03-25,New Capital,Groceries,Online,8082.99,2659.46,823.49,4.9
+2026-03-26,Cairo,Groceries,Store,20543.81,4595.27,2199.47,4.9
+2026-03-26,Cairo,Electronics,Online,32975.05,10317.25,3134.16,4.0
+2026-03-26,Mansoura,Home Appliances,Store,23655.78,6487.58,2417.88,4.7
+2026-03-26,New Capital,Home Appliances,App,6171.33,1733.84,1089.37,4.5
+2026-03-27,Cairo,Fashion,Online,31264.45,9249.2,3038.8,4.1
+2026-03-27,Alexandria,Groceries,Store,11566.12,1834.1,1923.77,4.2
+2026-03-27,Giza,Fashion,App,22525.68,5919.19,3096.26,3.6
+2026-03-27,Alexandria,Fashion,Online,8660.84,2018.44,1668.37,3.9
+2026-03-28,Mansoura,Beauty,Store,25975.93,4680.35,2991.91,4.3
+2026-03-28,Mansoura,Home Appliances,Online,22214.82,3732.19,3681.59,3.8
+2026-03-28,Cairo,Groceries,Online,14586.66,2424.95,1910.21,3.9
+2026-03-28,New Capital,Fashion,App,17759.45,6007.64,1905.55,4.3
+2026-03-29,Mansoura,Home Appliances,App,15808.96,3891.15,2120.97,4.5
+2026-03-29,Mansoura,Home Appliances,Store,26345.67,7295.12,3087.53,4.3
+2026-03-29,Cairo,Beauty,Online,18860.54,5071.26,2873.18,4.4
+2026-03-29,Giza,Home Appliances,Store,20611.84,7020.28,2049.83,5.0
+2026-03-30,Alexandria,Beauty,App,6013.8,960.78,588.02,3.9
+2026-03-30,Mansoura,Beauty,App,11326.66,2128.03,1648.95,3.5
+2026-03-30,Cairo,Electronics,Store,27098.19,6475.69,1765.45,4.8
+2026-03-30,Mansoura,Beauty,App,17504.73,4711.58,1957.52,4.2
+2026-03-31,New Capital,Home Appliances,Store,17033.73,4385.57,3264.63,4.2
+2026-03-31,New Capital,Home Appliances,Store,27210.2,4658.53,3692.8,4.1
+2026-03-31,Cairo,Electronics,App,12997.05,3699.38,1471.14,3.9
+2026-03-31,Giza,Fashion,Online,18935.91,4463.33,2007.36,3.7
+2026-04-01,Giza,Electronics,App,31986.6,6855.24,3166.99,3.6
+2026-04-01,Alexandria,Fashion,Store,16786.09,5234.83,3243.37,3.6
+2026-04-01,New Capital,Fashion,Store,12763.21,2909.39,2038.06,5.0
+2026-04-01,Cairo,Groceries,App,8733.94,2889.58,1371.99,4.8
+2026-04-02,New Capital,Home Appliances,Store,18846.4,5277.27,2674.23,3.9
+2026-04-02,Mansoura,Home Appliances,Online,5097.14,1461.68,990.92,4.4
+2026-04-02,Cairo,Beauty,App,23885.01,7697.96,3247.68,3.5
+2026-04-02,Giza,Electronics,Store,25094.62,4931.4,2437.97,3.5
+2026-04-03,Alexandria,Groceries,Online,23278.47,5750.05,3983.86,5.0
+2026-04-03,Cairo,Fashion,Store,19168.54,4270.19,2650.23,3.6
+2026-04-03,Mansoura,Electronics,Online,28130.05,8789.13,3983.44,3.4
+2026-04-03,New Capital,Home Appliances,App,26235.19,8935.57,2715.29,4.8
+2026-04-04,New Capital,Fashion,Store,21393.57,3846.99,2527.42,3.8
+2026-04-04,Cairo,Groceries,App,19235.92,5565.85,3041.0,4.3
+2026-04-04,Mansoura,Beauty,Online,18437.08,3854.37,2955.25,3.5
+2026-04-04,Mansoura,Beauty,Online,7079.28,1442.69,1299.17,4.5
+2026-04-05,New Capital,Fashion,App,32862.68,5607.52,3424.86,3.4
+2026-04-05,Alexandria,Electronics,Online,11786.54,2818.04,913.06,3.6
+2026-04-05,Alexandria,Home Appliances,Online,19326.16,6012.99,2439.1,4.2
+2026-04-05,Alexandria,Home Appliances,Online,9585.18,1524.13,1325.15,3.9
+2026-04-06,Giza,Home Appliances,Online,4013.77,1299.25,598.99,3.7
+2026-04-06,Cairo,Beauty,Store,22382.59,5999.24,3737.28,4.4
+2026-04-06,Cairo,Electronics,Store,18568.49,6360.27,2418.18,3.6
+2026-04-06,Giza,Beauty,Online,31775.61,6850.75,3765.13,3.8
+2026-04-07,New Capital,Beauty,App,12736.67,2016.45,2439.52,4.6
+2026-04-07,Alexandria,Home Appliances,Online,21519.55,7274.94,2756.65,4.1
+2026-04-07,Giza,Beauty,Online,15818.72,3898.06,1571.88,4.8
+2026-04-07,Cairo,Fashion,App,13142.8,2301.53,2142.06,4.9
+2026-04-08,New Capital,Beauty,Store,10091.76,2820.05,1292.99,3.5
+2026-04-08,Mansoura,Groceries,Store,26769.1,5841.48,3930.94,4.3
+2026-04-08,New Capital,Beauty,Store,26437.71,9230.31,3966.8,4.2
+2026-04-08,Cairo,Home Appliances,App,15960.16,4260.9,1965.69,3.9
+2026-04-09,Mansoura,Electronics,App,25132.07,5132.39,2944.33,3.9
+2026-04-09,Giza,Electronics,Store,26383.9,7390.9,2094.59,4.5
+2026-04-09,New Capital,Electronics,Online,6614.67,1264.06,645.35,4.8
+2026-04-09,New Capital,Groceries,Online,24043.39,4560.62,3524.79,4.4
+2026-04-10,Mansoura,Groceries,Online,32278.7,9200.11,3401.97,4.2
+2026-04-10,Cairo,Electronics,App,18978.48,3457.2,1413.79,3.6
+2026-04-10,New Capital,Beauty,Store,10088.36,2867.72,1088.85,3.8
+2026-04-10,New Capital,Home Appliances,Online,5691.13,956.5,720.29,4.9
+2026-04-11,New Capital,Beauty,App,39454.71,6517.67,3823.22,4.4
+2026-04-11,Mansoura,Groceries,App,13489.33,4176.83,2366.69,4.2
+2026-04-11,Mansoura,Electronics,App,8008.26,2632.45,1129.78,3.5
+2026-04-11,New Capital,Groceries,Store,25311.71,5181.42,2438.25,4.9
+2026-04-12,Mansoura,Home Appliances,Online,28946.01,8164.44,3512.38,4.1
+2026-04-12,Mansoura,Fashion,App,35686.04,9214.56,3318.38,4.7
+2026-04-12,Alexandria,Home Appliances,App,10265.48,2840.24,1083.37,4.8
+2026-04-12,New Capital,Home Appliances,Store,25941.66,6650.87,3345.02,4.0
+2026-04-13,New Capital,Groceries,Store,13558.04,3256.45,1309.48,4.1
+2026-04-13,New Capital,Groceries,App,12661.56,3377.21,1382.74,4.8
+2026-04-13,Cairo,Fashion,Online,22561.5,5222.55,3550.32,4.3
+2026-04-13,Alexandria,Groceries,Online,14585.79,3065.17,1423.96,4.7
+2026-04-14,Cairo,Fashion,Online,30098.69,8878.29,3336.06,3.5
+2026-04-14,Mansoura,Groceries,App,16141.39,3946.25,2149.73,3.6
+2026-04-14,Cairo,Groceries,App,16522.14,3614.4,2875.2,3.5
+2026-04-14,Giza,Home Appliances,App,18639.37,4303.04,1733.64,4.8
+2026-04-15,Cairo,Electronics,App,18624.17,5034.6,2422.93,4.2
+2026-04-15,Mansoura,Beauty,Store,9296.76,1934.51,973.09,4.0
+2026-04-15,Giza,Groceries,Store,23171.98,8097.63,2696.35,4.3
+2026-04-15,Giza,Electronics,Store,22794.57,7829.38,2107.21,4.7
+2026-04-16,Mansoura,Fashion,Online,19869.25,3813.41,2634.14,3.7
+2026-04-16,Giza,Fashion,Store,20205.96,3638.1,2553.83,4.6
+2026-04-16,Alexandria,Fashion,Store,13321.01,3405.95,2132.88,3.7
+2026-04-16,Mansoura,Beauty,App,17551.77,5240.96,3052.83,5.0
+2026-04-17,Giza,Electronics,App,22285.24,5111.8,1775.17,3.9
+2026-04-17,Mansoura,Electronics,Store,31808.43,6413.95,2849.59,4.5
+2026-04-17,Mansoura,Groceries,Online,8685.29,1711.37,1665.84,4.4
+2026-04-17,Alexandria,Groceries,Store,18872.72,3921.34,2806.84,4.9
+2026-04-18,Mansoura,Fashion,App,21709.71,4179.34,3525.35,4.4
+2026-04-18,New Capital,Home Appliances,Online,24978.81,4839.59,3015.52,3.6
+2026-04-18,New Capital,Electronics,App,6712.69,2004.24,506.92,4.9
+2026-04-18,Mansoura,Groceries,Online,4531.73,859.12,524.59,4.9
+2026-04-19,New Capital,Groceries,Store,11080.8,3167.38,1756.76,3.8
+2026-04-19,New Capital,Groceries,Online,9485.58,2160.76,1061.41,3.7
+2026-04-19,Cairo,Fashion,Online,3599.24,986.93,574.57,4.1
+2026-04-19,New Capital,Fashion,Online,20476.2,6923.57,2125.34,4.7
+2026-04-20,New Capital,Fashion,Online,10741.42,3181.8,1558.34,4.5
+2026-04-20,New Capital,Beauty,App,16765.91,5556.32,2031.3,4.2
+2026-04-20,Mansoura,Fashion,Store,26091.14,8008.6,2779.72,3.6
+2026-04-20,Mansoura,Fashion,App,14957.69,3694.03,1783.83,3.5
+2026-04-21,Cairo,Electronics,Online,13574.38,4221.38,1334.74,4.0
+2026-04-21,Mansoura,Home Appliances,Online,20553.35,6061.87,2812.72,3.7
+2026-04-21,New Capital,Electronics,Store,32843.44,9558.36,3658.62,3.5
+2026-04-21,Giza,Fashion,App,9734.3,2178.35,1573.05,3.5
+2026-04-22,Giza,Groceries,Store,6649.17,1462.94,1316.18,3.8
+2026-04-22,New Capital,Groceries,Online,9877.46,1872.51,1025.32,3.6
+2026-04-22,Cairo,Fashion,App,27444.35,9144.37,3493.26,4.7
+2026-04-22,New Capital,Electronics,Store,22598.17,4587.76,2560.25,4.4
+2026-04-23,Alexandria,Home Appliances,App,15487.83,2600.4,2282.38,4.5
+2026-04-23,Cairo,Electronics,Online,14318.81,2525.89,1486.55,4.6
+2026-04-23,New Capital,Groceries,App,11504.72,2257.68,1178.87,4.0
+2026-04-23,New Capital,Home Appliances,Online,26776.86,4973.08,2981.29,4.7
+2026-04-24,New Capital,Groceries,Store,23261.53,7647.81,3001.98,3.6
+2026-04-24,New Capital,Beauty,Online,18268.25,5750.16,3101.77,4.3
+2026-04-24,Alexandria,Groceries,App,19603.65,3575.56,2637.56,3.7
+2026-04-24,New Capital,Fashion,Online,15186.89,2865.61,2739.09,3.9
+2026-04-25,Giza,Electronics,Online,29148.56,7336.3,2027.91,4.7
+2026-04-25,Giza,Groceries,App,27439.35,4183.91,3895.82,3.8
+2026-04-25,Cairo,Fashion,Online,35559.11,5641.63,3661.99,3.9
+2026-04-25,New Capital,Groceries,App,22698.77,6753.95,2733.38,4.8
+2026-04-26,Alexandria,Fashion,Online,21640.71,5504.25,3950.96,3.5
+2026-04-26,Mansoura,Beauty,App,26329.45,6271.99,2778.11,3.5
+2026-04-26,Alexandria,Electronics,App,10577.53,2596.33,1506.68,3.7
+2026-04-26,New Capital,Beauty,App,5521.76,1639.06,1030.43,4.5
+2026-04-27,New Capital,Fashion,App,19823.09,5737.5,2356.09,3.5
+2026-04-27,New Capital,Fashion,App,39587.4,11520.86,3802.96,4.4
+2026-04-27,New Capital,Groceries,Store,23952.31,4063.61,3736.53,3.7
+2026-04-27,Giza,Groceries,Online,23289.27,6915.26,3329.28,4.1
+2026-04-28,Alexandria,Fashion,Store,14710.18,3820.44,2384.38,4.7
+2026-04-28,New Capital,Home Appliances,Store,25206.13,6177.24,2795.54,4.2
+2026-04-28,Alexandria,Fashion,Store,6350.55,1892.15,1185.6,3.8
+2026-04-28,Giza,Home Appliances,Online,10699.77,2192.26,1008.34,3.9
+2026-04-29,Mansoura,Fashion,Online,25161.12,4810.02,2373.97,5.0
+2026-04-29,New Capital,Beauty,Online,22545.64,6086.26,2213.87,4.5
+2026-04-29,Giza,Electronics,Store,18810.93,4557.31,1642.59,4.1
+2026-04-29,Mansoura,Groceries,Online,7272.92,1965.18,800.68,4.8
+2026-04-30,Cairo,Beauty,Store,9609.5,1694.84,1166.03,4.3
+2026-04-30,New Capital,Fashion,App,21476.87,7206.54,2805.53,5.0
+2026-04-30,New Capital,Groceries,Online,13070.45,2987.54,2103.71,3.8
+2026-04-30,Mansoura,Fashion,App,18765.83,5317.71,2625.99,3.7
+2026-05-01,Cairo,Beauty,App,23129.17,4995.57,3745.42,3.4
+2026-05-01,New Capital,Home Appliances,App,23907.39,4969.75,3393.73,3.7
+2026-05-01,Mansoura,Electronics,Store,40661.6,13945.43,3253.91,4.0
+2026-05-01,Alexandria,Electronics,Online,51508.75,17097.32,3965.5,4.3
+2026-05-02,Alexandria,Home Appliances,Store,22183.92,7110.69,2521.48,4.5
+2026-05-02,New Capital,Groceries,App,4563.03,900.54,609.61,4.4
+2026-05-02,Cairo,Beauty,Store,7173.4,1086.87,1243.52,4.6
+2026-05-02,Mansoura,Groceries,Online,19235.28,2974.19,3061.26,4.5
+2026-05-03,New Capital,Fashion,Online,21116.89,6572.16,3257.24,4.5
+2026-05-03,Alexandria,Beauty,Store,6447.89,1999.14,1040.37,4.7
+2026-05-03,New Capital,Fashion,Store,24934.97,7732.69,3411.85,3.6
+2026-05-03,Giza,Electronics,Store,14360.44,4839.74,1859.89,4.4
+2026-05-04,Mansoura,Fashion,Store,20747.17,4293.2,2595.04,3.9
+2026-05-04,New Capital,Electronics,Store,17174.79,2621.78,2341.62,4.2
+2026-05-04,Mansoura,Home Appliances,Online,20031.04,5572.38,2573.86,4.9
+2026-05-04,Alexandria,Electronics,App,35731.36,8474.9,2692.0,3.9
+2026-05-05,Giza,Fashion,Store,15414.23,5376.43,1439.74,4.3
+2026-05-05,Mansoura,Beauty,Store,24639.27,5039.77,2844.38,3.8
+2026-05-05,Mansoura,Beauty,App,13224.81,4603.16,2065.68,3.6
+2026-05-05,Mansoura,Beauty,Online,11696.6,2293.89,1673.39,4.5
+2026-05-06,Giza,Home Appliances,App,25240.06,4903.52,3249.75,3.7
+2026-05-06,New Capital,Home Appliances,Store,7048.79,2141.33,720.95,3.9
+2026-05-06,Giza,Fashion,Online,26682.45,7810.45,3492.97,4.7
+2026-05-06,Mansoura,Groceries,App,6794.22,1264.3,1106.81,4.2
+2026-05-07,Cairo,Beauty,Online,3930.23,1128.05,507.62,3.8
+2026-05-07,Cairo,Electronics,Online,44091.41,9995.85,3084.9,3.9
+2026-05-07,New Capital,Home Appliances,Store,24479.55,7243.02,3740.35,4.9
+2026-05-07,Mansoura,Beauty,Store,26353.76,7695.92,3322.27,5.0
+2026-05-08,Mansoura,Groceries,Store,14383.07,4836.04,1374.76,3.6
+2026-05-08,Mansoura,Beauty,Online,21313.66,4790.78,2170.86,4.8
+2026-05-08,Cairo,Home Appliances,Store,32939.86,10747.18,3573.76,4.5
+2026-05-08,Cairo,Home Appliances,Store,10955.9,3542.16,1309.37,3.4
+2026-05-09,Alexandria,Home Appliances,App,18674.3,5166.76,2870.91,4.0
+2026-05-09,Alexandria,Home Appliances,App,12937.66,2522.98,1498.28,4.4
+2026-05-09,New Capital,Groceries,App,16071.34,3609.16,2574.71,4.1
+2026-05-09,Alexandria,Home Appliances,Store,19848.88,3477.13,1899.87,3.5
+2026-05-10,Cairo,Beauty,Store,7430.59,1772.95,706.88,3.8
+2026-05-10,Mansoura,Home Appliances,Store,14693.82,2642.03,1399.85,4.6
+2026-05-10,New Capital,Electronics,App,42608.39,8141.47,3865.82,5.0
+2026-05-10,Alexandria,Groceries,Store,19408.66,5263.28,2415.74,4.4
+2026-05-11,Mansoura,Groceries,Online,20315.65,6388.3,2622.56,3.7
+2026-05-11,Mansoura,Electronics,Online,21347.34,5463.35,2006.18,4.5
+2026-05-11,Alexandria,Beauty,Store,19098.98,6599.81,2765.98,3.7
+2026-05-11,Alexandria,Home Appliances,App,7627.21,2618.68,1324.52,4.6
+2026-05-12,New Capital,Electronics,Store,19563.64,4934.26,1355.93,4.2
+2026-05-12,Cairo,Groceries,App,6971.12,1360.13,1156.5,4.9
+2026-05-12,Giza,Fashion,Online,32803.57,7266.8,3127.38,4.0
+2026-05-12,Mansoura,Beauty,Store,22793.67,6084.83,3125.08,4.4
+2026-05-13,Mansoura,Beauty,App,22196.32,3912.57,2055.69,4.9
+2026-05-13,Mansoura,Beauty,App,6094.7,2043.19,821.11,4.1
+2026-05-13,New Capital,Home Appliances,App,19813.0,5734.21,2040.41,4.6
+2026-05-13,New Capital,Fashion,App,7810.78,1918.11,1237.39,4.9
+2026-05-14,Cairo,Beauty,Store,18005.75,3822.59,2728.75,3.6
+2026-05-14,Mansoura,Home Appliances,App,22580.56,5534.49,2779.19,3.9
+2026-05-14,Mansoura,Fashion,Online,7337.85,2273.87,677.19,3.7
+2026-05-14,Alexandria,Beauty,App,17504.17,3532.14,2749.7,3.5
+2026-05-15,Cairo,Fashion,Online,33599.07,11187.66,3800.15,4.3
+2026-05-15,Giza,Beauty,Store,5569.83,1441.83,551.43,4.3
+2026-05-15,Mansoura,Fashion,Online,4890.5,1153.23,602.96,4.1
+2026-05-15,Mansoura,Groceries,Online,26911.28,7187.0,2763.58,3.7
+2026-05-16,New Capital,Beauty,Store,35965.13,9595.12,3932.67,4.0
+2026-05-16,New Capital,Fashion,Store,11416.81,3644.88,1489.24,3.9
+2026-05-16,Giza,Groceries,Online,5660.23,1082.38,749.25,4.0
+2026-05-16,Cairo,Fashion,Online,11014.78,3246.17,1421.68,3.5
+2026-05-17,New Capital,Groceries,Online,8821.47,2177.09,813.08,4.4
+2026-05-17,Giza,Beauty,App,11390.52,3314.29,1496.21,4.6
+2026-05-17,Mansoura,Beauty,App,34998.42,10752.16,3699.03,4.4
+2026-05-17,Mansoura,Beauty,Online,30424.91,7408.5,3127.71,3.6
+2026-05-18,New Capital,Home Appliances,Store,27047.1,5853.52,3625.73,4.4
+2026-05-18,Giza,Groceries,Store,11554.45,1862.09,1379.84,4.7
+2026-05-18,New Capital,Beauty,Online,10161.7,2035.02,936.79,3.6
+2026-05-18,New Capital,Fashion,App,21524.55,5807.84,3643.86,4.9
+2026-05-19,Alexandria,Home Appliances,Store,26963.81,6164.51,3113.95,3.7
+2026-05-19,New Capital,Beauty,Store,22027.34,4206.91,2617.2,4.4
+2026-05-19,Mansoura,Home Appliances,Online,19868.79,6294.6,2438.51,4.5
+2026-05-19,Cairo,Beauty,Online,39952.26,10841.35,3955.6,4.0
+2026-05-20,Alexandria,Beauty,Store,4705.37,1591.4,521.78,4.0
+2026-05-20,New Capital,Beauty,Store,17035.24,4552.42,1654.75,4.8
+2026-05-20,Giza,Home Appliances,App,23920.11,3616.61,2261.85,4.7
+2026-05-20,Cairo,Home Appliances,Online,11314.38,3534.98,1300.91,3.5
+2026-05-21,Alexandria,Electronics,Online,29509.19,4914.09,2482.5,4.5
+2026-05-21,New Capital,Groceries,App,23492.42,6044.27,3702.79,4.4
+2026-05-21,Mansoura,Electronics,App,28442.2,6951.07,2583.77,3.7
+2026-05-21,Alexandria,Fashion,App,21325.24,7087.82,3288.43,4.1
+2026-05-22,New Capital,Groceries,Online,12491.25,1907.9,1249.15,3.8
+2026-05-22,Alexandria,Beauty,Online,14011.75,4344.16,2427.86,4.7
+2026-05-22,New Capital,Groceries,App,13771.83,3934.53,1577.8,3.5
+2026-05-22,Mansoura,Groceries,Online,38244.01,5842.7,3943.89,4.2
+2026-05-23,Mansoura,Beauty,Store,10668.87,2933.07,1525.57,3.5
+2026-05-23,Giza,Groceries,Online,5896.08,1145.94,871.12,4.9
+2026-05-23,New Capital,Beauty,Store,16297.49,5453.2,2204.67,4.2
+2026-05-23,Cairo,Fashion,Online,13737.45,2929.7,1998.27,4.0
+2026-05-24,New Capital,Fashion,Online,31373.61,7118.44,3622.35,3.4
+2026-05-24,Mansoura,Beauty,Online,6341.65,1468.76,621.54,4.7
+2026-05-24,Alexandria,Electronics,Store,12657.64,2535.01,909.03,4.2
+2026-05-24,Cairo,Electronics,Store,44823.42,13420.98,2976.84,3.9
+2026-05-25,New Capital,Electronics,App,39853.02,8543.78,3828.59,4.5
+2026-05-25,Cairo,Fashion,Online,22390.26,5948.83,2388.81,4.7
+2026-05-25,New Capital,Home Appliances,Store,5352.01,1715.2,898.11,4.7
+2026-05-25,Mansoura,Groceries,App,10492.13,3380.79,1343.7,4.5
+2026-05-26,Mansoura,Groceries,Store,6317.8,1532.63,1067.1,3.6
+2026-05-26,Cairo,Electronics,Store,17549.52,3042.3,1509.19,3.5
+2026-05-26,New Capital,Groceries,Store,36303.49,5621.37,3596.91,4.5
+2026-05-26,Alexandria,Electronics,Store,45132.6,12451.16,2957.4,4.0
+2026-05-27,Cairo,Electronics,App,10796.27,3433.87,803.69,3.6
+2026-05-27,Alexandria,Beauty,Online,9821.69,1504.45,1450.77,5.0
+2026-05-27,Cairo,Home Appliances,App,19823.11,4219.04,2780.35,3.7
+2026-05-27,Giza,Home Appliances,Online,20348.34,5527.15,3566.1,4.6
+2026-05-28,Giza,Groceries,Online,14963.48,4818.67,1789.57,4.8
+2026-05-28,Alexandria,Fashion,Online,7319.06,1482.41,1438.76,3.6
+2026-05-28,New Capital,Beauty,Store,24838.06,7324.19,3247.07,4.9
+2026-05-28,Giza,Groceries,Store,22731.17,7712.01,2396.59,4.7
+2026-05-29,Mansoura,Fashion,App,17535.81,5112.17,2517.45,4.8
+2026-05-29,New Capital,Electronics,Store,37056.81,7304.27,3415.93,4.5
+2026-05-29,Giza,Groceries,App,9240.87,1702.83,1129.97,4.0
+2026-05-29,Alexandria,Groceries,App,31280.51,10392.8,3316.06,3.8
+2026-05-30,Mansoura,Groceries,Online,7736.47,1515.55,1271.95,4.2
+2026-05-30,Cairo,Groceries,Online,12581.06,2337.09,1288.63,4.4
+2026-05-30,Alexandria,Electronics,App,50456.32,8223.31,3905.23,4.5
+2026-05-30,New Capital,Home Appliances,Store,25484.28,5203.21,3278.18,4.3
+2026-05-31,New Capital,Groceries,Online,18531.31,3847.14,2445.58,4.1
+2026-05-31,Mansoura,Beauty,Online,15865.17,2728.97,2467.15,4.3
+2026-05-31,Mansoura,Fashion,Store,15979.36,5252.49,2753.14,3.4
+2026-05-31,New Capital,Fashion,App,17965.67,5796.07,3227.3,3.9
+2026-06-01,Alexandria,Fashion,App,19322.56,4352.82,2464.47,4.1
+2026-06-01,Giza,Groceries,Online,18184.9,3356.06,2823.33,4.2
+2026-06-01,Alexandria,Fashion,Store,21826.55,7016.18,3950.78,4.3
+2026-06-01,New Capital,Electronics,Store,54192.42,18806.49,3863.98,4.2
+2026-06-02,Mansoura,Home Appliances,Online,5451.58,1001.27,736.99,3.9
+2026-06-02,Giza,Beauty,Store,8038.86,2705.32,921.74,4.2
+2026-06-02,Alexandria,Groceries,Store,4495.17,1037.72,689.58,4.4
+2026-06-02,Alexandria,Home Appliances,App,9292.92,2573.22,1787.19,4.9
+2026-06-03,Giza,Beauty,Online,14392.86,4302.48,1444.47,3.6
+2026-06-03,Alexandria,Beauty,App,13975.24,3929.67,2292.09,4.0
+2026-06-03,Giza,Groceries,Online,7854.32,2686.54,1091.12,4.3
+2026-06-03,Mansoura,Groceries,Store,19576.9,4059.99,1799.57,4.6
+2026-06-04,Alexandria,Electronics,Online,13866.52,4592.35,1378.16,4.7
+2026-06-04,Mansoura,Electronics,Store,8321.6,1908.96,853.52,4.6
+2026-06-04,Mansoura,Beauty,Store,16186.94,5368.63,2446.85,3.6
+2026-06-04,Mansoura,Beauty,Online,16632.72,4796.38,2911.52,4.3
+2026-06-05,Mansoura,Fashion,App,12639.71,4273.21,2339.76,4.6
+2026-06-05,Giza,Fashion,Online,12000.21,2847.58,1828.67,4.8
+2026-06-05,New Capital,Groceries,App,29888.68,8370.87,3014.73,4.8
+2026-06-05,New Capital,Beauty,Store,14142.44,4541.88,1514.67,4.3
+2026-06-06,Alexandria,Groceries,App,36853.01,10066.8,3491.75,4.4
+2026-06-06,Mansoura,Fashion,App,21362.66,3286.44,2331.76,3.4
+2026-06-06,Cairo,Groceries,App,5444.38,1862.11,874.68,4.1
+2026-06-06,Giza,Home Appliances,Store,26150.19,8197.74,3797.96,3.7
+2026-06-07,Giza,Home Appliances,Online,14034.08,3864.18,1335.78,4.1
+2026-06-07,Cairo,Fashion,App,29693.37,4959.03,2991.78,4.5
+2026-06-07,New Capital,Home Appliances,Store,5427.22,1737.19,802.35,3.8
+2026-06-07,New Capital,Fashion,Store,37071.39,10636.17,3934.29,3.8
+2026-06-08,Mansoura,Electronics,Online,5094.06,988.99,643.06,3.7
+2026-06-08,Giza,Groceries,Store,26492.52,4458.37,3777.41,4.5
+2026-06-08,New Capital,Groceries,Store,24584.25,6498.14,3242.49,4.3
+2026-06-08,Giza,Fashion,Store,30867.35,5494.39,3845.33,4.5
+2026-06-09,Giza,Beauty,Online,8825.53,2673.72,1566.69,4.2
+2026-06-09,New Capital,Groceries,Store,8096.24,1305.68,785.36,4.3
+2026-06-09,Alexandria,Home Appliances,Online,12695.3,2812.6,2002.35,3.9
+2026-06-09,Cairo,Fashion,App,13775.5,4059.35,2363.74,4.6
+2026-06-10,Cairo,Electronics,Store,7464.57,1400.81,977.97,3.4
+2026-06-10,Cairo,Electronics,Online,17599.06,6030.85,1440.43,4.9
+2026-06-10,Alexandria,Groceries,App,10057.13,3277.0,1176.64,4.7
+2026-06-10,Giza,Beauty,Online,19407.32,3807.56,2369.33,4.1
+2026-06-11,Cairo,Groceries,App,12437.93,3346.7,2128.78,4.4
+2026-06-11,Giza,Fashion,Store,21446.99,3826.16,3201.61,4.3
+2026-06-11,Giza,Electronics,Online,6302.21,2183.07,609.94,3.9
+2026-06-11,New Capital,Fashion,App,15374.8,3031.92,1542.04,4.7
+2026-06-12,Alexandria,Beauty,Store,31622.44,5219.81,3988.53,4.4
+2026-06-12,Giza,Beauty,App,22219.77,3909.13,2962.53,4.9
+2026-06-12,Giza,Electronics,App,20753.36,4927.42,1498.55,4.0
+2026-06-12,Giza,Beauty,Store,5282.41,1652.02,528.52,4.7
+2026-06-13,Alexandria,Home Appliances,App,19053.36,3523.34,2015.24,3.5
+2026-06-13,Cairo,Fashion,Store,7675.97,1232.85,973.93,4.0
+2026-06-13,New Capital,Beauty,Store,5598.26,1866.61,762.98,4.2
+2026-06-13,Mansoura,Electronics,Store,23996.67,4482.8,1902.15,4.1
+2026-06-14,New Capital,Beauty,App,17667.79,4623.68,2530.9,4.0
+2026-06-14,Giza,Home Appliances,Store,20088.87,6540.9,1934.53,4.6
+2026-06-14,Cairo,Electronics,App,13830.56,2772.09,916.13,4.7
+2026-06-14,Alexandria,Beauty,Store,32603.3,6669.37,3253.85,3.9
+2026-06-15,New Capital,Groceries,Online,14325.05,3110.07,2127.25,4.3
+2026-06-15,Cairo,Home Appliances,App,12915.23,2208.52,1532.88,4.3
+2026-06-15,New Capital,Beauty,App,30379.09,8811.21,3027.86,5.0
+2026-06-15,Giza,Electronics,Online,19748.51,5656.24,1399.8,5.0
+2026-06-16,Mansoura,Groceries,Online,5799.83,1090.77,602.25,4.2
+2026-06-16,Alexandria,Groceries,Store,10140.05,2330.89,1603.2,3.8
+2026-06-16,New Capital,Fashion,Store,22899.08,4060.28,3594.02,3.8
+2026-06-16,Mansoura,Beauty,Store,6084.03,1022.16,808.09,3.5
+2026-06-17,Cairo,Electronics,Online,20125.3,3788.06,2697.78,4.7
+2026-06-17,New Capital,Fashion,Store,13282.93,2650.24,1909.93,4.1
+2026-06-17,New Capital,Home Appliances,Store,20662.17,3640.47,3180.57,4.2
+2026-06-17,Giza,Groceries,App,24872.41,4182.85,2462.03,4.0
+2026-06-18,Giza,Fashion,Online,18051.34,5791.93,3470.35,4.2
+2026-06-18,Cairo,Groceries,App,9749.6,1777.47,1672.34,3.8
+2026-06-18,Mansoura,Fashion,Store,17306.58,3416.82,1937.15,4.6
+2026-06-18,Alexandria,Groceries,Store,21939.4,5900.85,2681.27,4.8
+2026-06-19,Giza,Fashion,Online,13892.98,3890.66,2103.69,4.6
+2026-06-19,Alexandria,Fashion,App,9937.55,1585.14,1505.42,4.1
+2026-06-19,Cairo,Electronics,Online,28428.87,8274.57,3157.36,3.6
+2026-06-19,New Capital,Groceries,Online,36158.02,6736.32,3814.27,3.6
+2026-06-20,Giza,Fashion,Online,12951.06,3343.6,2516.14,4.0
+2026-06-20,Mansoura,Groceries,Online,17981.42,5829.49,3149.68,4.1
+2026-06-20,Alexandria,Groceries,Store,13729.97,4344.61,2024.7,4.1
+2026-06-20,Cairo,Beauty,Online,15765.94,5148.56,2140.94,3.7
+2026-06-21,Cairo,Home Appliances,App,15718.74,3265.34,1579.43,3.7
+2026-06-21,Alexandria,Home Appliances,App,20110.0,5519.35,2257.81,5.0
+2026-06-21,Cairo,Electronics,App,31504.05,6881.83,2972.08,4.6
+2026-06-21,Cairo,Groceries,Store,18185.42,3446.4,2589.87,4.0
+2026-06-22,Alexandria,Electronics,Online,31696.91,9101.45,3632.91,4.9
+2026-06-22,Cairo,Electronics,App,10818.21,1903.08,1452.8,3.8
+2026-06-22,Cairo,Electronics,Store,48318.85,8606.1,3815.48,4.2
+2026-06-22,Mansoura,Home Appliances,Online,9452.73,2954.15,1816.28,4.3
+2026-06-23,Cairo,Beauty,Online,30308.74,10321.34,3625.67,3.7
+2026-06-23,Giza,Beauty,Store,6483.17,2126.45,1106.46,4.9
+2026-06-23,Giza,Electronics,App,23743.81,4321.96,1706.66,3.7
+2026-06-23,Giza,Fashion,App,23170.21,5914.44,2293.44,4.4
+2026-06-24,Alexandria,Electronics,Online,41072.37,13598.78,3714.12,4.1
+2026-06-24,Cairo,Electronics,Online,23856.35,3586.12,3047.47,4.7
+2026-06-24,Alexandria,Beauty,Store,7511.52,1617.31,1082.88,4.9
+2026-06-24,New Capital,Electronics,App,33618.19,7069.47,3553.25,3.9
+2026-06-25,Mansoura,Home Appliances,Store,38142.62,6458.95,3773.08,3.8
+2026-06-25,Alexandria,Beauty,Store,12017.35,4044.21,1365.65,4.8
+2026-06-25,Mansoura,Electronics,Online,22874.78,7799.03,2061.08,4.9
+2026-06-25,New Capital,Groceries,Online,19513.9,6559.83,1954.24,4.9
+2026-06-26,New Capital,Fashion,Store,19002.06,6096.35,3182.91,4.0
+2026-06-26,Alexandria,Groceries,App,14024.75,3546.18,2430.78,4.7
+2026-06-26,Cairo,Groceries,Online,17268.64,3781.07,2882.34,3.6
+2026-06-26,Cairo,Electronics,Online,44507.75,13231.24,3021.51,3.5
+2026-06-27,Mansoura,Electronics,Store,23820.04,4170.4,1863.95,4.8
+2026-06-27,Giza,Beauty,App,34294.03,8798.52,3549.46,4.6
+2026-06-27,Cairo,Fashion,Store,22687.88,3449.49,2601.01,4.5
+2026-06-27,Mansoura,Groceries,Online,12574.48,2040.31,1286.99,4.0
+2026-06-28,Giza,Electronics,Online,5461.43,998.47,655.66,4.9
+2026-06-28,Giza,Groceries,Online,23627.05,4492.64,3657.77,3.8
+2026-06-28,Mansoura,Beauty,Online,11846.81,4039.66,2072.39,3.8
+2026-06-28,Alexandria,Electronics,App,11987.38,2010.93,1486.05,4.0
+2026-06-29,Mansoura,Groceries,App,36067.77,10902.38,3410.27,3.7
+2026-06-29,Alexandria,Beauty,App,10970.72,3348.24,1151.66,4.1
+2026-06-29,Giza,Groceries,Online,8915.35,1999.99,1158.3,3.5
+2026-06-29,Giza,Beauty,App,16436.79,2730.27,1546.86,4.3
+2026-06-30,Mansoura,Electronics,Store,40359.45,8556.45,2733.78,3.9
+2026-06-30,New Capital,Electronics,Store,26871.9,6819.9,2438.73,3.7
+2026-06-30,Cairo,Beauty,Online,11088.95,2434.88,1093.77,3.5
+2026-06-30,Mansoura,Electronics,App,30836.2,5691.37,3483.64,4.6
